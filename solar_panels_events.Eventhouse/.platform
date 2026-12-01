@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Eventhouse",
+    "displayName": "solar_panels_events",
+    "description": "solar_panels_events"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "fc4dda45-f037-96f1-45c7-26364f283582"
+  }
+}
