@@ -1,0 +1,102 @@
+/// A plant-level mechanical condition snapshot including tracker, module surface, cleaning, and electrical integrity status.
+entity mechanical_condition
+	lineageTag: 5484e589-7ecf-4572-ab1b-f48fc2685bf6
+	backingTable: mechanical_condition
+	keyProperty: snapshot_id
+
+	/// Unique identifier for the mechanical condition snapshot.
+	property snapshot_id
+		dataType: string
+		lineageTag: b9ad88c1-a882-47b1-9ebd-68e02b57dd3e
+
+		backingConfiguration
+			valueColumn: mechanical_condition.snapkey
+
+		synonym 'snapshot key'
+
+		synonym 'snapshot identifier'
+
+	/// Reference to the solar plant tied to the snapshot.
+	property plant_id
+		dataType: string
+		lineageTag: 60eac238-4740-43ed-960d-783a77ac3c15
+
+		backingConfiguration
+			valueColumn: mechanical_condition.sitetie
+
+		synonym 'site tie'
+
+		synonym 'site reference'
+
+		synonym 'plant reference'
+
+	/// Timestamp when the snapshot was taken.
+	property snapshot_timestamp
+		dataType: dateTime
+		lineageTag: d0e21a70-be8b-4446-af99-3fbf601831dc
+
+		backingConfiguration
+			valueColumn: mechanical_condition.snapts
+
+		synonym 'snapshot time'
+
+		synonym 'reading time'
+
+	/// Tracker status and angle captured for the snapshot.
+	property tracker_health_snapshot
+		dataType: variant
+		lineageTag: 102fe792-f8c5-4ff4-80f5-3fcf6bb7006b
+
+		backingConfiguration
+			valueColumn: mechanical_condition.tracker
+
+		synonym 'tracker snapshot'
+
+		synonym 'tracker telemetry'
+
+	/// Module surface condition captured for the snapshot.
+	property module_surface_health_snapshot
+		dataType: variant
+		lineageTag: 60b1d7a5-07b3-4e2b-b560-536f7d86db8e
+
+		backingConfiguration
+			valueColumn: mechanical_condition.module_surface
+
+		synonym 'module surface snapshot'
+
+		synonym 'module surface telemetry'
+
+	/// Mount cleaning history and structure status captured for the snapshot.
+	property mount_cleaning_snapshot
+		dataType: variant
+		lineageTag: a2aa05c7-3fbe-4623-99c6-6f7bc50075d9
+
+		backingConfiguration
+			valueColumn: mechanical_condition.mount_cleaning
+
+		synonym 'mount cleaning snapshot'
+
+		synonym 'cleaning telemetry'
+
+	/// Electrical integrity status captured for the snapshot.
+	property electrical_integrity_snapshot
+		dataType: variant
+		lineageTag: 794107f7-2592-4704-b9a3-95b3fc8821ff
+
+		backingConfiguration
+			valueColumn: mechanical_condition.electrical_integrity
+
+		synonym 'electrical integrity snapshot'
+
+		synonym 'integrity telemetry'
+
+	synonym 'mechanical snapshot'
+
+	synonym 'condition snapshot'
+
+	synonym 'mechanical telemetry'
+
+	synonym 'mechanical health'
+
+	synonym 'asset condition'
+

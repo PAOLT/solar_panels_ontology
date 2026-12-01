@@ -1,0 +1,56 @@
+relationship plant_has_panel_model_join
+	fromColumn: plant.modhook
+	toColumn: panel_model.modkey
+
+relationship plant_has_battery_storage_unit_join
+	fromColumn: plant.sitekey
+	toColumn: battery_storage_unit.site_ref
+
+relationship plant_has_inverter_join
+	fromColumn: plant.sitekey
+	toColumn: inverter.SiteLocation
+
+relationship inverter_uses_inverter_model_join
+	fromColumn: inverter.ModelIdentifier
+	toColumn: inverter_model.InverterModelTag
+
+relationship plant_has_environmental_report_join
+	fromColumn: plant.sitekey
+	toColumn: environmental_report.FacilityTag
+
+relationship plant_has_work_order_join
+	fromColumn: plant.sitekey
+	toColumn: work_order.PlantRef
+
+relationship plant_has_compliance_audit_join
+	fromColumn: plant.sitekey
+	toColumn: compliance_audit.PlantRef
+
+relationship plant_has_drone_flight_log_join
+	fromColumn: plant.sitekey
+	toColumn: drone_flight_log.site_ref
+
+relationship drone_flight_log_has_finding_join
+	fromColumn: drone_flight_log.flight_log_id
+	toColumn: drone_inspection_finding.flight_log_ref
+
+relationship plant_has_electrical_performance_join
+	fromColumn: plant.sitekey
+	toColumn: electrical_performance.sitetie
+
+relationship plant_has_operational_metric_join
+	fromColumn: plant.sitekey
+	toColumn: operational_metric.sitetie
+
+relationship plant_has_mechanical_condition_join
+	fromColumn: plant.sitekey
+	toColumn: mechanical_condition.sitetie
+
+relationship plant_has_environmental_condition_join
+	fromColumn: plant.sitekey
+	toColumn: environmental_condition.sitetie
+
+relationship plant_has_alert_join
+	fromColumn: plant.sitekey
+	toColumn: alert.sitetie
+

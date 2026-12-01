@@ -1,0 +1,220 @@
+/// A defect or issue detected during a drone inspection, including severity, confidence, location, imagery, loss estimate, verification, and work-order flags.
+entity drone_inspection_finding
+	lineageTag: d4b602e0-64e5-4453-a276-7ab0cd542d05
+	backingTable: drone_inspection_finding
+	keyProperty: finding_id
+
+	/// Unique identifier for a defect found by drone.
+	property finding_id
+		dataType: string
+		lineageTag: aec5dff0-1f2c-404e-b15d-707fcc74738a
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.finding_id
+
+		synonym 'finding id'
+
+		synonym 'defect id'
+
+	/// Foreign key reference to the drone flight that captured the finding.
+	property flight_log_id
+		dataType: string
+		lineageTag: d83877dc-1adc-40d3-85d5-ded8dc1a1caa
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.flight_log_ref
+
+		synonym 'flight reference'
+
+		synonym 'flight log reference'
+
+	/// Identifier of the specific panel string or row.
+	property panel_string_id
+		dataType: string
+		lineageTag: e2725892-80ad-424e-9ab0-70379b320116
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.panel_string_id
+
+		synonym 'string id'
+
+		synonym 'row id'
+
+	/// Classification of the visual or thermal defect.
+	property defect_type
+		dataType: string
+		lineageTag: 318698ff-6139-4e17-a1e5-97a3d7248881
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.defect_type
+
+		synonym 'defect classification'
+
+		synonym 'issue type'
+
+	/// AI-calculated severity score on a 1-to-10 scale.
+	property severity_score
+		dataType: int64
+		lineageTag: 3c0dfbb9-6b88-4800-a3ff-ba1d56ab11d2
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.severity_score
+
+		synonym severity
+
+		synonym 'severity rating'
+
+	/// AI confidence in the diagnosis as a percentage.
+	property confidence_score_pct
+		dataType: double
+		lineageTag: b5a3c27b-de19-4a39-84ba-e25c4e65678b
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.confidence_score_pct
+
+		synonym confidence
+
+		synonym 'confidence pct'
+
+	/// Temperature difference compared to neighboring panels.
+	property temperature_delta_c
+		dataType: double
+		lineageTag: 28096ce8-0b06-481c-9235-1ec940955f23
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.temperature_delta_c
+
+		synonym 'temp delta'
+
+		synonym 'temperature difference'
+
+	/// Latitude of the defect.
+	property latitude
+		dataType: double
+		lineageTag: 80e38522-114d-40f1-9ad0-81251dae4476
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.location_gps_lat
+
+		synonym 'gps latitude'
+
+		synonym lat
+
+	/// Longitude of the defect.
+	property longitude
+		dataType: double
+		lineageTag: 7f1d739b-1930-4334-b78a-2938aecaa91c
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.location_gps_lon
+
+		synonym 'gps longitude'
+
+		synonym lon
+
+	/// Link to the high-resolution visual image.
+	property rgb_image_url
+		dataType: string
+		lineageTag: 3fc79f16-d40e-4e4f-b4c2-79a0d8871bd6
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.image_url_rgb
+
+		synonym 'rgb image'
+
+		synonym 'visual image url'
+
+	/// Link to the thermal radiometric image.
+	property thermal_image_url
+		dataType: string
+		lineageTag: 9a388e87-d571-4549-b608-42730f1cf7ca
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.image_url_thermal
+
+		synonym 'thermal image'
+
+		synonym 'ir image url'
+
+	/// Calculated power loss due to this defect.
+	property estimated_power_loss_watts
+		dataType: double
+		lineageTag: 31f374b5-8466-4179-b744-976e90ba60d4
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.estimated_power_loss_watts
+
+		synonym 'power loss'
+
+		synonym 'estimated loss'
+
+	/// True if a human analyst confirmed the AI finding.
+	property human_verified
+		dataType: boolean
+		lineageTag: a0047c51-cc9f-4218-91d5-ab69493a2b92
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.human_verified
+
+		synonym verified
+
+		synonym 'human confirmation'
+
+	/// True if this finding triggered an automatic work order.
+	property work_order_generated
+		dataType: boolean
+		lineageTag: bb4672a9-b7cf-49f8-95c4-96a517e92514
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.work_order_generated
+
+		synonym 'work order flag'
+
+		synonym 'created work order'
+
+	/// Brand of the defective panel.
+	property module_manufacturer_name
+		dataType: string
+		lineageTag: c5ac6f46-dcf5-4476-ba88-2a8c75c441e9
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.module_manufacturer
+
+		synonym 'module brand'
+
+		synonym 'panel manufacturer'
+
+	/// Physical row number in the block.
+	property row_number
+		dataType: int64
+		lineageTag: 77f4e641-187f-4553-992c-e8e2434d6d3b
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.row_number
+
+		synonym row
+
+		synonym 'block row'
+
+	/// Why a human rejected the finding, if applicable.
+	property rejection_reason
+		dataType: string
+		lineageTag: a72f1741-cd90-48ec-b8d2-273c213a6e0d
+
+		backingConfiguration
+			valueColumn: drone_inspection_finding.rejection_reason
+
+		synonym rejection
+
+		synonym 'reject reason'
+
+	synonym 'inspection finding'
+
+	synonym 'drone finding'
+
+	synonym 'defect finding'
+
+	synonym 'aerial finding'
+
+	synonym 'issue finding'
+

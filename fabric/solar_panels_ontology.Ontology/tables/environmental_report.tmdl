@@ -1,0 +1,96 @@
+table environmental_report
+	lineageTag: 46747677-0bb3-4f8b-85a0-261ea2b22d69
+
+	column ReportNum
+		dataType: string
+		lineageTag: d83eb9f6-d81e-4429-b774-6af4f68ff6ad
+		sourceColumn: ReportNum
+
+	column FacilityTag
+		dataType: string
+		lineageTag: c87c7425-9599-4f70-acf9-12c9296543c8
+		sourceColumn: FacilityTag
+
+	column reporting_year
+		dataType: int64
+		lineageTag: 44ff8d7a-e060-4160-88c1-b565a6597aa1
+		sourceColumn: reporting_year
+
+	column QUARTER
+		dataType: string
+		lineageTag: 72f2b43d-8b27-4681-973e-a8565946851e
+		sourceColumn: QUARTER
+
+	column report_status
+		dataType: string
+		lineageTag: b910fd01-127a-4dab-8923-6af5c5759707
+		sourceColumn: report_status
+
+	column SUBMITTED_DATE
+		dataType: dateTime
+		lineageTag: e8f3821e-b8c6-473f-b5c0-974170532943
+		sourceColumn: SUBMITTED_DATE
+
+	column water_usage_liters
+		dataType: string
+		lineageTag: da44ae24-a5f5-4bf4-a689-096b11a5649d
+		sourceColumn: water_usage_liters
+
+	column carbon_footprint_tons
+		dataType: string
+		lineageTag: 7d308980-d017-4129-b2ce-793e24ac4fc5
+		sourceColumn: carbon_footprint_tons
+
+	column WASTE_RECYCLED_KG
+		dataType: string
+		lineageTag: 4d6e7a76-bf0a-4fb2-b960-1f71b8a0c624
+		sourceColumn: WASTE_RECYCLED_KG
+
+	column land_impact_notes
+		dataType: string
+		lineageTag: 85817590-e63c-439b-8565-fd8bfd80b56f
+		sourceColumn: land_impact_notes
+
+	column WILDLIFE_INCIDENTS
+		dataType: int64
+		lineageTag: b234a16a-8a48-4975-b64c-c5ad7229d2af
+		sourceColumn: WILDLIFE_INCIDENTS
+
+	column community_summary
+		dataType: string
+		lineageTag: be80a01d-1c21-44ca-b447-791642ea1724
+		sourceColumn: community_summary
+
+	column REPORT_AUTHOR
+		dataType: string
+		lineageTag: 48199650-7621-4604-8d20-4aa1a08bcb44
+		sourceColumn: REPORT_AUTHOR
+
+	column verified_by
+		dataType: string
+		lineageTag: 19acbebe-e45c-47f3-839e-2fac92eb4b98
+		sourceColumn: verified_by
+
+	partition environmental_report = entity
+		mode: directLake
+		source
+			entityName: environmental_reports
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_SqlEndpoint = yjvisctaakaudk3fwmoorna3na-6ovvmusdpcoediskzzj5oc72my.datawarehouse.fabric.microsoft.com
+
+		annotation ONT_SqlDatabase = solar_panels_data
+
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+

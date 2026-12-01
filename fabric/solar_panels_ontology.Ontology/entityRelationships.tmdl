@@ -1,0 +1,224 @@
+/// Each plant uses a panel model referenced by its module hook code.
+entityRelationship plant_has_panel_model
+	label: plant_has_panel_model
+	lineageTag: 26a97efa-9a4b-4e28-b644-daf08c498ef0
+	fromEntity: plant
+	toEntity: panel_model
+
+	backingConfiguration
+		relationship: plant_has_panel_model_join
+
+	synonym 'plant panel model'
+
+	synonym 'uses panel model'
+
+	synonym 'plant model link'
+
+/// Each battery storage unit belongs to a plant site.
+entityRelationship plant_has_battery_storage_unit
+	label: plant_has_battery_storage_unit
+	lineageTag: 996bec09-2cc9-42e0-b4d2-a3b03a7699a8
+	fromEntity: plant
+	toEntity: battery_storage_unit
+
+	backingConfiguration
+		relationship: plant_has_battery_storage_unit_join
+
+	synonym 'plant battery storage'
+
+	synonym 'site storage unit'
+
+	synonym 'plant has BESS'
+
+/// Each inverter is installed at a plant site.
+entityRelationship plant_has_inverter
+	label: plant_has_inverter
+	lineageTag: ea53ecdb-9c7b-4a3e-a9de-d24bd46ebf6a
+	fromEntity: plant
+	toEntity: inverter
+
+	backingConfiguration
+		relationship: plant_has_inverter_join
+
+	synonym 'plant inverter'
+
+	synonym 'site inverter'
+
+	synonym 'installed at site'
+
+/// Each inverter instance references an inverter model.
+entityRelationship inverter_uses_inverter_model
+	label: inverter_uses_inverter_model
+	lineageTag: 794bc946-14dd-4118-9670-0cc45a6c6a70
+	fromEntity: inverter
+	toEntity: inverter_model
+
+	backingConfiguration
+		relationship: inverter_uses_inverter_model_join
+
+	synonym 'inverter model'
+
+	synonym 'uses model'
+
+	synonym 'model reference'
+
+/// Each environmental report is filed for a plant facility.
+entityRelationship plant_has_environmental_report
+	label: plant_has_environmental_report
+	lineageTag: 34030c23-f9dd-4744-908a-68c2be128f2c
+	fromEntity: plant
+	toEntity: environmental_report
+
+	backingConfiguration
+		relationship: plant_has_environmental_report_join
+
+	synonym 'plant environmental report'
+
+	synonym 'facility report'
+
+	synonym 'site report'
+
+/// Each work order is associated with a plant.
+entityRelationship plant_has_work_order
+	label: plant_has_work_order
+	lineageTag: 77a9d6ba-08c5-4163-a9c1-4ae676cc3c9d
+	fromEntity: plant
+	toEntity: work_order
+
+	backingConfiguration
+		relationship: plant_has_work_order_join
+
+	synonym 'plant work order'
+
+	synonym 'site work order'
+
+	synonym 'maintenance order'
+
+/// Each compliance audit is performed for a plant.
+entityRelationship plant_has_compliance_audit
+	label: plant_has_compliance_audit
+	lineageTag: 3934e765-fd5f-46a7-b77a-d9d55ab8f988
+	fromEntity: plant
+	toEntity: compliance_audit
+
+	backingConfiguration
+		relationship: plant_has_compliance_audit_join
+
+	synonym 'plant audit'
+
+	synonym 'site compliance audit'
+
+	synonym 'facility audit'
+
+/// Each drone flight log belongs to a plant site.
+entityRelationship plant_has_drone_flight_log
+	label: plant_has_drone_flight_log
+	lineageTag: 16daf6f6-dac5-467c-868b-aec2b6522cf9
+	fromEntity: plant
+	toEntity: drone_flight_log
+
+	backingConfiguration
+		relationship: plant_has_drone_flight_log_join
+
+	synonym 'plant flight log'
+
+	synonym 'site flight log'
+
+	synonym 'drone inspection log'
+
+/// Each drone inspection finding comes from a drone flight log.
+entityRelationship drone_flight_log_has_finding
+	label: drone_flight_log_has_finding
+	lineageTag: 410fca00-fb0d-4f8a-99e5-ef6527ac1012
+	fromEntity: drone_flight_log
+	toEntity: drone_inspection_finding
+
+	backingConfiguration
+		relationship: drone_flight_log_has_finding_join
+
+	synonym 'flight finding'
+
+	synonym 'inspection finding link'
+
+	synonym 'drone finding'
+
+/// Each electrical performance snapshot is associated with a plant.
+entityRelationship plant_has_electrical_performance
+	label: plant_has_electrical_performance
+	lineageTag: 5892cf53-df4c-4b8e-a7d4-103d65d3a059
+	fromEntity: plant
+	toEntity: electrical_performance
+
+	backingConfiguration
+		relationship: plant_has_electrical_performance_join
+
+	synonym 'plant electrical performance'
+
+	synonym 'site electrical telemetry'
+
+	synonym 'performance snapshot'
+
+/// Each operational metric snapshot is associated with a plant.
+entityRelationship plant_has_operational_metric
+	label: plant_has_operational_metric
+	lineageTag: 61b1615a-e79e-40d7-a498-5cb4b905fb6c
+	fromEntity: plant
+	toEntity: operational_metric
+
+	backingConfiguration
+		relationship: plant_has_operational_metric_join
+
+	synonym 'plant operational metric'
+
+	synonym 'site ops telemetry'
+
+	synonym 'operating snapshot'
+
+/// Each mechanical condition snapshot is associated with a plant.
+entityRelationship plant_has_mechanical_condition
+	label: plant_has_mechanical_condition
+	lineageTag: ff5a554e-0662-40dc-8794-cc83f381d267
+	fromEntity: plant
+	toEntity: mechanical_condition
+
+	backingConfiguration
+		relationship: plant_has_mechanical_condition_join
+
+	synonym 'plant mechanical condition'
+
+	synonym 'site mechanical telemetry'
+
+	synonym 'mechanical snapshot'
+
+/// Each environmental condition snapshot is associated with a plant.
+entityRelationship plant_has_environmental_condition
+	label: plant_has_environmental_condition
+	lineageTag: 14558539-d2fa-49a2-9063-2f34d624d42c
+	fromEntity: plant
+	toEntity: environmental_condition
+
+	backingConfiguration
+		relationship: plant_has_environmental_condition_join
+
+	synonym 'plant environmental condition'
+
+	synonym 'site environmental telemetry'
+
+	synonym 'weather snapshot'
+
+/// Each alert snapshot is associated with a plant.
+entityRelationship plant_has_alert
+	label: plant_has_alert
+	lineageTag: 5eb21a0b-1453-437c-9a4c-9224f3b6d0e9
+	fromEntity: plant
+	toEntity: alert
+
+	backingConfiguration
+		relationship: plant_has_alert_join
+
+	synonym 'plant alert'
+
+	synonym 'site alert'
+
+	synonym 'alert snapshot'
+

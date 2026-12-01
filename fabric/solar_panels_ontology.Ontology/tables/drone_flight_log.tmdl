@@ -1,0 +1,116 @@
+table drone_flight_log
+	lineageTag: 103bef52-c5ad-4ecd-83b8-e43c2001f667
+
+	column flight_log_id
+		dataType: string
+		lineageTag: 88997bd0-037f-4068-9e2f-d651bdc265be
+		sourceColumn: flight_log_id
+
+	column site_ref
+		dataType: string
+		lineageTag: 03bfd7e4-8d0a-405d-9284-a8aed0e6e23d
+		sourceColumn: site_ref
+
+	column pilot_ref
+		dataType: string
+		lineageTag: a6efca99-c7bb-4a81-a6cf-eb1c6414ac49
+		sourceColumn: pilot_ref
+
+	column duration_minutes
+		dataType: double
+		lineageTag: ba3e6b0e-a7a1-46b8-91c1-d98f3c502e9b
+		sourceColumn: duration_minutes
+
+	column drone_model
+		dataType: string
+		lineageTag: 384669c9-4161-4f7e-8b4b-c0e45b6df8aa
+		sourceColumn: drone_model
+
+	column battery_start_pct
+		dataType: int64
+		lineageTag: 7a82cc32-698b-411e-9b1f-99fbca1685e0
+		sourceColumn: battery_start_pct
+
+	column max_altitude_meters
+		dataType: double
+		lineageTag: bdcc449f-9d58-49c7-9269-f082c4317e58
+		sourceColumn: max_altitude_meters
+
+	column wind_speed_at_altitude
+		dataType: double
+		lineageTag: 53901377-db93-4304-83af-d84292634f40
+		sourceColumn: wind_speed_at_altitude
+
+	column images_captured_count
+		dataType: int64
+		lineageTag: a500cea8-edd7-42ad-be4e-2785d7ef3390
+		sourceColumn: images_captured_count
+
+	column thermal_hotspots_found
+		dataType: int64
+		lineageTag: 571f29b1-0115-4e51-8c70-2de38512385e
+		sourceColumn: thermal_hotspots_found
+
+	column cloud_cover_pct
+		dataType: double
+		lineageTag: 1f55419e-1967-42db-b322-9b1facb2ca7e
+		sourceColumn: cloud_cover_pct
+
+	column flight_path_gpx_url
+		dataType: string
+		lineageTag: 38f65aae-1321-4627-ab48-a59d61081c87
+		sourceColumn: flight_path_gpx_url
+
+	column airspace_permission_id
+		dataType: string
+		lineageTag: 6581e7d3-7e99-4f8a-8a67-1835c70e5b9f
+		sourceColumn: airspace_permission_id
+
+	column crash_incident_flag
+		dataType: boolean
+		lineageTag: 197945b2-9716-4e3c-87f8-658241ccfc41
+		sourceColumn: crash_incident_flag
+
+	column operator_notes
+		dataType: string
+		lineageTag: cba7354c-fbac-4255-9151-957032fc9f82
+		sourceColumn: operator_notes
+
+	column processing_status
+		dataType: string
+		lineageTag: 112d84c0-d2cd-4224-958f-90b6d0f43c8a
+		sourceColumn: processing_status
+
+	column raw_data_size_gb
+		dataType: double
+		lineageTag: 3d907ee3-3b2b-454f-94a4-768e6941b39c
+		sourceColumn: raw_data_size_gb
+
+	column flight_mode
+		dataType: string
+		lineageTag: 4ac8e873-b3a9-4226-88fc-8e615071e8ad
+		sourceColumn: flight_mode
+
+	partition drone_flight_log = entity
+		mode: directLake
+		source
+			entityName: droneflightlogs
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_SqlEndpoint = yjvisctaakaudk3fwmoorna3na-6ovvmusdpcoediskzzj5oc72my.datawarehouse.fabric.microsoft.com
+
+		annotation ONT_SqlDatabase = solar_panels_data
+
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+

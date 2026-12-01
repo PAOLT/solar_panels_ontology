@@ -1,0 +1,96 @@
+table plant
+	lineageTag: 3e628600-f7e2-4f42-b72f-d49983994822
+
+	column sitekey
+		dataType: string
+		lineageTag: 2f016f24-dad5-4565-af5c-f3cc9c043233
+		sourceColumn: sitekey
+
+	column sitelabel
+		dataType: string
+		lineageTag: 2f77de02-3719-47e8-998f-1abc29f729c1
+		sourceColumn: sitelabel
+
+	column cap_mw
+		dataType: double
+		lineageTag: c6991909-70c0-4e7f-82ad-e2036f885a53
+		sourceColumn: cap_mw
+
+	column goliveon
+		dataType: dateTime
+		lineageTag: a4054f0f-e220-433e-ba7a-fb64fa422f71
+		sourceColumn: goliveon
+
+	column modhook
+		dataType: string
+		lineageTag: fe19d3df-5d87-44e9-9f2c-300cfb2e6bb5
+		sourceColumn: modhook
+
+	column tiltdeg
+		dataType: double
+		lineageTag: d13f0d77-1715-49e8-8e4a-c3276a70a270
+		sourceColumn: tiltdeg
+
+	column azmdeg
+		dataType: double
+		lineageTag: 593fc5a0-3e01-4201-8390-ae53a3580a01
+		sourceColumn: azmdeg
+
+	column recyclenote
+		dataType: string
+		lineageTag: 42917784-46c8-4cea-9f96-178354b70384
+		sourceColumn: recyclenote
+
+	column docstate
+		dataType: string
+		lineageTag: ccf02643-b03d-417e-840f-e7231fbdccbb
+		sourceColumn: docstate
+
+	column warrstate
+		dataType: string
+		lineageTag: c2e7872a-34c2-4be6-90a8-edfff354fe29
+		sourceColumn: warrstate
+
+	column warrclaims
+		dataType: int64
+		lineageTag: b0b71710-051a-4392-906b-77fd09cb619c
+		sourceColumn: warrclaims
+
+	column insurstate
+		dataType: string
+		lineageTag: 36441cfd-2ef2-4ce2-9d2b-17c750bf60a8
+		sourceColumn: insurstate
+
+	column complyflag
+		dataType: string
+		lineageTag: 79abb6da-5e3a-49da-8d9d-92e7f8a53864
+		sourceColumn: complyflag
+
+	column envtag
+		dataType: string
+		lineageTag: 6137fa81-308e-4d12-a286-eaf0444d442b
+		sourceColumn: envtag
+
+	partition plant = entity
+		mode: directLake
+		source
+			entityName: plants
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_SqlEndpoint = yjvisctaakaudk3fwmoorna3na-6ovvmusdpcoediskzzj5oc72my.datawarehouse.fabric.microsoft.com
+
+		annotation ONT_SqlDatabase = solar_panels_data
+
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+

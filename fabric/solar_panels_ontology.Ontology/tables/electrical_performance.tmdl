@@ -1,0 +1,74 @@
+table electrical_performance
+	lineageTag: 2ae834fb-2f4d-48c7-ab56-8d8a5e91f45d
+
+	column snapkey
+		dataType: string
+		lineageTag: cfc5e4fb-5b75-42ad-9841-18dcd773520f
+		sourceColumn: snapkey
+
+	column sitetie
+		dataType: string
+		lineageTag: 3518a6c8-a318-4e6a-886c-a21417842d3e
+		sourceColumn: sitetie
+
+	column snapts
+		dataType: dateTime
+		lineageTag: b2b6f0d3-d116-4e07-aa1b-0a71fd8cbfb9
+		sourceColumn: snapts
+
+	column grid
+		dataType: variant
+		lineageTag: 1e3c7cf8-aeab-43b1-be2d-49adeced6349
+		sourceColumn: grid
+
+	column power
+		dataType: variant
+		lineageTag: 7837cc50-c938-4c0b-8e91-4fcdb626f762
+		sourceColumn: power
+
+	column inverter
+		dataType: variant
+		lineageTag: b8eefdb2-876a-4fb7-8512-26dab27ae195
+		sourceColumn: inverter
+
+	column iv_curve
+		dataType: variant
+		lineageTag: bd1b1833-48f0-4dde-8791-2c2866c51773
+		sourceColumn: iv_curve
+
+	column efficiency
+		dataType: variant
+		lineageTag: 6e67b35f-b252-42de-bcc4-6dafd21e3a41
+		sourceColumn: efficiency
+
+	column energy_yield
+		dataType: variant
+		lineageTag: 9a7ecfc0-4a00-4404-b116-01bd688d66b8
+		sourceColumn: energy_yield
+
+	partition electrical_performance = m
+		mode: directQuery
+		source =
+				let
+				    Source = AzureDataExplorer.Contents("https://trd-cp6hz5fmrqv0c9d3da.z7.kusto.fabric.microsoft.com", "solar_panels_events", "silver_electrical_performance", [])
+				in
+				    Source
+
+		annotation ONT_WorkspaceId = 5256abf3-7843-419c-a24a-ce53d70bfa66
+
+		annotation ONT_ItemId = 4f283582-2636-45c7-96f1-f037fc4dda45
+
+		annotation ONT_ItemKind = Eventhouse
+
+		annotation ONT_ItemName = solar_panels_events
+
+		annotation ONT_WorkspaceName = solar_panels
+
+		annotation ONT_KustoClusterUri = https://trd-cp6hz5fmrqv0c9d3da.z7.kusto.fabric.microsoft.com
+
+		annotation ONT_KustoDatabase = solar_panels_events
+
+		annotation ONT_KustoTable = silver_electrical_performance
+
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+

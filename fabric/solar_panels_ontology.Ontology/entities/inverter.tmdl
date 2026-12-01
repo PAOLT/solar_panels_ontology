@@ -1,0 +1,198 @@
+/// A deployed inverter asset with installation, commissioning, status, service, network, and location attributes.
+entity inverter
+	lineageTag: bc5daf71-0e35-482e-a474-e826ea42cb97
+	backingTable: inverter
+	keyProperty: inverter_serial_number
+
+	/// Unique serial number of an individual inverter unit.
+	property inverter_serial_number
+		dataType: string
+		lineageTag: 665af2b6-e914-45b1-89a9-5f0b94d5ffd7
+
+		backingConfiguration
+			valueColumn: inverter.SerialNum
+
+		synonym 'serial number'
+
+		synonym 'inverter serial'
+
+		synonym 'asset serial'
+
+	/// Reference to the plant where the inverter is installed.
+	property plant_id
+		dataType: string
+		lineageTag: 05972555-741f-45d7-9d2e-12a765fc2587
+
+		backingConfiguration
+			valueColumn: inverter.SiteLocation
+
+		synonym 'site location'
+
+		synonym 'plant reference'
+
+		synonym 'site id'
+
+	/// Foreign key reference to the inverter model.
+	property inverter_model_id
+		dataType: string
+		lineageTag: 901bc8f2-0b6c-4be7-a83d-91a145cdffe8
+
+		backingConfiguration
+			valueColumn: inverter.ModelIdentifier
+
+		synonym 'model id'
+
+		synonym 'model reference'
+
+		synonym 'inverter model'
+
+	/// The date the inverter was physically installed.
+	property installation_date
+		dataType: dateTime
+		lineageTag: 8f48d3cc-7851-4f62-b107-7dd8528aaf82
+
+		backingConfiguration
+			valueColumn: inverter.installDate
+
+		synonym 'install date'
+
+		synonym 'installed date'
+
+	/// The date the inverter was officially commissioned and began operation.
+	property commission_date
+		dataType: dateTime
+		lineageTag: 0b71dac9-5dee-46c5-a38e-ab19a319ea7b
+
+		backingConfiguration
+			valueColumn: inverter.COMMISSION_DATE
+
+		synonym 'commissioning date'
+
+		synonym 'go live date'
+
+	/// The date the inverter was taken out of service.
+	property decommission_date
+		dataType: dateTime
+		lineageTag: 83da087a-a770-4918-a2a8-d7906c52027b
+
+		backingConfiguration
+			valueColumn: inverter.decommission_date
+
+		synonym 'retirement date'
+
+		synonym 'end of service date'
+
+	/// The current operational status of the inverter.
+	property asset_status
+		dataType: string
+		lineageTag: d77d1dd6-cf46-4518-8c39-e56e4837acda
+
+		backingConfiguration
+			valueColumn: inverter.ASSET_STATUS
+
+		synonym status
+
+		synonym 'operational status'
+
+		synonym 'asset state'
+
+	/// The specific physical location of the inverter within the plant.
+	property plant_location
+		dataType: string
+		lineageTag: 5aa08640-b4c6-4a11-8c4a-8b3596c571ac
+
+		backingConfiguration
+			valueColumn: inverter.location_in_plant
+
+		synonym location
+
+		synonym 'site location'
+
+		synonym 'in-plant location'
+
+	/// The current firmware version installed on the inverter.
+	property firmware_version
+		dataType: string
+		lineageTag: 69ad5f25-9e9d-45da-9fc5-caca561f8c61
+
+		backingConfiguration
+			valueColumn: inverter.firmware_ver
+
+		synonym firmware
+
+		synonym 'software version'
+
+	/// The IP address of the inverter on the local network.
+	property ip_address
+		dataType: string
+		lineageTag: 5d4998ab-67d2-4765-b2d4-ef3b6b864b86
+
+		backingConfiguration
+			valueColumn: inverter.IP_ADDR
+
+		synonym 'ip addr'
+
+		synonym 'network address'
+
+		synonym ip
+
+	/// The date of the last maintenance service performed on the inverter.
+	property last_service_date
+		dataType: dateTime
+		lineageTag: aa6838e5-cc48-4f2a-b555-e74acf53fc0b
+
+		backingConfiguration
+			valueColumn: inverter.LAST_SERVICE
+
+		synonym 'last service'
+
+		synonym 'service date'
+
+	/// The date the next scheduled maintenance is due.
+	property next_service_due_date
+		dataType: dateTime
+		lineageTag: 1f69098d-f27d-48e1-b497-ecbc2604b885
+
+		backingConfiguration
+			valueColumn: inverter.next_service_due
+
+		synonym 'next service due'
+
+		synonym 'service due date'
+
+	/// The original purchase cost of the inverter unit.
+	property purchase_cost
+		dataType: string
+		lineageTag: 2d253a21-6c93-4f23-9a8c-2e1c25c9027d
+
+		backingConfiguration
+			valueColumn: inverter.COST
+
+		synonym cost
+
+		synonym 'acquisition cost'
+
+	/// The precise geographic coordinates of the installed inverter.
+	property geolocation
+		dataType: string
+		lineageTag: f389c9ea-d9c3-4911-beb3-1feb59ded541
+
+		backingConfiguration
+			valueColumn: inverter.geolocation
+
+		synonym 'geo location'
+
+		synonym coordinates
+
+		synonym 'gps location'
+
+	synonym 'solar inverter'
+
+	synonym 'power inverter'
+
+	synonym PCS
+
+	synonym 'inverter asset'
+
+	synonym converter
+

@@ -1,0 +1,64 @@
+table mechanical_condition
+	lineageTag: 12a76eec-0b6a-4009-a93f-f35b8207390a
+
+	column snapkey
+		dataType: string
+		lineageTag: 65339d2e-ef05-4b77-b58f-df57c5bca536
+		sourceColumn: snapkey
+
+	column sitetie
+		dataType: string
+		lineageTag: ab197eb6-5621-48e8-810b-28218280b7e7
+		sourceColumn: sitetie
+
+	column snapts
+		dataType: dateTime
+		lineageTag: 22455089-e8ad-4526-85bf-fd4f18c7dfa9
+		sourceColumn: snapts
+
+	column tracker
+		dataType: variant
+		lineageTag: b64f8dfd-e93f-483a-9b59-6449b147376b
+		sourceColumn: tracker
+
+	column module_surface
+		dataType: variant
+		lineageTag: 796992d1-ad9b-40e1-bbbe-af7393a976df
+		sourceColumn: module_surface
+
+	column mount_cleaning
+		dataType: variant
+		lineageTag: 6fb7128c-e5cd-4d57-99ba-3ba9138c2ecc
+		sourceColumn: mount_cleaning
+
+	column electrical_integrity
+		dataType: variant
+		lineageTag: 60225af4-1563-4e02-9f36-f20748ce3b53
+		sourceColumn: electrical_integrity
+
+	partition mechanical_condition = m
+		mode: directQuery
+		source =
+				let
+				    Source = AzureDataExplorer.Contents("https://trd-cp6hz5fmrqv0c9d3da.z7.kusto.fabric.microsoft.com", "solar_panels_events", "silver_mechanical_condition", [])
+				in
+				    Source
+
+		annotation ONT_WorkspaceId = 5256abf3-7843-419c-a24a-ce53d70bfa66
+
+		annotation ONT_ItemId = 4f283582-2636-45c7-96f1-f037fc4dda45
+
+		annotation ONT_ItemKind = Eventhouse
+
+		annotation ONT_ItemName = solar_panels_events
+
+		annotation ONT_WorkspaceName = solar_panels
+
+		annotation ONT_KustoClusterUri = https://trd-cp6hz5fmrqv0c9d3da.z7.kusto.fabric.microsoft.com
+
+		annotation ONT_KustoDatabase = solar_panels_events
+
+		annotation ONT_KustoTable = silver_mechanical_condition
+
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+

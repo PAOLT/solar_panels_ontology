@@ -1,0 +1,216 @@
+/// A solar plant site with capacity, commissioning, orientation, compliance, insurance, and warranty attributes.
+entity plant
+	lineageTag: c29b9d35-4fa5-4225-ac89-7ce54ea8b148
+	backingTable: plant
+	keyProperty: plant_id
+
+	/// Unique identifier for the solar power plant.
+	property plant_id
+		dataType: string
+		lineageTag: e53df0f9-de98-4c11-a599-8e7c34d4bde8
+
+		backingConfiguration
+			valueColumn: plant.sitekey
+
+		synonym 'site key'
+
+		synonym 'site identifier'
+
+		synonym 'plant key'
+
+		synonym 'plant identifier'
+
+	/// Name or description of the solar facility.
+	property plant_name
+		dataType: string
+		lineageTag: 13fdbb1f-ec35-44f4-aa56-b7eac09bea4f
+
+		backingConfiguration
+			valueColumn: plant.sitelabel
+
+		synonym 'site name'
+
+		synonym 'facility name'
+
+		synonym 'plant label'
+
+		synonym 'solar plant name'
+
+	/// Total installed capacity in megawatts.
+	property capacity_mw
+		dataType: double
+		lineageTag: 72bbb5b4-0709-4b59-bd7a-970724e1ee74
+
+		backingConfiguration
+			valueColumn: plant.cap_mw
+
+		synonym 'installed capacity'
+
+		synonym 'plant capacity'
+
+		synonym 'MW capacity'
+
+	/// Date when the plant became operational.
+	property go_live_date
+		dataType: dateTime
+		lineageTag: a9a69841-8ddd-4d00-975e-756181c58f83
+
+		backingConfiguration
+			valueColumn: plant.goliveon
+
+		synonym 'commissioned date'
+
+		synonym 'start date'
+
+		synonym 'operational date'
+
+	/// Foreign-key referencing the solar panel model used by the plant.
+	property panel_model_id
+		dataType: string
+		lineageTag: 225cfb65-6ef9-4356-a26d-04acb5600b11
+
+		backingConfiguration
+			valueColumn: plant.modhook
+
+		synonym 'model link'
+
+		synonym 'panel model reference'
+
+		synonym 'module model id'
+
+	/// Angle of panel tilt from horizontal.
+	property tilt_angle_deg
+		dataType: double
+		lineageTag: 12b04792-526a-42c5-babb-5fb49334685c
+
+		backingConfiguration
+			valueColumn: plant.tiltdeg
+
+		synonym 'tilt angle'
+
+		synonym 'panel tilt'
+
+		synonym 'tilt degrees'
+
+	/// Panel orientation relative to true north.
+	property azimuth_deg
+		dataType: double
+		lineageTag: 2f25ea05-8742-47d3-b9ea-b57d4bf6f2ee
+
+		backingConfiguration
+			valueColumn: plant.azmdeg
+
+		synonym 'azimuth angle'
+
+		synonym orientation
+
+		synonym 'bearing degrees'
+
+	/// Status of the panel recycling program.
+	property recycling_program_status
+		dataType: string
+		lineageTag: 73eed2a1-d8e2-4010-9a75-c1486df1d10f
+
+		backingConfiguration
+			valueColumn: plant.recyclenote
+
+		synonym 'recycling status'
+
+		synonym 'recycling note'
+
+		synonym 'recycle program status'
+
+	/// Completeness status of plant documentation.
+	property documentation_status
+		dataType: string
+		lineageTag: 92050200-f75b-4589-8868-11825a5035b1
+
+		backingConfiguration
+			valueColumn: plant.docstate
+
+		synonym 'document status'
+
+		synonym 'docs status'
+
+		synonym 'documentation state'
+
+	/// Current status of equipment warranty.
+	property warranty_status
+		dataType: string
+		lineageTag: 53736bd9-9e52-4bea-ab7d-a54f68c0d0f6
+
+		backingConfiguration
+			valueColumn: plant.warrstate
+
+		synonym 'warranty state'
+
+		synonym 'warranty condition'
+
+		synonym 'warranty coverage status'
+
+	/// Number of warranty claims made.
+	property warranty_claim_count
+		dataType: int64
+		lineageTag: f944061a-fa25-4dc2-b9b5-5cabe667b43e
+
+		backingConfiguration
+			valueColumn: plant.warrclaims
+
+		synonym 'claim count'
+
+		synonym 'warranty claims'
+
+		synonym 'number of claims'
+
+	/// Current insurance coverage status.
+	property insurance_status
+		dataType: string
+		lineageTag: baa985de-4f18-41cd-829e-cad6c53ad59c
+
+		backingConfiguration
+			valueColumn: plant.insurstate
+
+		synonym 'insurance state'
+
+		synonym 'coverage status'
+
+		synonym 'insurance coverage'
+
+	/// Compliance status with regulations.
+	property compliance_status
+		dataType: string
+		lineageTag: 96438f62-fe06-41b7-bebe-cf525ff8a5b1
+
+		backingConfiguration
+			valueColumn: plant.complyflag
+
+		synonym 'compliance flag'
+
+		synonym 'regulatory status'
+
+		synonym 'compliance state'
+
+	/// Environmental impact classification.
+	property environmental_impact_classification
+		dataType: string
+		lineageTag: 4c0dce38-c5f9-4c34-9cf8-3f1f403de895
+
+		backingConfiguration
+			valueColumn: plant.envtag
+
+		synonym 'environment tag'
+
+		synonym 'impact class'
+
+		synonym 'environmental class'
+
+	synonym 'solar plant'
+
+	synonym site
+
+	synonym facility
+
+	synonym 'plant site'
+
+	synonym 'PV plant'
+

@@ -1,0 +1,124 @@
+/// A photovoltaic panel model with manufacturer, output, efficiency, degradation, temperature coefficient, and nominal operating temperature attributes.
+entity panel_model
+	lineageTag: 0d501c28-ad0f-490f-8dd4-b7d59aeeb9e5
+	backingTable: panel_model
+	keyProperty: panel_model_id
+
+	/// Unique identifier for the solar panel model.
+	property panel_model_id
+		dataType: string
+		lineageTag: ab683bae-fe04-471b-88ec-e183d9841d36
+
+		backingConfiguration
+			valueColumn: panel_model.modkey
+
+		synonym 'model key'
+
+		synonym 'model identifier'
+
+		synonym 'panel model key'
+
+	/// Manufacturer of the solar panel.
+	property manufacturer_name
+		dataType: string
+		lineageTag: 08b0c5dd-3dcb-4f6d-bd3e-aef5c22c481c
+
+		backingConfiguration
+			valueColumn: panel_model.makertag
+
+		synonym maker
+
+		synonym brand
+
+		synonym manufacturer
+
+	/// Type of solar panel technology used.
+	property panel_technology
+		dataType: string
+		lineageTag: 51b2c2ad-e9e9-4c61-bf2c-c9b5cfe6c545
+
+		backingConfiguration
+			valueColumn: panel_model.pnlkind
+
+		synonym 'technology type'
+
+		synonym 'module technology'
+
+		synonym 'panel type'
+
+	/// Maximum power output in watts under standard test conditions.
+	property rated_power_w
+		dataType: double
+		lineageTag: 8d9091ca-6dbe-434d-abf3-07bad03b29d2
+
+		backingConfiguration
+			valueColumn: panel_model.rated_w
+
+		synonym 'rated watts'
+
+		synonym 'power rating'
+
+		synonym 'module wattage'
+
+	/// Percentage efficiency of energy conversion.
+	property efficiency_pct
+		dataType: double
+		lineageTag: fec5b10b-0a3d-4d7a-b930-8cee84131d90
+
+		backingConfiguration
+			valueColumn: panel_model.effpct
+
+		synonym efficiency
+
+		synonym 'conversion efficiency'
+
+	/// Annual power output degradation rate.
+	property annual_degradation_rate_pct
+		dataType: double
+		lineageTag: a2032406-2078-4b30-b541-10d177817d73
+
+		backingConfiguration
+			valueColumn: panel_model.degyrrate
+
+		synonym 'degradation rate'
+
+		synonym 'yearly degradation'
+
+		synonym 'degradation percent'
+
+	/// Temperature coefficient of power.
+	property temperature_coefficient
+		dataType: double
+		lineageTag: 848746bc-3313-4298-aca7-53fd75b1f6bd
+
+		backingConfiguration
+			valueColumn: panel_model.tempcoeff
+
+		synonym 'temp coefficient'
+
+		synonym 'power temp coefficient'
+
+	/// Normal operating temperature range.
+	property nominal_operating_temperature_c
+		dataType: string
+		lineageTag: f1d0476a-4f98-48ae-8fae-1c6e0c733c96
+
+		backingConfiguration
+			valueColumn: panel_model.nomoptempc
+
+		synonym 'nominal operating temperature'
+
+		synonym 'operating temperature'
+
+		synonym NOCT
+
+	synonym 'panel type'
+
+	synonym 'solar panel model'
+
+	synonym 'PV module model'
+
+	synonym 'module model'
+
+	synonym 'module type'
+

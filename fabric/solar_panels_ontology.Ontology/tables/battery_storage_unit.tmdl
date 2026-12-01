@@ -1,0 +1,111 @@
+table battery_storage_unit
+	lineageTag: 445e7fb7-2161-4bc6-9acf-e8c68569ad3a
+
+	column storage_unit_id
+		dataType: string
+		lineageTag: e40e0ad9-e6f8-4d36-ba57-aa076340e708
+		sourceColumn: storage_unit_id
+
+	column site_ref
+		dataType: string
+		lineageTag: b5dce412-3fdd-4731-b567-af6e51de0010
+		sourceColumn: site_ref
+
+	column manufacturer_ref
+		dataType: string
+		lineageTag: ad39f5fb-b8e8-4d44-9eb5-f1700cc94022
+		sourceColumn: manufacturer_ref
+
+	column rated_capacity_kwh
+		dataType: double
+		lineageTag: eb228360-172c-4319-b3f5-5d83747fcf2e
+		sourceColumn: rated_capacity_kwh
+
+	column rated_power_kw
+		dataType: double
+		lineageTag: ef8fe28b-ed61-4ceb-9de6-ee423717dddc
+		sourceColumn: rated_power_kw
+
+	column chemistry_type
+		dataType: string
+		lineageTag: 149ecf1a-61b1-46ff-a045-c1f79e7569db
+		sourceColumn: chemistry_type
+
+	column current_soc_pct
+		dataType: double
+		lineageTag: 8364d7f3-ba18-436c-86c3-be8887d0e603
+		sourceColumn: current_soc_pct
+
+	column state_of_health_pct
+		dataType: double
+		lineageTag: 0b087776-2d05-44bd-a923-014e7ab8f82c
+		sourceColumn: state_of_health_pct
+
+	column cycle_count
+		dataType: int64
+		lineageTag: 2fa24f3f-43a3-4d23-9d24-f31e7da0abda
+		sourceColumn: cycle_count
+
+	column internal_temp_c
+		dataType: double
+		lineageTag: 549531d5-5d75-42cf-9ebf-b0e61e0700b6
+		sourceColumn: internal_temp_c
+
+	column cooling_system_status
+		dataType: string
+		lineageTag: e56542d4-40a1-45e7-bec5-fdcaf2eee543
+		sourceColumn: cooling_system_status
+
+	column coupling_type
+		dataType: string
+		lineageTag: dd0e515e-a75e-49c9-a9e2-c93da3ac39a8
+		sourceColumn: coupling_type
+
+	column depth_of_discharge_limit
+		dataType: double
+		lineageTag: 7dedc6e9-01eb-4afb-9102-c55db4b7640e
+		sourceColumn: depth_of_discharge_limit
+
+	column purchase_cost_usd
+		dataType: double
+		lineageTag: 1947c5bb-a910-4b9c-9112-8d0ff7f43bda
+		sourceColumn: purchase_cost_usd
+
+	column firmware_version
+		dataType: string
+		lineageTag: 58ae89bc-43d6-462e-ae9d-b43fe055d190
+		sourceColumn: firmware_version
+
+	column grid_services_enabled
+		dataType: boolean
+		lineageTag: 39be7c7c-3331-4e3c-9e42-af6e9a1cc9b2
+		sourceColumn: grid_services_enabled
+
+	column safety_shutdown_count
+		dataType: int64
+		lineageTag: 7c09e9eb-77a9-4f89-af31-81eac86b8c48
+		sourceColumn: safety_shutdown_count
+
+	partition battery_storage_unit = entity
+		mode: directLake
+		source
+			entityName: batterystorageunits
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_SqlEndpoint = yjvisctaakaudk3fwmoorna3na-6ovvmusdpcoediskzzj5oc72my.datawarehouse.fabric.microsoft.com
+
+		annotation ONT_SqlDatabase = solar_panels_data
+
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+

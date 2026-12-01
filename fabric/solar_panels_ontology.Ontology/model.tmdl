@@ -1,4 +1,36 @@
 model Model
 
+ref table plant
+ref table panel_model
+ref table battery_storage_unit
+ref table inverter
+ref table inverter_model
+ref table environmental_report
+ref table work_order
+ref table compliance_audit
+ref table drone_flight_log
+ref table drone_inspection_finding
+ref table electrical_performance
+ref table operational_metric
+ref table mechanical_condition
+ref table environmental_condition
+ref table alert
+
+ref entity plant
+ref entity panel_model
+ref entity battery_storage_unit
+ref entity inverter
+ref entity inverter_model
+ref entity environmental_report
+ref entity work_order
+ref entity compliance_audit
+ref entity drone_flight_log
+ref entity drone_inspection_finding
+ref entity electrical_performance
+ref entity operational_metric
+ref entity mechanical_condition
+ref entity environmental_condition
+ref entity alert
+
 ref namespace default
 

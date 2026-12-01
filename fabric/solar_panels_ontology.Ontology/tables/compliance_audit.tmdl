@@ -1,0 +1,96 @@
+table compliance_audit
+	lineageTag: 80e9ab7a-fcd4-4a9a-983a-3a5e76bb92da
+
+	column AuditTag
+		dataType: string
+		lineageTag: eeec2432-fbc7-4b60-9176-0b4f97a0597c
+		sourceColumn: AuditTag
+
+	column PlantRef
+		dataType: string
+		lineageTag: 6127b408-51a4-47f2-9050-8858210daa96
+		sourceColumn: PlantRef
+
+	column auditDate
+		dataType: dateTime
+		lineageTag: 741d0f20-6047-4cb0-9288-fd33f0371060
+		sourceColumn: auditDate
+
+	column AUDIT_TYPE
+		dataType: string
+		lineageTag: eda6b587-d907-4630-9556-c888780aad3d
+		sourceColumn: AUDIT_TYPE
+
+	column auditingFirm
+		dataType: string
+		lineageTag: ec3c2235-ac23-41cb-a8f9-ad09d19750bf
+		sourceColumn: auditingFirm
+
+	column LEAD_AUDITOR
+		dataType: string
+		lineageTag: d34a4629-67c7-4740-863f-f04182412f2e
+		sourceColumn: LEAD_AUDITOR
+
+	column result
+		dataType: string
+		lineageTag: 3ee1e6dc-07cc-432d-ac1e-30aa7dc95093
+		sourceColumn: result
+
+	column SCORE
+		dataType: double
+		lineageTag: 35205b3b-a286-46f7-a635-3ba6d2acefc3
+		sourceColumn: SCORE
+
+	column major_findings
+		dataType: int64
+		lineageTag: 01303312-3c69-4572-b3dc-0ab79f141285
+		sourceColumn: major_findings
+
+	column MINOR_FINDINGS
+		dataType: int64
+		lineageTag: 28b296cd-139b-4a92-95af-05573382fe67
+		sourceColumn: MINOR_FINDINGS
+
+	column cap_required
+		dataType: boolean
+		lineageTag: 781accac-e678-40e1-b45a-c2761e6009b3
+		sourceColumn: cap_required
+
+	column FOLLOW_UP_DUE
+		dataType: dateTime
+		lineageTag: 597e3806-c71f-4d5c-ad6f-9900bf1ebccb
+		sourceColumn: FOLLOW_UP_DUE
+
+	column report_published
+		dataType: dateTime
+		lineageTag: c299b77b-e268-402f-9ddb-4d3390e1474e
+		sourceColumn: report_published
+
+	column REPORT_URL
+		dataType: string
+		lineageTag: e5a8b88c-f804-4d6c-9e53-790ad29f5016
+		sourceColumn: REPORT_URL
+
+	partition compliance_audit = entity
+		mode: directLake
+		source
+			entityName: compliance_audits
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_SqlEndpoint = yjvisctaakaudk3fwmoorna3na-6ovvmusdpcoediskzzj5oc72my.datawarehouse.fabric.microsoft.com
+
+		annotation ONT_SqlDatabase = solar_panels_data
+
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+

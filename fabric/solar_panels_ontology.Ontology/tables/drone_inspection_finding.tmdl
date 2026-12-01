@@ -1,0 +1,111 @@
+table drone_inspection_finding
+	lineageTag: 1d45da98-88b9-48ca-a428-6c4384604d03
+
+	column finding_id
+		dataType: string
+		lineageTag: 5f4dfccc-a10f-42f0-b0d1-4656dc1f2117
+		sourceColumn: finding_id
+
+	column flight_log_ref
+		dataType: string
+		lineageTag: 01c84229-2673-47dd-9b02-ebde0e7a6992
+		sourceColumn: flight_log_ref
+
+	column panel_string_id
+		dataType: string
+		lineageTag: dbb9185b-86ed-4d31-a547-824d6be0a234
+		sourceColumn: panel_string_id
+
+	column defect_type
+		dataType: string
+		lineageTag: e610115d-5d75-4763-ae1f-fd481c9a371d
+		sourceColumn: defect_type
+
+	column severity_score
+		dataType: int64
+		lineageTag: c0ea2101-f8eb-4f49-b994-769f57cf374f
+		sourceColumn: severity_score
+
+	column confidence_score_pct
+		dataType: double
+		lineageTag: cebf3b04-7e9b-4767-9e2f-76d0caa45321
+		sourceColumn: confidence_score_pct
+
+	column temperature_delta_c
+		dataType: double
+		lineageTag: da787d6c-16c1-48ab-937a-1af006313d6c
+		sourceColumn: temperature_delta_c
+
+	column location_gps_lat
+		dataType: double
+		lineageTag: dc170c2a-10ea-4fe7-a922-7a0fb843d33f
+		sourceColumn: location_gps_lat
+
+	column location_gps_lon
+		dataType: double
+		lineageTag: 86f43812-6ac9-4d74-8e96-fcfaa14b654b
+		sourceColumn: location_gps_lon
+
+	column image_url_rgb
+		dataType: string
+		lineageTag: b95b9fed-7642-456a-9135-083c6395b8c1
+		sourceColumn: image_url_rgb
+
+	column image_url_thermal
+		dataType: string
+		lineageTag: 8d070901-c6d6-476d-83d6-135532b75c21
+		sourceColumn: image_url_thermal
+
+	column estimated_power_loss_watts
+		dataType: double
+		lineageTag: e79baf73-4e72-480f-8c58-1aa3c7713771
+		sourceColumn: estimated_power_loss_watts
+
+	column human_verified
+		dataType: boolean
+		lineageTag: 79138027-2827-4436-9432-4cf42344842f
+		sourceColumn: human_verified
+
+	column work_order_generated
+		dataType: boolean
+		lineageTag: dc3f499d-4541-4ce8-a1be-ebd328944c2c
+		sourceColumn: work_order_generated
+
+	column module_manufacturer
+		dataType: string
+		lineageTag: 226efdfd-7297-4a08-973c-890b4be3df59
+		sourceColumn: module_manufacturer
+
+	column row_number
+		dataType: int64
+		lineageTag: 261331a6-0f4f-44f8-9f4a-f3a87c6c2d80
+		sourceColumn: row_number
+
+	column rejection_reason
+		dataType: string
+		lineageTag: bfc40f67-2398-4b48-884f-e2d138fdb98a
+		sourceColumn: rejection_reason
+
+	partition drone_inspection_finding = entity
+		mode: directLake
+		source
+			entityName: droneinspectionfindings
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_SqlEndpoint = yjvisctaakaudk3fwmoorna3na-6ovvmusdpcoediskzzj5oc72my.datawarehouse.fabric.microsoft.com
+
+		annotation ONT_SqlDatabase = solar_panels_data
+
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+

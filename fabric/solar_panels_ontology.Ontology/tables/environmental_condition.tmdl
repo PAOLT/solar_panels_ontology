@@ -1,0 +1,64 @@
+table environmental_condition
+	lineageTag: 5cff02b5-f37f-4238-af56-887ba4d744a5
+
+	column snapkey
+		dataType: string
+		lineageTag: 8b0061e4-7645-44ee-af7b-22068a6b4f43
+		sourceColumn: snapkey
+
+	column sitetie
+		dataType: string
+		lineageTag: d5d9272f-6678-4049-bf37-e45b69fec702
+		sourceColumn: sitetie
+
+	column snapts
+		dataType: dateTime
+		lineageTag: 575a6acc-259e-4406-a1dd-7111e7e15872
+		sourceColumn: snapts
+
+	column irradiance
+		dataType: variant
+		lineageTag: 4a5be207-c2a6-414b-971b-6fb4f32de22b
+		sourceColumn: irradiance
+
+	column atmospheric
+		dataType: variant
+		lineageTag: 7e7d22be-fbae-48f7-9b32-3c383431a35f
+		sourceColumn: atmospheric
+
+	column temperatures
+		dataType: variant
+		lineageTag: 399adb9f-79c2-4de3-bde9-fcfc4b32f4cb
+		sourceColumn: temperatures
+
+	column wind_rain_snow
+		dataType: variant
+		lineageTag: 9a832e83-5734-472f-82e1-ae13b91bb665
+		sourceColumn: wind_rain_snow
+
+	partition environmental_condition = m
+		mode: directQuery
+		source =
+				let
+				    Source = AzureDataExplorer.Contents("https://trd-cp6hz5fmrqv0c9d3da.z7.kusto.fabric.microsoft.com", "solar_panels_events", "silver_environmental_conditions", [])
+				in
+				    Source
+
+		annotation ONT_WorkspaceId = 5256abf3-7843-419c-a24a-ce53d70bfa66
+
+		annotation ONT_ItemId = 4f283582-2636-45c7-96f1-f037fc4dda45
+
+		annotation ONT_ItemKind = Eventhouse
+
+		annotation ONT_ItemName = solar_panels_events
+
+		annotation ONT_WorkspaceName = solar_panels
+
+		annotation ONT_KustoClusterUri = https://trd-cp6hz5fmrqv0c9d3da.z7.kusto.fabric.microsoft.com
+
+		annotation ONT_KustoDatabase = solar_panels_events
+
+		annotation ONT_KustoTable = silver_environmental_conditions
+
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+

@@ -1,0 +1,250 @@
+/// A battery storage unit installed at a site, including capacity, chemistry, state of charge, health, and safety attributes.
+entity battery_storage_unit
+	lineageTag: 9ffc1819-27db-4545-9e8f-e249f670318e
+	backingTable: battery_storage_unit
+	keyProperty: battery_storage_unit_id
+
+	/// Unique identifier for the battery storage container or unit.
+	property battery_storage_unit_id
+		dataType: string
+		lineageTag: 25c09a90-6ced-4e83-8853-4b1ffafe1d87
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.storage_unit_id
+
+		synonym 'storage unit id'
+
+		synonym 'battery unit id'
+
+		synonym 'bess id'
+
+	/// Reference to the solar plant where this battery is installed.
+	property plant_id
+		dataType: string
+		lineageTag: 430ec64f-fb35-4ee1-98a0-722b675f2954
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.site_ref
+
+		synonym 'site reference'
+
+		synonym 'plant reference'
+
+		synonym 'site id'
+
+	/// Foreign key reference to the asset manufacturer.
+	property manufacturer_code
+		dataType: string
+		lineageTag: 5953460c-8f4c-4a2f-b7f5-47f3d5c59416
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.manufacturer_ref
+
+		synonym 'manufacturer ref'
+
+		synonym 'vendor code'
+
+		synonym 'maker code'
+
+	/// Total energy storage capacity in kWh.
+	property rated_capacity_kwh
+		dataType: double
+		lineageTag: ecb7a597-fb97-4887-8681-aba42afcfc84
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.rated_capacity_kwh
+
+		synonym 'storage capacity'
+
+		synonym 'battery capacity'
+
+		synonym 'capacity kwh'
+
+	/// Maximum power output in kW.
+	property rated_power_kw
+		dataType: double
+		lineageTag: 00192068-611c-4c35-926a-6c286d5a16e8
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.rated_power_kw
+
+		synonym 'power rating'
+
+		synonym 'battery power'
+
+		synonym 'kW rating'
+
+	/// Battery cell chemistry technology.
+	property battery_chemistry
+		dataType: string
+		lineageTag: 6e62327d-ad5f-4322-9467-dcc30a077cf3
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.chemistry_type
+
+		synonym chemistry
+
+		synonym 'cell chemistry'
+
+		synonym 'battery type'
+
+	/// Current State of Charge percentage (0-100).
+	property state_of_charge_pct
+		dataType: double
+		lineageTag: d6159e65-4134-47c0-886f-9670dd6c80ac
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.current_soc_pct
+
+		synonym 'soc pct'
+
+		synonym 'charge percentage'
+
+		synonym 'state of charge'
+
+	/// Current State of Health percentage relative to new.
+	property state_of_health_pct
+		dataType: double
+		lineageTag: 94934c2f-cf81-41d9-8aad-edd30d05801e
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.state_of_health_pct
+
+		synonym 'soh pct'
+
+		synonym 'health percentage'
+
+		synonym 'battery health'
+
+	/// Total number of charge and discharge cycles completed.
+	property cycle_count
+		dataType: int64
+		lineageTag: d8df6ad1-2ed9-403b-9e47-1ec194ffaf24
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.cycle_count
+
+		synonym cycles
+
+		synonym 'charge cycles'
+
+		synonym 'discharge cycles'
+
+	/// Average internal temperature of battery cells in Celsius.
+	property internal_temperature_c
+		dataType: double
+		lineageTag: 56c37c8f-14f2-4f78-8c6f-201aa0bd1925
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.internal_temp_c
+
+		synonym 'internal temp'
+
+		synonym 'battery temperature'
+
+		synonym 'cell temperature'
+
+	/// Operational status of the HVAC or liquid cooling system.
+	property cooling_system_status
+		dataType: string
+		lineageTag: 5af15fbe-446f-46ab-a4a5-0c347f71589d
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.cooling_system_status
+
+		synonym 'cooling status'
+
+		synonym 'thermal management status'
+
+	/// How the battery connects to the grid.
+	property coupling_type
+		dataType: string
+		lineageTag: 7eab7ee3-d1a4-4f06-90a6-30c52f3cd026
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.coupling_type
+
+		synonym 'ac/dc coupling'
+
+		synonym 'grid coupling'
+
+		synonym 'battery coupling'
+
+	/// Software-locked maximum discharge depth percentage.
+	property depth_of_discharge_limit_pct
+		dataType: double
+		lineageTag: b4caa120-d081-447f-88b8-0e921fbc67a1
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.depth_of_discharge_limit
+
+		synonym 'dod limit'
+
+		synonym 'discharge limit'
+
+		synonym 'depth of discharge'
+
+	/// Capital expenditure for the unit in USD.
+	property purchase_cost_usd
+		dataType: double
+		lineageTag: 5ccf5587-85dd-49a5-9da1-4b25f7446b9e
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.purchase_cost_usd
+
+		synonym 'purchase cost'
+
+		synonym capex
+
+		synonym 'cost usd'
+
+	/// Current BMS firmware version.
+	property firmware_version
+		dataType: string
+		lineageTag: 720ffd5f-e04f-4f36-8a93-dbc6e85ddf91
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.firmware_version
+
+		synonym 'bms firmware'
+
+		synonym 'software version'
+
+		synonym firmware
+
+	/// Whether the unit is enrolled in frequency response or ancillary services.
+	property grid_services_enabled
+		dataType: boolean
+		lineageTag: bd1696e2-ebd4-4e52-b13e-f6b68afd70b9
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.grid_services_enabled
+
+		synonym 'grid services flag'
+
+		synonym 'ancillary services enabled'
+
+	/// Number of times the BMS triggered emergency shutdown.
+	property safety_shutdown_count
+		dataType: int64
+		lineageTag: 6cb4c9dd-4e88-4ec8-af2d-5345cf6aa9e3
+
+		backingConfiguration
+			valueColumn: battery_storage_unit.safety_shutdown_count
+
+		synonym 'shutdown count'
+
+		synonym 'safety trips'
+
+		synonym 'emergency shutdown count'
+
+	synonym 'battery unit'
+
+	synonym BESS
+
+	synonym 'storage unit'
+
+	synonym 'battery system'
+
+	synonym 'energy storage unit'
+

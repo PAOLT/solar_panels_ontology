@@ -1,0 +1,194 @@
+/// A catalog record for an inverter model with vendor, line, power, efficiency, MPPT, weight, dimensions, warranty, and lifecycle dates.
+entity inverter_model
+	lineageTag: 40b6a1b9-905d-4199-b732-2fea42183589
+	backingTable: inverter_model
+	keyProperty: inverter_model_id
+
+	/// Unique identifier for a specific model of inverter.
+	property inverter_model_id
+		dataType: string
+		lineageTag: a4d92d47-68f2-4c6c-9c8e-dd65a45113a9
+
+		backingConfiguration
+			valueColumn: inverter_model.InverterModelTag
+
+		synonym 'model tag'
+
+		synonym 'model id'
+
+		synonym 'inverter model tag'
+
+	/// Foreign key reference to the inverter's manufacturer.
+	property manufacturer_code
+		dataType: string
+		lineageTag: 9450fa67-aa4e-4c02-bbb1-ffea0b8bbc27
+
+		backingConfiguration
+			valueColumn: inverter_model.VendorCode
+
+		synonym 'vendor code'
+
+		synonym 'manufacturer ref'
+
+		synonym 'maker code'
+
+	/// The specific model name or number of the inverter.
+	property model_name
+		dataType: string
+		lineageTag: 5ad4aff2-26bd-4ed3-a544-a02efda4fd25
+
+		backingConfiguration
+			valueColumn: inverter_model.modelName
+
+		synonym 'model number'
+
+		synonym model
+
+	/// The product family or series the inverter model belongs to.
+	property product_line
+		dataType: string
+		lineageTag: 4893e435-5837-4d74-9be4-c132f765f8fb
+
+		backingConfiguration
+			valueColumn: inverter_model.PRODUCT_LINE
+
+		synonym line
+
+		synonym series
+
+		synonym 'product family'
+
+	/// The maximum continuous power output of the inverter in kilowatts.
+	property maximum_power_kw
+		dataType: string
+		lineageTag: 2dc14ffb-339f-4b5b-99c1-d8d6b4ceb2db
+
+		backingConfiguration
+			valueColumn: inverter_model.max_power_kw
+
+		synonym 'max power'
+
+		synonym 'power rating'
+
+		synonym 'max kW'
+
+	/// The peak or weighted efficiency percentage of the inverter.
+	property efficiency_pct
+		dataType: double
+		lineageTag: b16fba0b-e2c1-42ae-aa07-45258a6e51fe
+
+		backingConfiguration
+			valueColumn: inverter_model.EFFICIENCY
+
+		synonym efficiency
+
+		synonym 'conversion efficiency'
+
+	/// The number of Maximum Power Point Tracker channels.
+	property mppt_channel_count
+		dataType: int64
+		lineageTag: d6f660cc-1ec2-4623-81ee-904d99f1187c
+
+		backingConfiguration
+			valueColumn: inverter_model.mppt_channels
+
+		synonym 'mppt channels'
+
+		synonym 'tracker count'
+
+	/// The maximum DC input voltage the inverter can handle.
+	property max_input_voltage_v
+		dataType: double
+		lineageTag: ec1a257a-1e13-447f-a7b0-6e64f91d1ed1
+
+		backingConfiguration
+			valueColumn: inverter_model.MAX_INPUT_VOLTAGE
+
+		synonym 'max input voltage'
+
+		synonym 'input voltage'
+
+	/// The weight of the inverter in kilograms.
+	property weight_kg
+		dataType: double
+		lineageTag: 833dede8-07cf-413e-b2f0-31fe83005544
+
+		backingConfiguration
+			valueColumn: inverter_model.weight_kg
+
+		synonym 'mass kg'
+
+		synonym weight
+
+	/// The physical dimensions of the inverter in centimeters.
+	property dimensions_cm
+		dataType: string
+		lineageTag: a3b21906-181e-4a6c-b070-4c1c2ec7ad8e
+
+		backingConfiguration
+			valueColumn: inverter_model.Dimensions
+
+		synonym dimensions
+
+		synonym size
+
+		synonym lxwxh
+
+	/// The standard warranty period for the inverter model in years.
+	property warranty_period_years
+		dataType: string
+		lineageTag: 12f36a72-a647-4be7-8470-bb8086349181
+
+		backingConfiguration
+			valueColumn: inverter_model.WARRANTY_YEARS
+
+		synonym 'warranty years'
+
+		synonym 'warranty period'
+
+	/// A URL or file path to the technical datasheet.
+	property datasheet_url
+		dataType: string
+		lineageTag: e7a29785-2686-401d-b6c4-f2d91d6c0406
+
+		backingConfiguration
+			valueColumn: inverter_model.datasheet
+
+		synonym 'datasheet link'
+
+		synonym 'datasheet path'
+
+	/// The date the inverter model was first released to the market.
+	property release_date
+		dataType: dateTime
+		lineageTag: 900dd57c-967b-4b99-9f8a-ba685ade0689
+
+		backingConfiguration
+			valueColumn: inverter_model.releaseDate
+
+		synonym 'release date'
+
+		synonym 'launch date'
+
+	/// The end-of-life date when the manufacturer ceases support.
+	property end_of_life_date
+		dataType: dateTime
+		lineageTag: 7ee9b806-f5c7-409c-a807-519680a946be
+
+		backingConfiguration
+			valueColumn: inverter_model.EOL_DATE
+
+		synonym 'eol date'
+
+		synonym 'retirement date'
+
+	synonym 'inverter type'
+
+	synonym 'inverter catalog item'
+
+	synonym 'power conversion model'
+
+	synonym 'converter model'
+
+	synonym 'inverter family'
+

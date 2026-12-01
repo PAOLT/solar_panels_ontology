@@ -1,0 +1,102 @@
+/// A plant-level alert snapshot including alert state, event count, and maintenance or replacement priority.
+entity alert
+	lineageTag: b4b2b46e-dde5-494b-b3a5-f8002a45891e
+	backingTable: alert
+	keyProperty: snapshot_id
+
+	/// Unique identifier for the alert snapshot.
+	property snapshot_id
+		dataType: string
+		lineageTag: 3fef5cf5-09bd-4587-93c3-3984b01ecb04
+
+		backingConfiguration
+			valueColumn: alert.snapkey
+
+		synonym 'snapshot key'
+
+		synonym 'snapshot identifier'
+
+	/// Reference to the solar plant tied to the alert snapshot.
+	property plant_id
+		dataType: string
+		lineageTag: 079dae75-209a-4388-acab-7e89849d0824
+
+		backingConfiguration
+			valueColumn: alert.sitetie
+
+		synonym 'site tie'
+
+		synonym 'site reference'
+
+		synonym 'plant reference'
+
+	/// Timestamp when the alert snapshot was taken.
+	property snapshot_timestamp
+		dataType: dateTime
+		lineageTag: dfd25bee-1b60-4b07-b0d3-32d189ce2947
+
+		backingConfiguration
+			valueColumn: alert.snapts
+
+		synonym 'snapshot time'
+
+		synonym 'reading time'
+
+	/// Current alert status.
+	property alert_state
+		dataType: string
+		lineageTag: 5a99f4b6-e294-4a9f-bc49-7e237ae014df
+
+		backingConfiguration
+			valueColumn: alert.alrtstate
+
+		synonym 'alert status'
+
+		synonym state
+
+	/// Count of active alerts.
+	property active_alert_count
+		dataType: string
+		lineageTag: a0157418-92f3-44d3-aa8b-96166f4c11f2
+
+		backingConfiguration
+			valueColumn: alert.alrtcnt
+
+		synonym 'alert count'
+
+		synonym 'event count'
+
+	/// Maintenance priority level.
+	property maintenance_priority
+		dataType: string
+		lineageTag: 8925c3f1-f610-476d-90b6-f7e37ba1daa0
+
+		backingConfiguration
+			valueColumn: alert.maintprio
+
+		synonym 'maintenance priority'
+
+		synonym 'maint priority'
+
+	/// Replacement priority level.
+	property replacement_priority
+		dataType: string
+		lineageTag: cd1a39db-a192-4f76-bc88-c532fc9e2ccb
+
+		backingConfiguration
+			valueColumn: alert.replprio
+
+		synonym 'replacement priority'
+
+		synonym 'replacement prio'
+
+	synonym alarm
+
+	synonym notification
+
+	synonym warning
+
+	synonym 'alert snapshot'
+
+	synonym 'event alert'
+

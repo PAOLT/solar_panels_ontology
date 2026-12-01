@@ -1,0 +1,186 @@
+/// A compliance audit record for a plant, including audit type, firm, result, score, findings, follow-up, and report details.
+entity compliance_audit
+	lineageTag: ef16f43c-3d7e-4520-9bf3-e556d848b42b
+	backingTable: compliance_audit
+	keyProperty: audit_id
+
+	/// Unique identifier for a compliance audit.
+	property audit_id
+		dataType: string
+		lineageTag: 6e3be943-413c-4375-aea5-6f064df41b96
+
+		backingConfiguration
+			valueColumn: compliance_audit.AuditTag
+
+		synonym 'audit tag'
+
+		synonym 'audit number'
+
+		synonym 'audit reference'
+
+	/// Foreign key reference to the solar plant that was audited.
+	property plant_id
+		dataType: string
+		lineageTag: 3bdd683e-ff65-4dac-869a-a268ab00eec2
+
+		backingConfiguration
+			valueColumn: compliance_audit.PlantRef
+
+		synonym 'site reference'
+
+		synonym 'plant reference'
+
+	/// The date the audit was conducted.
+	property audit_date
+		dataType: dateTime
+		lineageTag: 7b869e43-b22a-4934-b0fa-e3f479e43f0f
+
+		backingConfiguration
+			valueColumn: compliance_audit.auditDate
+
+		synonym 'audit date'
+
+		synonym 'date audited'
+
+	/// The type of compliance audit performed.
+	property audit_type
+		dataType: string
+		lineageTag: d5769e71-7966-4c0f-9898-9becc68e0297
+
+		backingConfiguration
+			valueColumn: compliance_audit.AUDIT_TYPE
+
+		synonym 'audit category'
+
+		synonym 'audit class'
+
+	/// The name of the external firm that conducted the audit.
+	property auditing_firm
+		dataType: string
+		lineageTag: 908b0866-fdec-4a6b-9b5b-77f287e060b0
+
+		backingConfiguration
+			valueColumn: compliance_audit.auditingFirm
+
+		synonym 'audit firm'
+
+		synonym auditor
+
+	/// The name of the lead auditor.
+	property lead_auditor
+		dataType: string
+		lineageTag: 95e5f9f2-7ea1-40ad-89f5-b22972bac3af
+
+		backingConfiguration
+			valueColumn: compliance_audit.LEAD_AUDITOR
+
+		synonym 'lead auditor name'
+
+		synonym auditor
+
+	/// The final result or outcome of the audit.
+	property audit_result
+		dataType: string
+		lineageTag: f1042760-2a45-46c7-8985-8bcc5b7d09ac
+
+		backingConfiguration
+			valueColumn: compliance_audit.result
+
+		synonym result
+
+		synonym outcome
+
+	/// The numerical score of the audit, if applicable.
+	property audit_score
+		dataType: double
+		lineageTag: 405548fa-b86e-4c33-a21a-44f39745d1d5
+
+		backingConfiguration
+			valueColumn: compliance_audit.SCORE
+
+		synonym score
+
+		synonym 'audit rating'
+
+	/// The number of major non-compliance findings.
+	property major_finding_count
+		dataType: int64
+		lineageTag: 645abb6f-a19d-45ff-a2a3-b6db6857cc3b
+
+		backingConfiguration
+			valueColumn: compliance_audit.major_findings
+
+		synonym 'major findings'
+
+		synonym 'major count'
+
+	/// The number of minor non-compliance findings.
+	property minor_finding_count
+		dataType: int64
+		lineageTag: 711d08cc-eec9-43c1-b744-cf2b6f220215
+
+		backingConfiguration
+			valueColumn: compliance_audit.MINOR_FINDINGS
+
+		synonym 'minor findings'
+
+		synonym 'minor count'
+
+	/// A flag indicating if a corrective action plan is required.
+	property corrective_action_plan_required
+		dataType: boolean
+		lineageTag: e7fa5fec-2cde-4695-b575-4a8e76dfc220
+
+		backingConfiguration
+			valueColumn: compliance_audit.cap_required
+
+		synonym 'cap required'
+
+		synonym 'corrective action required'
+
+	/// The due date for a follow-up audit, if required.
+	property follow_up_due_date
+		dataType: dateTime
+		lineageTag: d6abfeda-8f5f-457f-b41e-a2b4f281eb1d
+
+		backingConfiguration
+			valueColumn: compliance_audit.FOLLOW_UP_DUE
+
+		synonym 'follow up due'
+
+		synonym 'follow-up date'
+
+	/// The date the final audit report was published.
+	property report_published_date
+		dataType: dateTime
+		lineageTag: 3ae1fa9b-b1c2-4365-b9c2-75176d9bf85f
+
+		backingConfiguration
+			valueColumn: compliance_audit.report_published
+
+		synonym 'published date'
+
+		synonym 'report date'
+
+	/// A URL or file path to the full audit report.
+	property report_url
+		dataType: string
+		lineageTag: d723aa26-445b-4696-ba26-df4c71970dcf
+
+		backingConfiguration
+			valueColumn: compliance_audit.REPORT_URL
+
+		synonym 'report link'
+
+		synonym 'audit report url'
+
+	synonym audit
+
+	synonym 'compliance review'
+
+	synonym 'inspection audit'
+
+	synonym 'regulatory audit'
+
+	synonym 'site audit'
+

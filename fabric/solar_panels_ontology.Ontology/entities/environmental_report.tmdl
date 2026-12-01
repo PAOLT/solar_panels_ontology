@@ -1,0 +1,188 @@
+/// A periodic environmental reporting record for a facility, including submission status, resource use, impacts, and verification details.
+entity environmental_report
+	lineageTag: 1bb8a716-41a3-48e0-a047-b93b32f1100b
+	backingTable: environmental_report
+	keyProperty: report_id
+
+	/// Unique identifier for an environmental report.
+	property report_id
+		dataType: string
+		lineageTag: 32ac831e-4dc5-4cd0-96c5-759aadaf51d1
+
+		backingConfiguration
+			valueColumn: environmental_report.ReportNum
+
+		synonym 'report number'
+
+		synonym 'report code'
+
+		synonym 'environmental report id'
+
+	/// Foreign key reference to the solar plant the report pertains to.
+	property plant_id
+		dataType: string
+		lineageTag: 44ac9dd6-7c21-46e8-8d9f-16e6994ff7dd
+
+		backingConfiguration
+			valueColumn: environmental_report.FacilityTag
+
+		synonym 'facility tag'
+
+		synonym 'site id'
+
+		synonym 'plant reference'
+
+	/// The year covered by the report.
+	property reporting_year
+		dataType: int64
+		lineageTag: 45936c39-862a-4685-8bb9-f8d4cee62ed7
+
+		backingConfiguration
+			valueColumn: environmental_report.reporting_year
+
+		synonym 'report year'
+
+		synonym 'year covered'
+
+	/// The quarter of the year covered by the report.
+	property reporting_quarter
+		dataType: string
+		lineageTag: 41989d6c-b970-49dc-94da-be90a495fb1f
+
+		backingConfiguration
+			valueColumn: environmental_report.QUARTER
+
+		synonym quarter
+
+		synonym 'report quarter'
+
+	/// The current status of the report.
+	property report_status
+		dataType: string
+		lineageTag: 6060e58d-23bd-4884-a521-b4bd0c65cab4
+
+		backingConfiguration
+			valueColumn: environmental_report.report_status
+
+		synonym status
+
+		synonym 'report state'
+
+	/// The date the report was submitted to a regulatory body.
+	property submitted_date
+		dataType: dateTime
+		lineageTag: db31e75b-bd42-4db4-8f5e-3ffb308b7b71
+
+		backingConfiguration
+			valueColumn: environmental_report.SUBMITTED_DATE
+
+		synonym 'submission date'
+
+		synonym 'submitted on'
+
+	/// Total water usage in liters for the period, primarily for panel cleaning.
+	property water_usage_liters
+		dataType: string
+		lineageTag: b491e43c-4beb-4074-98d1-d0455a035f49
+
+		backingConfiguration
+			valueColumn: environmental_report.water_usage_liters
+
+		synonym 'water usage'
+
+		synonym 'liters used'
+
+	/// The estimated operational carbon footprint in tons of CO2 equivalent.
+	property carbon_footprint_tons_co2e
+		dataType: string
+		lineageTag: d10466f1-c077-475b-a3fb-4d8fcb2b8014
+
+		backingConfiguration
+			valueColumn: environmental_report.carbon_footprint_tons
+
+		synonym 'carbon footprint'
+
+		synonym 'co2e tons'
+
+	/// The total weight of waste recycled in kilograms.
+	property waste_recycled_kg
+		dataType: string
+		lineageTag: bb37897a-404e-41f4-bf9c-03c0ae56e78d
+
+		backingConfiguration
+			valueColumn: environmental_report.WASTE_RECYCLED_KG
+
+		synonym 'recycled waste'
+
+		synonym 'waste recycled'
+
+	/// Notes on land use, erosion, and vegetation impact.
+	property land_impact_notes
+		dataType: string
+		lineageTag: 55f6ccbe-8a93-4028-b4c3-5b214b462e9b
+
+		backingConfiguration
+			valueColumn: environmental_report.land_impact_notes
+
+		synonym 'land notes'
+
+		synonym 'impact notes'
+
+	/// The number of recorded incidents involving wildlife.
+	property wildlife_incident_count
+		dataType: int64
+		lineageTag: 7b379e75-50ed-4ded-967f-36252fa591bc
+
+		backingConfiguration
+			valueColumn: environmental_report.WILDLIFE_INCIDENTS
+
+		synonym 'wildlife incidents'
+
+		synonym 'incident count'
+
+	/// A summary of community engagement activities for the period.
+	property community_summary
+		dataType: string
+		lineageTag: 7326b197-25e8-40cc-b759-a3fc335f0c48
+
+		backingConfiguration
+			valueColumn: environmental_report.community_summary
+
+		synonym 'community notes'
+
+		synonym 'community engagement summary'
+
+	/// The name of the person who authored the report.
+	property report_author
+		dataType: string
+		lineageTag: ea905e0d-f11e-4254-a1ba-4d178835e4b3
+
+		backingConfiguration
+			valueColumn: environmental_report.REPORT_AUTHOR
+
+		synonym author
+
+		synonym 'report writer'
+
+	/// The name of the third-party firm that verified the report's data.
+	property verified_by
+		dataType: string
+		lineageTag: 40d204ed-cf3b-4074-9467-479d023c00b9
+
+		backingConfiguration
+			valueColumn: environmental_report.verified_by
+
+		synonym verifier
+
+		synonym 'verification firm'
+
+	synonym 'environment report'
+
+	synonym 'sustainability report'
+
+	synonym 'ESG report'
+
+	synonym 'environmental filing'
+
+	synonym 'green report'
+

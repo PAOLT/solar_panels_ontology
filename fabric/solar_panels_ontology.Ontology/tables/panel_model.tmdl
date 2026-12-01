@@ -1,0 +1,66 @@
+table panel_model
+	lineageTag: 2c8995c0-44e0-452c-9dba-237cce712b41
+
+	column modkey
+		dataType: string
+		lineageTag: 6b143df7-d9eb-4420-a1e3-216db75d06a5
+		sourceColumn: modkey
+
+	column makertag
+		dataType: string
+		lineageTag: 04397a7d-1fdb-4485-8da6-55f67813b3e4
+		sourceColumn: makertag
+
+	column pnlkind
+		dataType: string
+		lineageTag: 7fcf0834-f2d0-4095-994a-c9c5d1673ab6
+		sourceColumn: pnlkind
+
+	column rated_w
+		dataType: double
+		lineageTag: 761505f0-98e7-4929-b091-4ff10a398a99
+		sourceColumn: rated_w
+
+	column effpct
+		dataType: double
+		lineageTag: 0dcec51f-55af-46eb-afb1-4845995c6bab
+		sourceColumn: effpct
+
+	column degyrrate
+		dataType: double
+		lineageTag: acf36771-5c1c-47c5-b249-6786f9f7e46c
+		sourceColumn: degyrrate
+
+	column tempcoeff
+		dataType: double
+		lineageTag: 615635ba-7ff0-41c1-9d01-1b2fce77031a
+		sourceColumn: tempcoeff
+
+	column nomoptempc
+		dataType: string
+		lineageTag: 4b817b4f-0cae-4d58-97f8-534947bf7e62
+		sourceColumn: nomoptempc
+
+	partition panel_model = entity
+		mode: directLake
+		source
+			entityName: panel_models
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_SqlEndpoint = yjvisctaakaudk3fwmoorna3na-6ovvmusdpcoediskzzj5oc72my.datawarehouse.fabric.microsoft.com
+
+		annotation ONT_SqlDatabase = solar_panels_data
+
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+

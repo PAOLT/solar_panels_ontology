@@ -1,0 +1,79 @@
+table operational_metric
+	lineageTag: 6640f94a-66fb-42e0-a75d-6e2e39bb3aae
+
+	column snapkey
+		dataType: string
+		lineageTag: b54d1ab8-a392-4c40-8aca-fb8f4c3bdde3
+		sourceColumn: snapkey
+
+	column sitetie
+		dataType: string
+		lineageTag: ec2751fc-0337-4c61-8357-4106a4594f74
+		sourceColumn: sitetie
+
+	column snapts
+		dataType: dateTime
+		lineageTag: ae31fcff-d0a6-4bb8-98aa-0ef8e4cd284a
+		sourceColumn: snapts
+
+	column mtbfh
+		dataType: double
+		lineageTag: 3e1ed573-8162-410e-94f3-97c66c379c5c
+		sourceColumn: mtbfh
+
+	column mttrh
+		dataType: double
+		lineageTag: afa1e6ca-8c13-4e64-b609-0761824c548a
+		sourceColumn: mttrh
+
+	column maintcost
+		dataType: double
+		lineageTag: b94f58ef-cf35-4e71-8dac-02a5f8063906
+		sourceColumn: maintcost
+
+	column cleancost
+		dataType: double
+		lineageTag: 59e69d75-d3eb-436c-87ab-3d87249c3804
+		sourceColumn: cleancost
+
+	column replcost
+		dataType: double
+		lineageTag: 4bf8ff47-4410-4371-83ff-6e360f2bf039
+		sourceColumn: replcost
+
+	column revloss
+		dataType: string
+		lineageTag: 9ef24a18-617e-4de8-a93d-e04cbfc843c6
+		sourceColumn: revloss
+
+	column optpot
+		dataType: string
+		lineageTag: adf3dab0-5263-4e72-99e6-75b49c0c84dd
+		sourceColumn: optpot
+
+	partition operational_metric = m
+		mode: directQuery
+		source =
+				let
+				    Source = AzureDataExplorer.Contents("https://trd-cp6hz5fmrqv0c9d3da.z7.kusto.fabric.microsoft.com", "solar_panels_events", "silver_operational_metrics", [])
+				in
+				    Source
+
+		annotation ONT_WorkspaceId = 5256abf3-7843-419c-a24a-ce53d70bfa66
+
+		annotation ONT_ItemId = 4f283582-2636-45c7-96f1-f037fc4dda45
+
+		annotation ONT_ItemKind = Eventhouse
+
+		annotation ONT_ItemName = solar_panels_events
+
+		annotation ONT_WorkspaceName = solar_panels
+
+		annotation ONT_KustoClusterUri = https://trd-cp6hz5fmrqv0c9d3da.z7.kusto.fabric.microsoft.com
+
+		annotation ONT_KustoDatabase = solar_panels_events
+
+		annotation ONT_KustoTable = silver_operational_metrics
+
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+

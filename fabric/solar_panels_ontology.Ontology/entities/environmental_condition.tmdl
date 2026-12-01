@@ -1,0 +1,102 @@
+/// A plant-level environmental condition snapshot including irradiance, atmospheric, temperature, and wind, rain, and snow measures.
+entity environmental_condition
+	lineageTag: 4530520a-8ccb-4a2f-95ed-5ccb273df71a
+	backingTable: environmental_condition
+	keyProperty: snapshot_id
+
+	/// Unique identifier for the environmental condition snapshot.
+	property snapshot_id
+		dataType: string
+		lineageTag: 345506f5-53d7-4b4c-8539-3cfba73929a9
+
+		backingConfiguration
+			valueColumn: environmental_condition.snapkey
+
+		synonym 'snapshot key'
+
+		synonym 'snapshot identifier'
+
+	/// Reference to the solar plant tied to the snapshot.
+	property plant_id
+		dataType: string
+		lineageTag: 27733862-3ae8-45c2-9cdd-309008abde2f
+
+		backingConfiguration
+			valueColumn: environmental_condition.sitetie
+
+		synonym 'site tie'
+
+		synonym 'site reference'
+
+		synonym 'plant reference'
+
+	/// Timestamp when the snapshot was taken.
+	property snapshot_timestamp
+		dataType: dateTime
+		lineageTag: 67b2a38f-862f-4e51-87c1-05642b9dcac9
+
+		backingConfiguration
+			valueColumn: environmental_condition.snapts
+
+		synonym 'snapshot time'
+
+		synonym 'reading time'
+
+	/// Irradiance measurements captured for the snapshot.
+	property irradiance_snapshot
+		dataType: variant
+		lineageTag: 2c55164e-9bd1-40a1-8bd4-95303dd86fe6
+
+		backingConfiguration
+			valueColumn: environmental_condition.irradiance
+
+		synonym irradiance
+
+		synonym 'irradiance telemetry'
+
+	/// Atmospheric measurements captured for the snapshot.
+	property atmospheric_snapshot
+		dataType: variant
+		lineageTag: 3ca13bfd-a442-4277-bab6-598f0d4b5850
+
+		backingConfiguration
+			valueColumn: environmental_condition.atmospheric
+
+		synonym atmospheric
+
+		synonym 'atmospheric telemetry'
+
+	/// Temperature measurements captured for the snapshot.
+	property temperature_snapshot
+		dataType: variant
+		lineageTag: 4a9008b8-07f8-4f41-9111-c6677534e8fc
+
+		backingConfiguration
+			valueColumn: environmental_condition.temperatures
+
+		synonym temperature
+
+		synonym 'temperature telemetry'
+
+	/// Wind, rain, and snow measurements captured for the snapshot.
+	property wind_rain_snow_snapshot
+		dataType: variant
+		lineageTag: 1593883b-1853-4783-85f5-5fc11dfaa3e3
+
+		backingConfiguration
+			valueColumn: environmental_condition.wind_rain_snow
+
+		synonym 'weather snapshot'
+
+		synonym 'wind rain snow telemetry'
+
+	synonym 'environmental snapshot'
+
+	synonym 'weather snapshot'
+
+	synonym 'environment telemetry'
+
+	synonym 'site conditions'
+
+	synonym 'ambient conditions'
+

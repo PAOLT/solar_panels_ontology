@@ -1,0 +1,138 @@
+/// A plant-level operational performance snapshot including reliability, maintenance, cleaning, replacement, revenue loss, and optimization potential measures.
+entity operational_metric
+	lineageTag: 153b1a6b-a6a2-4341-8296-191ba375b546
+	backingTable: operational_metric
+	keyProperty: snapshot_id
+
+	/// Unique identifier for the operational metric snapshot.
+	property snapshot_id
+		dataType: string
+		lineageTag: 4ae5680e-d397-45f1-8eba-722944317101
+
+		backingConfiguration
+			valueColumn: operational_metric.snapkey
+
+		synonym 'snapshot key'
+
+		synonym 'snapshot identifier'
+
+	/// Reference to the solar plant tied to the snapshot.
+	property plant_id
+		dataType: string
+		lineageTag: 7000e9f4-58ac-48ff-a540-8fcabffae3d1
+
+		backingConfiguration
+			valueColumn: operational_metric.sitetie
+
+		synonym 'site tie'
+
+		synonym 'site reference'
+
+		synonym 'plant reference'
+
+	/// Timestamp when the snapshot was taken.
+	property snapshot_timestamp
+		dataType: dateTime
+		lineageTag: a0bd5783-18c2-4e04-908e-5b4127f90e45
+
+		backingConfiguration
+			valueColumn: operational_metric.snapts
+
+		synonym 'snapshot time'
+
+		synonym 'reading time'
+
+	/// Mean time between failures in hours.
+	property mean_time_between_failures_hours
+		dataType: double
+		lineageTag: 8eea1894-e4da-4489-8d1b-93885721285e
+
+		backingConfiguration
+			valueColumn: operational_metric.mtbfh
+
+		synonym mtbf
+
+		synonym 'reliability hours'
+
+	/// Mean time to repair in hours.
+	property mean_time_to_repair_hours
+		dataType: double
+		lineageTag: 21bcc0af-b297-497c-98d5-c1e31ee6cda2
+
+		backingConfiguration
+			valueColumn: operational_metric.mttrh
+
+		synonym mttr
+
+		synonym 'repair hours'
+
+	/// Maintenance cost amount.
+	property maintenance_cost_amount
+		dataType: double
+		lineageTag: e635835d-928c-4735-ba9e-ef1892506733
+
+		backingConfiguration
+			valueColumn: operational_metric.maintcost
+
+		synonym 'maintenance cost'
+
+		synonym 'maint cost'
+
+	/// Cleaning cost amount.
+	property cleaning_cost_amount
+		dataType: double
+		lineageTag: 60e6ac18-11b0-4d9d-8a71-aea0ab731ac8
+
+		backingConfiguration
+			valueColumn: operational_metric.cleancost
+
+		synonym 'cleaning cost'
+
+		synonym 'clean cost'
+
+	/// Component replacement cost.
+	property replacement_cost_amount
+		dataType: double
+		lineageTag: c5d4529a-3b34-4cc6-92dc-18c80af03ff4
+
+		backingConfiguration
+			valueColumn: operational_metric.replcost
+
+		synonym 'replacement cost'
+
+		synonym 'repl cost'
+
+	/// Revenue loss amount.
+	property revenue_loss_amount
+		dataType: string
+		lineageTag: a3fdeaca-058c-4c22-b392-1c995aa98fc4
+
+		backingConfiguration
+			valueColumn: operational_metric.revloss
+
+		synonym 'revenue loss'
+
+		synonym 'lost revenue'
+
+	/// Optimization potential assessment.
+	property optimization_potential
+		dataType: string
+		lineageTag: 74abc549-74be-4716-b429-888dd0e9ce36
+
+		backingConfiguration
+			valueColumn: operational_metric.optpot
+
+		synonym 'optimization potential'
+
+		synonym 'opt potential'
+
+	synonym 'operating metric'
+
+	synonym 'operations metric'
+
+	synonym 'ops metric'
+
+	synonym 'operational snapshot'
+
+	synonym 'maintenance metric'
+

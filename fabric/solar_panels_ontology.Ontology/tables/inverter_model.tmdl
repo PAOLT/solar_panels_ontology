@@ -1,0 +1,96 @@
+table inverter_model
+	lineageTag: e049eb6e-94af-4358-a832-e961292451ad
+
+	column InverterModelTag
+		dataType: string
+		lineageTag: 06296bac-3dd5-4518-b399-ec0d9a8cbfa2
+		sourceColumn: InverterModelTag
+
+	column VendorCode
+		dataType: string
+		lineageTag: 6e3a35d0-e0cd-4014-a159-d3c9488e5e34
+		sourceColumn: VendorCode
+
+	column modelName
+		dataType: string
+		lineageTag: 93bee314-fb6e-4068-a736-7f88389410e0
+		sourceColumn: modelName
+
+	column PRODUCT_LINE
+		dataType: string
+		lineageTag: 65a87c77-9901-4a03-a38f-db267ce44b05
+		sourceColumn: PRODUCT_LINE
+
+	column max_power_kw
+		dataType: string
+		lineageTag: e924c148-e3b6-42e9-9f58-cbd2f2eeb603
+		sourceColumn: max_power_kw
+
+	column EFFICIENCY
+		dataType: double
+		lineageTag: fbb18016-5de5-4172-bd17-7f4179f4c26e
+		sourceColumn: EFFICIENCY
+
+	column mppt_channels
+		dataType: int64
+		lineageTag: 625dcad1-6756-4eec-b6ba-be537769c835
+		sourceColumn: mppt_channels
+
+	column MAX_INPUT_VOLTAGE
+		dataType: double
+		lineageTag: 901ded4b-5f6c-4677-a9e4-a82b5b4079d0
+		sourceColumn: MAX_INPUT_VOLTAGE
+
+	column weight_kg
+		dataType: double
+		lineageTag: 779a95dc-8554-487b-8f41-19dc9171c1c1
+		sourceColumn: weight_kg
+
+	column Dimensions
+		dataType: string
+		lineageTag: a75346d0-afb3-405d-b45f-74e74a8a7201
+		sourceColumn: Dimensions
+
+	column WARRANTY_YEARS
+		dataType: string
+		lineageTag: 7c0a993e-4f11-4851-8a32-6feed2f58c29
+		sourceColumn: WARRANTY_YEARS
+
+	column datasheet
+		dataType: string
+		lineageTag: 586e84fe-8086-45b1-8dde-5518c1a95905
+		sourceColumn: datasheet
+
+	column releaseDate
+		dataType: dateTime
+		lineageTag: d969c998-6147-4263-b4aa-b1ee44715e43
+		sourceColumn: releaseDate
+
+	column EOL_DATE
+		dataType: dateTime
+		lineageTag: e4e41329-b68b-41e8-9efa-4090807c521f
+		sourceColumn: EOL_DATE
+
+	partition inverter_model = entity
+		mode: directLake
+		source
+			entityName: inverter_models
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_SqlEndpoint = yjvisctaakaudk3fwmoorna3na-6ovvmusdpcoediskzzj5oc72my.datawarehouse.fabric.microsoft.com
+
+		annotation ONT_SqlDatabase = solar_panels_data
+
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+

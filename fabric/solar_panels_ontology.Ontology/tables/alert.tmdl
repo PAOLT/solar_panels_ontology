@@ -1,0 +1,64 @@
+table alert
+	lineageTag: 63897a4f-2fa2-4c0b-96e3-c61c373c72e6
+
+	column snapkey
+		dataType: string
+		lineageTag: 60fe8a2e-ca3c-4626-85e9-d7f7759ce54a
+		sourceColumn: snapkey
+
+	column sitetie
+		dataType: string
+		lineageTag: 39942ff6-5693-4d65-bbb5-e267f86e2dc6
+		sourceColumn: sitetie
+
+	column snapts
+		dataType: dateTime
+		lineageTag: e0890149-1a75-4ffb-beda-0461ba7c6208
+		sourceColumn: snapts
+
+	column alrtstate
+		dataType: string
+		lineageTag: 667b0324-0a0d-4292-bac9-cf42ec1c4cca
+		sourceColumn: alrtstate
+
+	column alrtcnt
+		dataType: string
+		lineageTag: 368603bf-d6f8-4dde-bf85-fcb68425f77b
+		sourceColumn: alrtcnt
+
+	column maintprio
+		dataType: string
+		lineageTag: 554a4099-8165-430b-9103-dc7b233bf8f1
+		sourceColumn: maintprio
+
+	column replprio
+		dataType: string
+		lineageTag: 6902d76b-542a-44f1-b19f-3b30f33c6b84
+		sourceColumn: replprio
+
+	partition alert = m
+		mode: directQuery
+		source =
+				let
+				    Source = AzureDataExplorer.Contents("https://trd-cp6hz5fmrqv0c9d3da.z7.kusto.fabric.microsoft.com", "solar_panels_events", "silver_alert", [])
+				in
+				    Source
+
+		annotation ONT_WorkspaceId = 5256abf3-7843-419c-a24a-ce53d70bfa66
+
+		annotation ONT_ItemId = 4f283582-2636-45c7-96f1-f037fc4dda45
+
+		annotation ONT_ItemKind = Eventhouse
+
+		annotation ONT_ItemName = solar_panels_events
+
+		annotation ONT_WorkspaceName = solar_panels
+
+		annotation ONT_KustoClusterUri = https://trd-cp6hz5fmrqv0c9d3da.z7.kusto.fabric.microsoft.com
+
+		annotation ONT_KustoDatabase = solar_panels_events
+
+		annotation ONT_KustoTable = silver_alert
+
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+

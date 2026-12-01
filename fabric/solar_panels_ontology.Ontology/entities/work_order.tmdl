@@ -1,0 +1,177 @@
+/// A maintenance work order for a plant, including trigger, assignment, type, status, priority, cause, and resolution details.
+entity work_order
+	lineageTag: 9e53a5b7-cf68-4cbb-8c6e-f3d09cb7a242
+	backingTable: work_order
+	keyProperty: work_order_id
+
+	/// Unique identifier for a work order.
+	property work_order_id
+		dataType: string
+		lineageTag: 4262b18d-1d66-4906-ae12-325349732b8c
+
+		backingConfiguration
+			valueColumn: work_order.OrderNum
+
+		synonym 'order number'
+
+		synonym 'wo id'
+
+		synonym 'work order number'
+
+	/// Foreign key reference to the plant where the work is to be performed.
+	property plant_id
+		dataType: string
+		lineageTag: ce1dab8e-b417-49b1-aeba-732b9634820c
+
+		backingConfiguration
+			valueColumn: work_order.PlantRef
+
+		synonym 'plant reference'
+
+		synonym 'site id'
+
+		synonym 'site reference'
+
+	/// Foreign key reference to the alert that triggered the work order, if any.
+	property triggering_alert_id
+		dataType: string
+		lineageTag: 593305dd-a69b-430d-9265-8373b836f012
+
+		backingConfiguration
+			valueColumn: work_order.TriggeringAlert
+
+		synonym 'trigger alert'
+
+		synonym 'alert reference'
+
+		synonym 'alert id'
+
+	/// Foreign key reference to the technician assigned to the work order.
+	property assigned_technician_id
+		dataType: string
+		lineageTag: cd53d3c3-8b01-4535-9912-001f0dce6cb6
+
+		backingConfiguration
+			valueColumn: work_order.AssignedTechnician
+
+		synonym 'assigned tech'
+
+		synonym 'technician id'
+
+		synonym assignee
+
+	/// Foreign key reference to the technician who created the work order.
+	property creator_technician_id
+		dataType: string
+		lineageTag: 939d66cf-099d-4648-8473-b62f10c204ca
+
+		backingConfiguration
+			valueColumn: work_order.Creator
+
+		synonym creator
+
+		synonym 'created by'
+
+		synonym requestor
+
+	/// A brief, descriptive title for the work order.
+	property title
+		dataType: string
+		lineageTag: 88863ec1-29f0-41c5-8cb9-81e700a70656
+
+		backingConfiguration
+			valueColumn: work_order.TITLE
+
+		synonym 'work order title'
+
+		synonym 'summary title'
+
+	/// A detailed description of the issue or task.
+	property work_description
+		dataType: string
+		lineageTag: dafc1d66-3dc5-4fa1-b23c-2d9a6e2fe52e
+
+		backingConfiguration
+			valueColumn: work_order.description
+
+		synonym description
+
+		synonym 'task description'
+
+	/// The classification of the work.
+	property work_type
+		dataType: string
+		lineageTag: bc0e7f4c-a095-4ca7-8e02-0067b5bedfc7
+
+		backingConfiguration
+			valueColumn: work_order.work_type
+
+		synonym 'work category'
+
+		synonym 'job type'
+
+	/// The current status of the work order.
+	property work_status
+		dataType: string
+		lineageTag: 4e9d04c2-f5d1-4f3c-888d-f229823e66fd
+
+		backingConfiguration
+			valueColumn: work_order.STATUS
+
+		synonym status
+
+		synonym 'work order status'
+
+	/// The priority level of the work order.
+	property priority_level
+		dataType: string
+		lineageTag: 4e59c04a-c62a-45d7-8fe6-e57d064a4526
+
+		backingConfiguration
+			valueColumn: work_order.priority
+
+		synonym priority
+
+		synonym urgency
+
+	/// A description of the root cause of the issue, filled upon completion.
+	property root_cause
+		dataType: string
+		lineageTag: f16c7e93-e4d5-4a71-9917-3dffd640e789
+
+		backingConfiguration
+			valueColumn: work_order.ROOT_CAUSE
+
+		synonym cause
+
+		synonym 'root cause description'
+
+	/// A summary of the resolution and actions taken, filled upon completion.
+	property resolution_summary
+		dataType: string
+		lineageTag: e34ec168-f46c-4375-a181-f680b882bd48
+
+		backingConfiguration
+			valueColumn: work_order.resolution
+
+		synonym resolution
+
+		synonym 'fix summary'
+
+	property costing
+		dataType: string
+		lineageTag: ee3f68a0-5cf8-426b-a352-1c8df0b77be3
+
+		backingConfiguration
+			valueColumn: work_order.costing
+
+	synonym 'maintenance order'
+
+	synonym 'service order'
+
+	synonym 'repair order'
+
+	synonym 'job ticket'
+
+	synonym WO
+

@@ -1,0 +1,234 @@
+/// A drone inspection flight log for a site, including pilot, duration, flight profile, capture counts, conditions, and processing status.
+entity drone_flight_log
+	lineageTag: cda90176-9e4f-49af-a8d7-8a623aa88f6c
+	backingTable: drone_flight_log
+	keyProperty: flight_log_id
+
+	/// Unique identifier for the drone inspection flight.
+	property flight_log_id
+		dataType: string
+		lineageTag: 70446a0c-4895-4236-bdc3-01378382f7b9
+
+		backingConfiguration
+			valueColumn: drone_flight_log.flight_log_id
+
+		synonym 'flight log id'
+
+		synonym 'drone flight id'
+
+	/// Foreign key reference to the plant surveyed.
+	property plant_id
+		dataType: string
+		lineageTag: a8d6a4c2-bb10-4e20-b51f-794ed2e3d697
+
+		backingConfiguration
+			valueColumn: drone_flight_log.site_ref
+
+		synonym 'site reference'
+
+		synonym 'plant reference'
+
+	/// Foreign key reference to the technician who piloted the drone.
+	property pilot_technician_id
+		dataType: string
+		lineageTag: 5b556d89-80cb-4b79-b7b1-6290f4dc3e22
+
+		backingConfiguration
+			valueColumn: drone_flight_log.pilot_ref
+
+		synonym 'pilot id'
+
+		synonym 'pilot reference'
+
+		synonym 'technician id'
+
+	/// Total flight time in minutes.
+	property flight_duration_minutes
+		dataType: double
+		lineageTag: 09728775-fbaa-4ade-94b5-800bfa2a9226
+
+		backingConfiguration
+			valueColumn: drone_flight_log.duration_minutes
+
+		synonym duration
+
+		synonym 'flight time'
+
+	/// Model of the UAV used.
+	property drone_model
+		dataType: string
+		lineageTag: 2f40a7f2-4cd5-4754-bf29-da5d742036e0
+
+		backingConfiguration
+			valueColumn: drone_flight_log.drone_model
+
+		synonym 'uav model'
+
+		synonym 'drone type'
+
+	/// Battery percentage at takeoff.
+	property battery_start_pct
+		dataType: int64
+		lineageTag: 3c2dc3f4-8856-407c-afb2-48b18a39b9ff
+
+		backingConfiguration
+			valueColumn: drone_flight_log.battery_start_pct
+
+		synonym 'battery start'
+
+		synonym 'start battery'
+
+	/// Maximum altitude reached during survey.
+	property max_altitude_meters
+		dataType: double
+		lineageTag: 27f6d840-9a91-4942-a73b-cccabcba6aa9
+
+		backingConfiguration
+			valueColumn: drone_flight_log.max_altitude_meters
+
+		synonym 'max altitude'
+
+		synonym altitude
+
+	/// Average wind speed at flight altitude in m/s.
+	property wind_speed_at_altitude_m_s
+		dataType: double
+		lineageTag: cd274dbd-d8cf-4f15-9114-77ce6ee5f084
+
+		backingConfiguration
+			valueColumn: drone_flight_log.wind_speed_at_altitude
+
+		synonym 'wind speed'
+
+		synonym 'altitude wind speed'
+
+	/// Total number of images taken.
+	property images_captured_count
+		dataType: int64
+		lineageTag: 91d5ba01-7121-4487-aba7-02f66127de2b
+
+		backingConfiguration
+			valueColumn: drone_flight_log.images_captured_count
+
+		synonym 'image count'
+
+		synonym 'captured images'
+
+	/// Count of potential hotspots identified during initial processing.
+	property thermal_hotspots_found
+		dataType: int64
+		lineageTag: b8f4e022-b3b2-4df6-976f-ada6087e6c53
+
+		backingConfiguration
+			valueColumn: drone_flight_log.thermal_hotspots_found
+
+		synonym 'hotspots found'
+
+		synonym 'thermal hotspot count'
+
+	/// Cloud cover percentage affecting irradiance during flight.
+	property cloud_cover_pct
+		dataType: double
+		lineageTag: 76990963-afcc-4950-80e9-d7718ac67298
+
+		backingConfiguration
+			valueColumn: drone_flight_log.cloud_cover_pct
+
+		synonym 'cloud cover'
+
+		synonym 'cloudiness pct'
+
+	/// Link to the GPX file of the flight path.
+	property flight_path_gpx_url
+		dataType: string
+		lineageTag: aab69956-0397-4a8d-bdf2-0bd570092305
+
+		backingConfiguration
+			valueColumn: drone_flight_log.flight_path_gpx_url
+
+		synonym 'flight path'
+
+		synonym 'gpx url'
+
+	/// LAANC or authorization code for controlled airspace.
+	property airspace_permission_id
+		dataType: string
+		lineageTag: c00b7b59-cedf-4181-bdaa-d99d518d4c2b
+
+		backingConfiguration
+			valueColumn: drone_flight_log.airspace_permission_id
+
+		synonym 'permission id'
+
+		synonym 'airspace code'
+
+	/// True if the drone suffered a crash or hard landing.
+	property crash_incident_flag
+		dataType: boolean
+		lineageTag: 52baf899-025e-44e0-a8db-aac141a9719f
+
+		backingConfiguration
+			valueColumn: drone_flight_log.crash_incident_flag
+
+		synonym 'crash flag'
+
+		synonym 'hard landing flag'
+
+	/// Subjective notes from the pilot.
+	property operator_notes
+		dataType: string
+		lineageTag: 23a213d8-1d06-4b7d-ab2c-4de256cd5cd4
+
+		backingConfiguration
+			valueColumn: drone_flight_log.operator_notes
+
+		synonym 'pilot notes'
+
+		synonym 'operator comments'
+
+	/// Status of the photogrammetry or AI analysis.
+	property processing_status
+		dataType: string
+		lineageTag: 2578009b-9abd-4d39-ad8f-3851b9c11aff
+
+		backingConfiguration
+			valueColumn: drone_flight_log.processing_status
+
+		synonym status
+
+		synonym 'analysis status'
+
+	/// Size of the raw dataset uploaded in gigabytes.
+	property raw_data_size_gb
+		dataType: double
+		lineageTag: e00bb80b-48af-4883-97b5-1a0bf683b5c7
+
+		backingConfiguration
+			valueColumn: drone_flight_log.raw_data_size_gb
+
+		synonym 'raw dataset size'
+
+		synonym 'data size'
+
+	/// Type of flight pattern used.
+	property flight_mode
+		dataType: string
+		lineageTag: a217afb4-b55e-4060-9a48-81576e14c0ee
+
+		backingConfiguration
+			valueColumn: drone_flight_log.flight_mode
+
+		synonym 'mission mode'
+
+		synonym 'survey mode'
+
+	synonym 'drone log'
+
+	synonym 'flight log'
+
+	synonym 'inspection flight'
+
+	synonym 'UAV log'
+
+	synonym 'flight record'
+

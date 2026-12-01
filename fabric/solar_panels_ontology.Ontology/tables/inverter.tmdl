@@ -1,0 +1,96 @@
+table inverter
+	lineageTag: f624c65e-f29b-43d9-92d5-4f6b2affb69c
+
+	column SerialNum
+		dataType: string
+		lineageTag: 88dd2010-6bea-43df-a1d8-63485e67b5a3
+		sourceColumn: SerialNum
+
+	column SiteLocation
+		dataType: string
+		lineageTag: e1de3105-8e37-4ebd-a304-c572bb98fa87
+		sourceColumn: SiteLocation
+
+	column ModelIdentifier
+		dataType: string
+		lineageTag: f036158c-a6f6-4046-a220-357e334fa5a0
+		sourceColumn: ModelIdentifier
+
+	column installDate
+		dataType: dateTime
+		lineageTag: 2c78c046-b625-4a46-a621-5a07991d3623
+		sourceColumn: installDate
+
+	column COMMISSION_DATE
+		dataType: dateTime
+		lineageTag: a78bde08-7271-4df6-9865-ae4d2396c5c9
+		sourceColumn: COMMISSION_DATE
+
+	column decommission_date
+		dataType: dateTime
+		lineageTag: 6f50eef2-44e3-4c22-a09e-2c7e955d3a30
+		sourceColumn: decommission_date
+
+	column ASSET_STATUS
+		dataType: string
+		lineageTag: 10859756-aca7-43b8-849e-eb34ca3d0948
+		sourceColumn: ASSET_STATUS
+
+	column location_in_plant
+		dataType: string
+		lineageTag: 12b2a3df-b9d3-4283-a2b5-61c3fcd5cd8c
+		sourceColumn: location_in_plant
+
+	column firmware_ver
+		dataType: string
+		lineageTag: 31e6b5a9-cd94-42d6-b3ed-56215b8de8e5
+		sourceColumn: firmware_ver
+
+	column IP_ADDR
+		dataType: string
+		lineageTag: 24a78632-fe33-4a1a-8777-f808b95c135f
+		sourceColumn: IP_ADDR
+
+	column LAST_SERVICE
+		dataType: dateTime
+		lineageTag: 3d39072f-037f-40ad-a4f6-43122ff3bb75
+		sourceColumn: LAST_SERVICE
+
+	column next_service_due
+		dataType: dateTime
+		lineageTag: 12c34c1c-93aa-4ad3-af5c-30146e8e4138
+		sourceColumn: next_service_due
+
+	column COST
+		dataType: string
+		lineageTag: e62ca047-d7a4-4e31-b110-c0d8792a252b
+		sourceColumn: COST
+
+	column geolocation
+		dataType: string
+		lineageTag: cb70d02d-2eb1-4cad-821a-52f6b81e4586
+		sourceColumn: geolocation
+
+	partition inverter = entity
+		mode: directLake
+		source
+			entityName: inverters
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_SqlEndpoint = yjvisctaakaudk3fwmoorna3na-6ovvmusdpcoediskzzj5oc72my.datawarehouse.fabric.microsoft.com
+
+		annotation ONT_SqlDatabase = solar_panels_data
+
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+

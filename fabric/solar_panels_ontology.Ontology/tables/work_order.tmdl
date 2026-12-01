@@ -1,0 +1,91 @@
+table work_order
+	lineageTag: 03c12a09-6d41-4401-a6b9-cff67f20c8a7
+
+	column OrderNum
+		dataType: string
+		lineageTag: 4c490cf5-6d9d-40d8-a815-6e431fc5c198
+		sourceColumn: OrderNum
+
+	column PlantRef
+		dataType: string
+		lineageTag: 101a9b57-57bb-465d-b2c2-089591e7d644
+		sourceColumn: PlantRef
+
+	column TriggeringAlert
+		dataType: string
+		lineageTag: 4347c035-5f3d-4576-993a-6eea1838bb12
+		sourceColumn: TriggeringAlert
+
+	column AssignedTechnician
+		dataType: string
+		lineageTag: 41e606fb-14d1-4a35-b7b3-87b40b3c599f
+		sourceColumn: AssignedTechnician
+
+	column Creator
+		dataType: string
+		lineageTag: 8b4af2ab-cadc-489f-8a28-c48eb418f302
+		sourceColumn: Creator
+
+	column TITLE
+		dataType: string
+		lineageTag: 1085fb6f-7e37-411e-8d7d-d45fb423ccf8
+		sourceColumn: TITLE
+
+	column description
+		dataType: string
+		lineageTag: 5ae1d66f-09f7-40c2-933d-3c0f89fc1406
+		sourceColumn: description
+
+	column work_type
+		dataType: string
+		lineageTag: cc3e66df-3bb1-4233-ac8e-1c5372cade32
+		sourceColumn: work_type
+
+	column STATUS
+		dataType: string
+		lineageTag: a6e9579d-397d-4e98-858a-5f52e6ada668
+		sourceColumn: STATUS
+
+	column priority
+		dataType: string
+		lineageTag: aaca9d3d-2993-41cb-a652-dbaaa80f88f3
+		sourceColumn: priority
+
+	column ROOT_CAUSE
+		dataType: string
+		lineageTag: 9f5e704a-61b1-4735-9ba7-dd45c06312fa
+		sourceColumn: ROOT_CAUSE
+
+	column resolution
+		dataType: string
+		lineageTag: cf671551-6ce8-407b-b49a-5130fae24ec9
+		sourceColumn: resolution
+
+	column costing
+		dataType: string
+		lineageTag: 8f9c40bd-2935-40d4-9d5e-8cff4d33687c
+		sourceColumn: costing
+
+	partition work_order = entity
+		mode: directLake
+		source
+			entityName: work_orders
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_SqlEndpoint = yjvisctaakaudk3fwmoorna3na-6ovvmusdpcoediskzzj5oc72my.datawarehouse.fabric.microsoft.com
+
+		annotation ONT_SqlDatabase = solar_panels_data
+
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+

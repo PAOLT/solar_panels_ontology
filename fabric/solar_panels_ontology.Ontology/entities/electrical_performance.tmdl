@@ -1,0 +1,126 @@
+/// A plant-level electrical performance snapshot including grid, power, inverter, IV-curve, efficiency, and energy-yield measurements.
+entity electrical_performance
+	lineageTag: ed093ea2-7ea3-401d-acae-13668677c968
+	backingTable: electrical_performance
+	keyProperty: snapshot_id
+
+	/// Unique identifier for the electrical performance snapshot.
+	property snapshot_id
+		dataType: string
+		lineageTag: fe7eee99-d333-49ee-9f10-00149073d837
+
+		backingConfiguration
+			valueColumn: electrical_performance.snapkey
+
+		synonym 'snapshot key'
+
+		synonym 'snapshot identifier'
+
+	/// Reference to the solar plant tied to the snapshot.
+	property plant_id
+		dataType: string
+		lineageTag: c44ff561-3d7f-4847-a4aa-2fff7ba2ec54
+
+		backingConfiguration
+			valueColumn: electrical_performance.sitetie
+
+		synonym 'site tie'
+
+		synonym 'site reference'
+
+		synonym 'plant reference'
+
+	/// Timestamp when the snapshot was taken.
+	property snapshot_timestamp
+		dataType: dateTime
+		lineageTag: 0489ce92-ff61-4c84-843f-896ed9dc25c5
+
+		backingConfiguration
+			valueColumn: electrical_performance.snapts
+
+		synonym 'snapshot time'
+
+		synonym 'reading time'
+
+	/// Grid measurements captured for the snapshot.
+	property grid_metrics_snapshot
+		dataType: variant
+		lineageTag: 0e1bf8b1-251b-4cd6-ae12-99eadccad2cd
+
+		backingConfiguration
+			valueColumn: electrical_performance.grid
+
+		synonym 'grid metrics'
+
+		synonym 'grid telemetry'
+
+	/// Power measurements captured for the snapshot.
+	property power_metrics_snapshot
+		dataType: variant
+		lineageTag: e5bfb424-d483-4087-8854-4e1490ac445e
+
+		backingConfiguration
+			valueColumn: electrical_performance.power
+
+		synonym 'power metrics'
+
+		synonym 'power telemetry'
+
+	/// Inverter measurements captured for the snapshot.
+	property inverter_metrics_snapshot
+		dataType: variant
+		lineageTag: b91890db-6548-48b4-94a6-df7db06d5ab4
+
+		backingConfiguration
+			valueColumn: electrical_performance.inverter
+
+		synonym 'inverter metrics'
+
+		synonym 'inverter telemetry'
+
+	/// IV-curve measurements captured for the snapshot.
+	property iv_curve_snapshot
+		dataType: variant
+		lineageTag: 87da2a60-1873-4ed1-ad76-6575e4206a99
+
+		backingConfiguration
+			valueColumn: electrical_performance.iv_curve
+
+		synonym 'iv curve'
+
+		synonym 'iv telemetry'
+
+	/// Efficiency measurements captured for the snapshot.
+	property efficiency_metrics_snapshot
+		dataType: variant
+		lineageTag: 82642954-9909-4496-bba1-bb0aad18ed32
+
+		backingConfiguration
+			valueColumn: electrical_performance.efficiency
+
+		synonym 'efficiency metrics'
+
+		synonym 'efficiency telemetry'
+
+	/// Energy-yield KPIs captured for the snapshot.
+	property energy_yield_metrics_snapshot
+		dataType: variant
+		lineageTag: 397504be-e82a-4138-9936-6522b6ac5ca8
+
+		backingConfiguration
+			valueColumn: electrical_performance.energy_yield
+
+		synonym 'energy yield'
+
+		synonym 'yield metrics'
+
+	synonym 'electrical snapshot'
+
+	synonym 'performance snapshot'
+
+	synonym 'electrical telemetry'
+
+	synonym 'power performance'
+
+	synonym 'PV electrical performance'
+
