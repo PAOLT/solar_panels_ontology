@@ -1,0 +1,940 @@
+sitekey,sitelabel,cap_mw,goliveon,modhook,tiltdeg,azmdeg,recyclenote,docstate,warrstate,warrclaims,insurstate,complyflag,envtag
+SP9227,Solar Plant West Davidport,257.58,2018-02-28,Model-102,1.2,169.8,,Missing,Claimed,2,Covered,Compliant,High
+SP6740,Solar Plant Dillonmouth,437.71,2023-08-06,Model-892,13.1,158.8,In Development,Missing,Active,4,Covered,Non-Compliant,Low
+SP7738,Solar Plant North Xavier,397.96,2022-06-18,Model-677,27.1,223,In Development,Missing,Claimed,2,Expired,Non-Compliant,High
+SP7778,Solar Plant East Alexandriaborough,249.35,2018-12-12,Model-932,1,106.3,,Partial,,0,Covered,Non-Compliant,Low
+SP9784,Solar Plant East Jake,305.27,2023-10-07,Model-569,23.9,157.7,,Complete,Claimed,1,Covered,Non-Compliant,Medium
+SP6230,Solar Plant Gatesview,130.23,2018-09-03,Model-529,11.3,180.4,,Partial,Expired,3,Covered,Non-Compliant,Low
+SP6166,Solar Plant Jacksonport,412.59,2015-09-04,Model-229,5.2,133.3,Available,Complete,,0,Expired,Under Review,Medium
+SP9766,Solar Plant Evanmouth,250.76,2018-04-12,Model-664,4,227,In Development,Complete,Claimed,,Covered,Compliant,High
+SP1937,Solar Plant Brittanybury,6.59,2022-12-06,Model-980,34.4,105.3,,Complete,,,Expired,Non-Compliant,Medium
+SP6929,Solar Plant Lake Kathrynburgh,285.12,2017-08-30,Model-100,26.3,153.6,,Partial,,,Partial,Under Review,Medium
+SP6752,Solar Plant West Jose,173.25,2023-07-22,Model-979,37.2,231.9,,Missing,Expired,2,Expired,Non-Compliant,Low
+SP4434,Solar Plant East Jeremytown,272.21,2016-09-20,Model-251,36.9,94.2,Available,Missing,,0,Covered,Compliant,High
+SP8991,Solar Plant New Sophiafort,402.33,2022-03-20,Model-385,26,173.6,In Development,Missing,Expired,,Expired,Compliant,Medium
+SP8404,Solar Plant Deborahborough,107.58,2019-03-31,Model-962,35,141.2,In Development,Missing,,5,Expired,Compliant,High
+SP3483,Solar Plant North Jonathan,495.31,2015-05-29,Model-194,25,136.8,,Complete,Active,3,Expired,Under Review,Low
+SP9899,Solar Plant East Kennethburgh,317.28,2015-05-29,Model-303,3.8,168.2,,Partial,Expired,1,Expired,Under Review,Low
+SP2601,Solar Plant Ashleyville,353.12,2016-06-26,Model-946,4.8,238.8,,Partial,,3,Expired,Under Review,Medium
+SP8426,Solar Plant North Patrick,33.67,2021-12-10,Model-236,19,121.2,Available,Complete,Active,0,Partial,Non-Compliant,High
+SP5779,Solar Plant Woodardtown,288.07,2021-06-24,Model-988,28.7,153.7,In Development,Missing,,2,Partial,Compliant,Low
+SP4156,Solar Plant Chenfurt,148.83,2015-09-25,Model-189,3.6,133.3,,Partial,Claimed,0,Covered,Under Review,High
+SP8505,Solar Plant East Eric,242.97,2020-08-07,Model-825,5.6,232.6,,Partial,Expired,,Covered,Non-Compliant,High
+SP7824,Solar Plant Adamsstad,444.97,2020-01-24,Model-644,15.9,102.1,Available,Complete,Claimed,0,Partial,Non-Compliant,Medium
+SP8899,Solar Plant Tannerbury,15.19,2015-12-07,Model-125,18.3,189,In Development,Complete,,0,Partial,Compliant,Low
+SP4149,Solar Plant Port Jennifertown,124.74,2020-06-12,Model-712,15.8,132.1,In Development,Missing,Claimed,4,Covered,Compliant,Low
+SP9282,Solar Plant Reyesberg,422.28,2022-01-17,Model-579,40.5,138,In Development,Complete,Expired,0,Partial,Non-Compliant,High
+SP2948,Solar Plant North Heather,341.66,2017-01-23,Model-898,37.3,119.8,In Development,Complete,,3,Expired,Under Review,Low
+SP7202,Solar Plant South Derrick,97.64,2019-10-31,Model-298,32,176.9,In Development,Complete,,,Partial,Under Review,Low
+SP3459,Solar Plant Forbesberg,365.8,2023-12-31,Model-211,31.4,115.5,In Development,Partial,Claimed,5,Covered,Under Review,Medium
+SP8454,Solar Plant Jamiechester,387.28,2020-10-23,Model-431,31.8,181,In Development,Complete,Claimed,0,Covered,Non-Compliant,Medium
+SP4406,Solar Plant Chadton,204.92,2021-03-14,Model-675,11,158.3,Available,Complete,Active,,Covered,Non-Compliant,High
+SP4662,Solar Plant Port Arthur,306.51,2021-05-30,Model-365,9.8,117.3,In Development,Missing,Expired,,Partial,Compliant,High
+SP8841,Solar Plant New John,265.28,2019-02-13,Model-298,18.9,228.3,,Missing,Expired,,Expired,Compliant,High
+SP5534,Solar Plant Lake William,151.96,2017-03-24,Model-280,16.1,155.7,,Complete,Active,1,Partial,Non-Compliant,Low
+SP4758,Solar Plant Michaelchester,343.65,2022-08-06,Model-603,3.6,144,In Development,Missing,Active,,Covered,Non-Compliant,Medium
+SP7356,Solar Plant Millerland,20.41,2019-04-02,Model-291,33.1,130.6,Available,Partial,,,Expired,Non-Compliant,Low
+SP4139,Solar Plant Dylanbury,59.95,2022-06-19,Model-795,21.4,250.7,,Partial,Expired,,Expired,Non-Compliant,High
+SP4789,Solar Plant Markhaven,366.43,2020-12-31,Model-400,43.7,161.8,In Development,Missing,,2,Partial,Under Review,High
+SP2528,Solar Plant West Angelicaberg,338.8,2020-02-27,Model-586,20.9,95.9,Available,Partial,Expired,,Partial,Compliant,Medium
+SP5937,Solar Plant New Juanside,405.35,2015-06-22,Model-910,5.7,94.1,Available,Missing,,,Covered,Under Review,Low
+SP3675,Solar Plant Matthewfort,254.88,2021-07-02,Model-399,16.2,219.8,Available,Partial,Claimed,2,Partial,Under Review,High
+SP1402,Solar Plant Port Matthew,321.21,2017-01-27,Model-734,25.8,151,,Missing,,,Partial,Compliant,High
+SP5439,Solar Plant Shannonberg,314.54,2024-01-10,Model-748,44.8,187.6,In Development,Partial,Active,4,Partial,Under Review,High
+SP5336,Solar Plant East Jacobville,73.74,2015-08-14,Model-802,7.3,123.7,,Missing,,,Expired,Under Review,High
+SP4744,Solar Plant Samanthahaven,30.07,2017-10-26,Model-434,9.3,100.4,Available,Complete,,,Expired,Non-Compliant,Medium
+SP8673,Solar Plant Kimberlyview,438.17,2019-01-24,Model-261,31.6,215.1,,Missing,Expired,,Expired,Under Review,Low
+SP1460,Solar Plant Michaelview,1.44,2018-09-14,Model-529,33.4,210.1,Available,Missing,Active,4,Partial,Compliant,Low
+SP3693,Solar Plant South Donna,219.96,2018-06-14,Model-947,38.2,133.4,Available,Missing,Claimed,,Expired,Non-Compliant,High
+SP7103,Solar Plant Michelleview,475.89,2015-09-19,Model-840,2.7,141,Available,Partial,Active,,Covered,Non-Compliant,Low
+SP7084,Solar Plant Port Annette,371.67,2022-05-19,Model-347,4.9,191.1,In Development,Partial,Claimed,,Partial,Under Review,Low
+SP9816,Solar Plant Loganhaven,227.67,2023-07-09,Model-668,23.4,113.3,,Partial,Expired,2,Covered,Non-Compliant,Low
+SP5917,Solar Plant New Teresafort,481.35,2015-12-30,Model-149,20.6,115.6,,Missing,,2,Covered,Non-Compliant,High
+SP2428,Solar Plant West Derrick,120.05,2017-03-28,Model-582,16,123.5,,Partial,,0,Partial,Under Review,Medium
+SP1400,Solar Plant East Tracey,138.86,2022-09-22,Model-680,23.9,245.7,Available,Partial,,,Partial,Non-Compliant,Medium
+SP5231,Solar Plant Teresaburgh,366.14,2020-10-12,Model-661,41.1,218,In Development,Missing,Active,4,Partial,Under Review,High
+SP1599,Solar Plant South Cody,353.34,2021-12-24,Model-357,4.9,267.2,Available,Missing,Claimed,4,Partial,Compliant,Low
+SP2974,Solar Plant South Jamesland,217.61,2020-10-07,Model-565,37.4,166.7,,Partial,,1,Partial,Under Review,Medium
+SP3082,Solar Plant Miketon,387.9,2021-06-16,Model-716,19.2,100.3,Available,Complete,Expired,5,Partial,Compliant,Medium
+SP6010,Solar Plant Maryburgh,415.23,2022-04-16,Model-375,3.3,245,,Partial,Active,1,Expired,Compliant,Low
+SP2735,Solar Plant East Sarastad,93.79,2017-08-25,Model-995,37.2,167.6,Available,Complete,Active,,Covered,Compliant,Low
+SP4051,Solar Plant Cruztown,215.86,2017-04-18,Model-914,10.6,114.2,Available,Partial,Active,5,Expired,Under Review,Medium
+SP2095,Solar Plant Molinastad,181.39,2015-07-09,Model-473,24,259,,Complete,Expired,,Expired,Under Review,Medium
+SP7983,Solar Plant Barnesshire,203.38,2018-06-28,Model-444,26.7,165.2,Available,Partial,Claimed,,Partial,Compliant,Low
+SP1668,Solar Plant East Jaime,141.01,2016-08-10,Model-121,6.8,168.8,In Development,Partial,,4,Partial,Non-Compliant,Low
+SP7558,Solar Plant Jacksontown,41.63,2021-04-28,Model-956,15.3,155.8,In Development,Partial,,2,Partial,Under Review,High
+SP7548,Solar Plant Matthewville,87.77,2020-08-30,Model-574,38.6,208.1,In Development,Complete,Expired,0,Covered,Compliant,Medium
+SP5295,Solar Plant Lake Robertmouth,457,2022-01-03,Model-751,34.2,212.2,,Complete,,2,Partial,Under Review,Low
+SP2724,Solar Plant New Adamshire,387.14,2020-01-16,Model-617,39.1,205.9,In Development,Complete,,0,Covered,Non-Compliant,Low
+SP3551,Solar Plant Lake Arieltown,157.33,2021-12-15,Model-592,37.3,146.1,Available,Complete,,,Covered,Under Review,Medium
+SP9050,Solar Plant Perrymouth,242.82,2020-11-07,Model-393,32.3,175.6,Available,Complete,Claimed,,Partial,Non-Compliant,Medium
+SP4914,Solar Plant Port Johnstad,280.83,2020-05-30,Model-630,24.8,118.2,,Partial,,,Covered,Under Review,High
+SP6265,Solar Plant Lake Laurenshire,491.58,2019-08-08,Model-306,3.1,140.6,,Partial,Active,,Partial,Non-Compliant,High
+SP4236,Solar Plant New Nathan,213.67,2022-11-28,Model-842,8.7,115.8,In Development,Partial,,4,Covered,Compliant,Low
+SP6918,Solar Plant Patrickmouth,10.7,2015-11-21,Model-244,9.3,257,,Missing,Expired,4,Partial,Non-Compliant,Medium
+SP4115,Solar Plant Harrismouth,195.79,2021-06-19,Model-307,28.5,165.7,Available,Partial,Active,,Expired,Compliant,Medium
+SP3663,Solar Plant Clintontown,293.94,2019-03-04,Model-767,44.9,199.7,Available,Partial,,,Covered,Non-Compliant,Low
+SP5909,Solar Plant Port Alison,235.32,2021-07-11,Model-447,17.2,211.6,In Development,Complete,,2,Expired,Under Review,High
+SP6705,Solar Plant East Ronaldstad,141.22,2015-03-09,Model-971,37.7,209.9,,Partial,Claimed,,Partial,Under Review,High
+SP8220,Solar Plant Markview,208.11,2015-06-24,Model-412,23.6,174.8,In Development,Complete,,,Expired,Non-Compliant,High
+SP9005,Solar Plant Lauraville,381.37,2015-09-21,Model-790,32.4,154.2,In Development,Missing,,,Covered,Non-Compliant,Medium
+SP6105,Solar Plant Port Jonathanmouth,84.34,2024-01-27,Model-962,25.7,197.2,,Missing,Expired,3,Partial,Compliant,Medium
+SP5150,Solar Plant New Samuel,35.92,2015-06-25,Model-204,1.1,170.8,Available,Partial,,,Partial,Under Review,Low
+SP4838,Solar Plant Michaelfurt,170.59,2023-03-10,Model-792,12.5,183.6,,Complete,Expired,,Covered,Non-Compliant,Medium
+SP9770,Solar Plant Dianeborough,116.95,2019-09-27,Model-728,28.9,100.5,,Complete,Expired,,Covered,Compliant,Medium
+SP5421,Solar Plant Shawnborough,372.03,2023-01-10,Model-307,12.1,261.7,In Development,Partial,,,Covered,Compliant,High
+SP1305,Solar Plant Jamesport,427.59,2016-08-14,Model-929,43.7,217.6,,Missing,Claimed,,Partial,Compliant,High
+SP4717,Solar Plant New Kennethport,384.92,2016-05-12,Model-647,9.4,188.3,,Partial,Active,0,Expired,Under Review,Low
+SP4251,Solar Plant Jeanbury,315.69,2018-09-26,Model-720,27.4,111.5,Available,Missing,Claimed,5,Expired,Non-Compliant,High
+SP6544,Solar Plant East Christinaside,413.19,2019-09-12,Model-393,40,167.5,Available,Partial,Claimed,3,Partial,Under Review,High
+SP8881,Solar Plant East Douglastown,375.88,2018-10-10,Model-752,39.5,100.7,Available,Missing,,1,Expired,Non-Compliant,Medium
+SP8083,Solar Plant East Ray,4.2,2019-06-23,Model-164,2.4,256.1,In Development,Partial,Expired,3,Covered,Non-Compliant,High
+SP2052,Solar Plant South Kenneth,478.5,2020-05-10,Model-223,28.9,116.2,In Development,Complete,Claimed,2,Partial,Under Review,High
+SP2143,Solar Plant Christinemouth,467.44,2015-06-07,Model-147,37.6,197.8,,Partial,,5,Partial,Non-Compliant,High
+SP9733,Solar Plant Kimberlyville,90.19,2021-09-20,Model-938,25.1,98.2,Available,Partial,,2,Covered,Under Review,High
+SP1558,Solar Plant Jesuston,96.22,2019-05-13,Model-990,34.3,92.7,Available,Complete,,0,Expired,Under Review,Medium
+SP6952,Solar Plant Jasonfort,77.57,2021-06-26,Model-774,13.7,174.2,In Development,Missing,Expired,2,Expired,Non-Compliant,Medium
+SP4381,Solar Plant Guerraville,357.25,2016-10-22,Model-451,2.7,107.8,In Development,Partial,Expired,,Covered,Under Review,Low
+SP6603,Solar Plant South Bethland,82.89,2017-05-09,Model-903,42.4,249.5,,Complete,Claimed,4,Covered,Compliant,Medium
+SP3167,Solar Plant Jonathanview,406.6,2023-05-08,Model-166,13.2,262.4,Available,Missing,,5,Partial,Compliant,Medium
+SP6423,Solar Plant Grahamton,380.98,2024-02-20,Model-235,2.1,132,,Complete,,2,Partial,Under Review,High
+SP7987,Solar Plant Laurenbury,424.44,2017-09-06,Model-583,8.7,230.9,,Complete,Expired,0,Covered,Compliant,Low
+SP7143,Solar Plant Martinezberg,321.22,2017-01-08,Model-289,2.1,120.2,,Complete,Active,3,Expired,Compliant,Low
+SP9456,Solar Plant New Lisa,378.47,2018-12-19,Model-290,23.8,138.7,In Development,Missing,,2,Expired,Under Review,Low
+SP4873,Solar Plant Jonathanland,476.81,2019-11-03,Model-738,30.6,208,Available,Missing,Active,,Covered,Under Review,Medium
+SP7247,Solar Plant Port Ashley,442.28,2018-01-21,Model-277,28,206.8,In Development,Partial,,3,Expired,Under Review,Medium
+SP3044,Solar Plant Hernandezland,259.17,2018-07-19,Model-901,40.3,173.1,In Development,Missing,Claimed,,Partial,Under Review,High
+SP2525,Solar Plant Kimberlyfurt,245.13,2021-03-18,Model-248,30.6,124.1,Available,Partial,Claimed,,Expired,Compliant,High
+SP1663,Solar Plant New Nathanstad,15.2,2020-06-19,Model-265,36.1,217.7,Available,Missing,Expired,4,Expired,Compliant,High
+SP4877,Solar Plant Lake Amandaville,288.72,2018-12-11,Model-608,11.3,259.7,In Development,Partial,,,Partial,Compliant,High
+SP5319,Solar Plant North Anthony,471,2018-08-23,Model-389,22.8,169.2,Available,Missing,,,Expired,Non-Compliant,Medium
+SP3909,Solar Plant Phillipshire,313,2018-08-21,Model-177,34.5,103.3,Available,Partial,Active,3,Covered,Non-Compliant,Low
+SP3953,Solar Plant Popestad,319.8,2016-01-25,Model-623,36.8,244.3,,Complete,Active,0,Partial,Under Review,Low
+SP6031,Solar Plant Steeletown,436.63,2017-06-22,Model-350,20.2,245.3,Available,Complete,Expired,4,Expired,Compliant,Medium
+SP6353,Solar Plant Youngtown,346.84,2015-11-25,Model-743,14.3,116.9,Available,Complete,Active,3,Covered,Non-Compliant,Low
+SP7592,Solar Plant Kennedymouth,224.37,2016-07-16,Model-715,38.2,179.7,Available,Missing,Expired,4,Covered,Non-Compliant,Medium
+SP4647,Solar Plant Port Kimberly,364.03,2020-06-01,Model-253,22.7,199.1,Available,Missing,,3,Expired,Compliant,Medium
+SP3234,Solar Plant Elizabethview,112.89,2016-02-26,Model-486,23.8,217,,Complete,Active,,Partial,Under Review,Low
+SP4322,Solar Plant Roachmouth,58.34,2019-11-28,Model-378,32.6,124,,Complete,,,Partial,Non-Compliant,Medium
+SP3246,Solar Plant North Janetfurt,214.66,2019-06-19,Model-715,23.5,100.1,In Development,Complete,Active,,Partial,Non-Compliant,Low
+SP7286,Solar Plant West Joshuaberg,329.42,2021-04-26,Model-708,14,167.3,In Development,Missing,Expired,1,Covered,Compliant,High
+SP8734,Solar Plant Port Donnaton,478.19,2017-07-20,Model-165,44.8,240.1,,Complete,Claimed,,Covered,Under Review,High
+SP3951,Solar Plant Fisherfurt,257.39,2018-01-16,Model-282,30.2,254.1,,Partial,Expired,,Covered,Under Review,Medium
+SP9217,Solar Plant West Nicoleview,366.76,2016-12-15,Model-736,7.7,137.7,Available,Partial,,,Covered,Under Review,Low
+SP2457,Solar Plant South Christopherland,177.7,2016-02-19,Model-639,43.8,124.5,In Development,Missing,Expired,,Partial,Non-Compliant,Medium
+SP8962,Solar Plant Jeremymouth,68.61,2021-09-06,Model-901,43.4,258.1,,Partial,Expired,4,Expired,Non-Compliant,Low
+SP3203,Solar Plant West Kyle,48.25,2019-01-04,Model-360,42.1,216.7,Available,Complete,Expired,0,Expired,Under Review,Medium
+SP1887,Solar Plant Jerryview,442.43,2023-07-01,Model-905,4.4,246.4,In Development,Missing,Expired,2,Expired,Under Review,Low
+SP1059,Solar Plant Lake Melissastad,153.94,2019-05-11,Model-251,28.2,137.1,,Partial,,,Partial,Non-Compliant,High
+SP6863,Solar Plant Yangport,432.06,2017-05-30,Model-464,8.1,202.9,Available,Missing,,,Covered,Compliant,Medium
+SP4895,Solar Plant East Josephland,207.61,2020-10-26,Model-940,19.9,254.4,Available,Partial,Claimed,,Partial,Non-Compliant,Low
+SP6128,Solar Plant Owensmouth,257.54,2023-10-08,Model-484,4.1,212.7,In Development,Complete,Expired,1,Expired,Compliant,Medium
+SP6465,Solar Plant Sarahburgh,11.34,2019-02-19,Model-200,5.7,226.8,,Missing,Expired,,Expired,Non-Compliant,Medium
+SP7631,Solar Plant Port Savannahshire,330.68,2023-11-30,Model-888,27.5,249.6,Available,Complete,,1,Partial,Non-Compliant,Medium
+SP8572,Solar Plant Port Jack,180.88,2024-01-25,Model-340,5.2,260.4,In Development,Complete,,2,Expired,Under Review,Medium
+SP3689,Solar Plant Zunigaside,286.63,2024-01-17,Model-287,8.4,258.7,Available,Missing,,1,Partial,Compliant,High
+SP2045,Solar Plant Jamesmouth,96.64,2015-10-26,Model-508,3.9,113,,Missing,,0,Covered,Compliant,Low
+SP6099,Solar Plant Hensleymouth,419.18,2020-11-27,Model-689,33.7,90.7,,Missing,,,Expired,Non-Compliant,Medium
+SP6787,Solar Plant Mercadoborough,409.1,2020-05-03,Model-974,31.4,203.1,Available,Complete,Expired,1,Partial,Under Review,Medium
+SP7429,Solar Plant East Lucas,347.68,2022-09-14,Model-555,7.4,219.5,,Partial,Expired,1,Expired,Compliant,Low
+SP8985,Solar Plant Rayfort,390.93,2020-03-31,Model-141,16.4,232.9,In Development,Partial,Active,3,Partial,Compliant,Medium
+SP7235,Solar Plant Kristitown,233.28,2016-05-27,Model-504,36.7,101.6,Available,Partial,,,Covered,Under Review,Low
+SP1771,Solar Plant Goodville,477.14,2018-05-26,Model-860,37.4,229.5,,Partial,Claimed,3,Covered,Under Review,Low
+SP8515,Solar Plant Wallacefort,53.89,2016-09-26,Model-750,43.9,153.8,Available,Missing,Claimed,0,Covered,Compliant,High
+SP2842,Solar Plant Christieville,451.31,2023-03-20,Model-325,7.6,208.4,,Complete,Claimed,4,Partial,Compliant,Low
+SP2611,Solar Plant Calvinshire,94.77,2015-04-02,Model-666,36.2,130.2,Available,Complete,,3,Expired,Compliant,Medium
+SP8455,Solar Plant Williamtown,2.57,2016-05-02,Model-441,0.3,169.4,Available,Partial,Claimed,,Covered,Compliant,Medium
+SP4161,Solar Plant Travisborough,184.55,2017-07-05,Model-570,5.9,146.3,,Missing,,,Covered,Under Review,High
+SP1793,Solar Plant East Jonathan,372.57,2019-11-04,Model-736,24,111.5,In Development,Complete,Active,1,Covered,Under Review,High
+SP5328,Solar Plant Danielburgh,338.77,2016-03-25,Model-332,7.6,104.4,,Partial,,4,Expired,Compliant,Medium
+SP3063,Solar Plant Hallmouth,104.02,2020-02-09,Model-847,23.2,178.8,Available,Missing,Active,,Covered,Under Review,Low
+SP8365,Solar Plant Tamifurt,115.43,2018-03-27,Model-120,3.1,91.6,Available,Partial,Claimed,3,Expired,Non-Compliant,High
+SP1821,Solar Plant Lauriemouth,159.51,2017-08-11,Model-312,19.8,98.9,In Development,Partial,Active,4,Covered,Non-Compliant,High
+SP5619,Solar Plant South Julieview,406.81,2019-06-24,Model-518,34.4,129.8,,Partial,Claimed,,Covered,Non-Compliant,High
+SP8642,Solar Plant Frederickfort,290.41,2022-12-31,Model-854,40.6,197.2,Available,Complete,,2,Covered,Under Review,Low
+SP5605,Solar Plant North Judy,371.98,2021-09-11,Model-840,23.4,121.6,,Complete,,1,Partial,Non-Compliant,High
+SP7914,Solar Plant Sandrafurt,437.36,2016-07-31,Model-690,2.6,164.5,In Development,Complete,,5,Expired,Compliant,High
+SP3999,Solar Plant South Bobby,173.51,2021-05-22,Model-634,15.6,102.2,,Partial,,1,Partial,Compliant,Medium
+SP9934,Solar Plant Amandaview,122.87,2015-03-16,Model-535,44.9,196.1,Available,Complete,Expired,,Expired,Compliant,Low
+SP3489,Solar Plant Coreyport,21.41,2019-05-22,Model-342,40.5,227,,Partial,Active,0,Partial,Compliant,Medium
+SP9157,Solar Plant Smithbury,185.61,2022-01-28,Model-456,44.3,214.9,,Complete,Active,,Covered,Non-Compliant,Low
+SP6960,Solar Plant North Brandishire,166.53,2023-10-10,Model-988,18.1,147.7,,Complete,Active,5,Partial,Under Review,Medium
+SP2683,Solar Plant East Allison,107.24,2022-06-20,Model-278,11,104.9,,Missing,,,Expired,Compliant,Medium
+SP7482,Solar Plant Sandrahaven,280.13,2016-10-29,Model-383,31.1,186.2,Available,Partial,,,Covered,Compliant,Low
+SP8164,Solar Plant Mcdanielport,491.91,2016-08-12,Model-588,44,197.2,,Complete,Claimed,,Covered,Under Review,Low
+SP5979,Solar Plant Lake Tinaview,183.35,2022-04-08,Model-845,40.6,170.5,Available,Missing,Active,2,Expired,Non-Compliant,Medium
+SP4687,Solar Plant Jeffberg,373.16,2022-12-06,Model-262,9.8,205.3,,Complete,Claimed,0,Covered,Non-Compliant,Medium
+SP9310,Solar Plant South Amanda,251.89,2022-03-31,Model-946,33.3,103.7,,Partial,Claimed,2,Partial,Compliant,Low
+SP2082,Solar Plant Jeffreyfort,333.22,2021-05-04,Model-217,12.9,115.8,In Development,Complete,Claimed,1,Partial,Under Review,Low
+SP8664,Solar Plant East Johnhaven,418.59,2020-03-04,Model-914,7.2,230.2,Available,Missing,,3,Partial,Under Review,Medium
+SP4235,Solar Plant Reidville,317.7,2017-10-20,Model-830,33.3,197.1,In Development,Missing,Claimed,0,Covered,Under Review,High
+SP6805,Solar Plant East Nicholasbury,103.24,2017-11-02,Model-394,13.4,94.5,,Complete,Active,,Partial,Compliant,Medium
+SP5961,Solar Plant South Ryan,172.28,2021-08-22,Model-808,24.5,147.7,In Development,Complete,Active,3,Covered,Compliant,Low
+SP1639,Solar Plant South Kayla,382.99,2021-03-25,Model-279,16.8,243.4,In Development,Partial,Active,2,Covered,Non-Compliant,High
+SP9848,Solar Plant New Christinatown,292.72,2021-01-12,Model-132,10.3,191.5,Available,Missing,,,Partial,Compliant,High
+SP8895,Solar Plant West Leslieview,401.23,2016-10-09,Model-914,20.1,254.5,In Development,Missing,,0,Covered,Non-Compliant,Medium
+SP3791,Solar Plant Heatherfurt,346.81,2022-01-31,Model-352,20.6,228.4,Available,Partial,Active,1,Partial,Compliant,High
+SP8090,Solar Plant Port Josephmouth,275.27,2016-06-23,Model-914,38.9,252.5,,Complete,Claimed,,Partial,Under Review,Low
+SP8040,Solar Plant Port Victoria,213.34,2023-09-04,Model-179,21.6,219,In Development,Partial,,,Expired,Under Review,High
+SP8555,Solar Plant Jenniferville,447.59,2019-11-11,Model-480,23,116.4,,Complete,Active,0,Covered,Under Review,Low
+SP6514,Solar Plant North Brittneymouth,61.26,2018-08-14,Model-989,41,94.2,In Development,Partial,,,Expired,Non-Compliant,High
+SP7920,Solar Plant New Kristopher,497.15,2016-06-19,Model-174,32.8,262,,Missing,,,Expired,Non-Compliant,Low
+SP3708,Solar Plant Morganshire,41.27,2022-12-24,Model-931,36.8,137.8,Available,Partial,Claimed,4,Partial,Under Review,Low
+SP3316,Solar Plant East Thomas,251.82,2018-06-30,Model-421,11.6,113.1,In Development,Partial,Claimed,2,Partial,Under Review,Medium
+SP2513,Solar Plant West Charles,21.43,2020-09-10,Model-975,39.7,198.7,Available,Complete,,2,Expired,Non-Compliant,Low
+SP9443,Solar Plant Rodgerston,241.9,2015-03-11,Model-487,27.8,174.1,,Complete,,,Partial,Non-Compliant,Medium
+SP6388,Solar Plant Pughfurt,298.32,2020-04-05,Model-749,5.9,232.8,Available,Partial,Expired,0,Expired,Under Review,High
+SP3963,Solar Plant South Nathanport,230.17,2019-01-18,Model-853,42.7,180.9,In Development,Partial,,3,Covered,Under Review,Medium
+SP7722,Solar Plant Dawnport,399.03,2016-12-28,Model-945,33.7,129,Available,Partial,Active,5,Expired,Under Review,Low
+SP8383,Solar Plant West Elizabeth,317.74,2016-07-02,Model-201,31.9,209.9,In Development,Missing,Expired,5,Partial,Non-Compliant,Medium
+SP4609,Solar Plant North Susanfurt,147.71,2018-09-18,Model-414,34.9,215.4,,Partial,,,Partial,Compliant,Low
+SP6501,Solar Plant Brooksmouth,43.7,2020-08-23,Model-162,16,232.8,,Complete,Active,,Covered,Under Review,Medium
+SP2594,Solar Plant South Hannah,61.82,2022-02-03,Model-538,39.4,194.5,In Development,Missing,,,Partial,Under Review,High
+SP4226,Solar Plant East Crystal,8.66,2024-02-12,Model-301,25.8,188.3,In Development,Partial,Active,5,Partial,Under Review,High
+SP3114,Solar Plant North Amytown,196.42,2020-05-05,Model-278,20.5,249.3,,Missing,Claimed,3,Expired,Non-Compliant,Low
+SP6692,Solar Plant New Michael,143.53,2016-01-25,Model-212,12.1,126.2,In Development,Partial,,5,Partial,Non-Compliant,Medium
+SP1458,Solar Plant Bennettport,216.19,2018-06-22,Model-766,27.7,159.2,,Partial,Claimed,,Expired,Under Review,Medium
+SP3202,Solar Plant Steinville,288.4,2023-07-11,Model-622,16.4,183.7,In Development,Complete,Expired,,Expired,Under Review,Medium
+SP9316,Solar Plant Rhodeston,225.66,2023-10-01,Model-617,7.4,113.5,,Partial,Expired,,Expired,Under Review,Low
+SP2826,Solar Plant South Danafurt,489.79,2017-07-21,Model-665,27.6,209.2,,Missing,Claimed,5,Expired,Under Review,High
+SP8784,Solar Plant South Annburgh,298.98,2023-10-19,Model-341,29.1,184.3,Available,Complete,Expired,1,Covered,Under Review,Low
+SP8053,Solar Plant West Adamchester,424.33,2020-06-19,Model-767,23.9,249.7,,Complete,Claimed,4,Expired,Under Review,Low
+SP7253,Solar Plant Port Samuel,360.46,2020-02-13,Model-799,15.2,238.2,,Missing,Expired,,Covered,Compliant,High
+SP8953,Solar Plant Arroyoton,260.05,2022-11-16,Model-146,31.9,183,In Development,Partial,Active,1,Covered,Under Review,Medium
+SP4901,Solar Plant South Christopher,381.05,2018-01-07,Model-203,42.1,254.6,In Development,Missing,,4,Expired,Non-Compliant,Medium
+SP3336,Solar Plant Lake Aaron,415.88,2021-11-09,Model-799,21.8,122.1,In Development,Missing,,,Covered,Compliant,High
+SP5478,Solar Plant New Lisa,134.79,2018-04-25,Model-331,31.9,224.1,In Development,Partial,,5,Partial,Compliant,High
+SP7053,Solar Plant Wisechester,308.99,2022-08-31,Model-547,19.3,229.9,,Missing,,2,Covered,Non-Compliant,Medium
+SP2197,Solar Plant Martinton,105.71,2024-02-01,Model-190,2.3,197.6,,Partial,Expired,,Partial,Non-Compliant,High
+SP7792,Solar Plant Georgeton,308.36,2021-07-13,Model-901,1.4,118.8,In Development,Partial,,,Partial,Non-Compliant,High
+SP8172,Solar Plant Alyssatown,118.74,2016-08-12,Model-603,27.9,113.3,Available,Missing,Expired,4,Expired,Compliant,Medium
+SP4201,Solar Plant Jessicastad,137.57,2017-03-31,Model-260,36.5,121.5,Available,Complete,Expired,2,Expired,Under Review,Medium
+SP3133,Solar Plant North Stephenton,143.18,2016-02-07,Model-328,24.5,234.6,In Development,Partial,Expired,,Covered,Under Review,High
+SP3806,Solar Plant West Derrickstad,75.9,2015-05-16,Model-473,3.6,262.7,In Development,Complete,Active,1,Partial,Compliant,Medium
+SP5527,Solar Plant Port Jenniferville,172.59,2020-11-07,Model-366,1.4,241.3,In Development,Partial,,2,Covered,Under Review,High
+SP2075,Solar Plant North Eric,205.75,2017-02-13,Model-800,22.8,127,In Development,Partial,,2,Covered,Compliant,Medium
+SP5459,Solar Plant Port Tyrone,158.47,2019-02-02,Model-600,39.6,149.1,Available,Missing,Claimed,5,Covered,Compliant,Low
+SP5847,Solar Plant North Manuelhaven,163.52,2015-05-14,Model-466,39.1,224,In Development,Missing,Active,5,Partial,Under Review,High
+SP2363,Solar Plant Port Veronica,403.79,2023-06-09,Model-164,29.8,252,,Missing,,,Expired,Compliant,Medium
+SP4026,Solar Plant Port Johnport,54.05,2017-12-21,Model-194,42.6,256.5,In Development,Partial,Claimed,2,Expired,Non-Compliant,Medium
+SP3622,Solar Plant Lake Michael,79.37,2017-04-14,Model-195,16.8,129.7,In Development,Complete,Expired,1,Partial,Compliant,High
+SP8939,Solar Plant Stevenville,209.83,2015-11-06,Model-275,33.1,250.9,,Missing,Claimed,4,Covered,Non-Compliant,Low
+SP4585,Solar Plant Stewartburgh,86.24,2023-03-05,Model-491,42,228,In Development,Complete,,2,Expired,Under Review,Low
+SP5760,Solar Plant Bowerschester,229.52,2022-08-15,Model-333,35.8,270,Available,Partial,,,Partial,Non-Compliant,Medium
+SP2067,Solar Plant West Ryan,319.05,2017-09-06,Model-823,41.3,195.6,Available,Missing,Expired,4,Covered,Non-Compliant,Low
+SP6581,Solar Plant Port Cody,388.24,2015-10-13,Model-391,41.7,112,,Partial,Claimed,2,Expired,Non-Compliant,Medium
+SP3910,Solar Plant Williamsstad,60.64,2021-11-11,Model-534,39,104.7,,Missing,Expired,2,Covered,Compliant,Low
+SP3770,Solar Plant Lake Danielmouth,401.68,2023-09-18,Model-487,20.8,122.7,Available,Partial,Active,0,Expired,Compliant,High
+SP6005,Solar Plant Katiefurt,493.29,2022-07-25,Model-806,22.3,261.3,,Complete,Claimed,,Expired,Compliant,Low
+SP7411,Solar Plant New Laura,250.32,2023-03-16,Model-643,29.6,98.1,In Development,Complete,Claimed,0,Partial,Compliant,High
+SP4779,Solar Plant Davilaton,322.54,2021-12-01,Model-853,26.4,99.1,,Missing,,5,Expired,Under Review,Medium
+SP2973,Solar Plant East Sean,101.85,2015-12-10,Model-838,2.2,194.3,,Complete,,5,Covered,Under Review,High
+SP8878,Solar Plant Shirleyview,495.6,2019-09-02,Model-590,7.4,243.5,,Partial,Active,3,Expired,Under Review,Low
+SP7931,Solar Plant Shawnmouth,231.51,2022-06-11,Model-973,2.1,95.8,Available,Complete,Expired,1,Expired,Non-Compliant,High
+SP4743,Solar Plant Angelaport,143.55,2023-05-30,Model-481,29.3,205.4,,Partial,,,Expired,Under Review,High
+SP9747,Solar Plant Chavezchester,321.19,2021-09-02,Model-218,31.8,180,Available,Missing,,4,Partial,Compliant,Medium
+SP5291,Solar Plant South Kathryn,244.79,2017-07-07,Model-600,10.2,184.1,In Development,Missing,,,Expired,Under Review,Medium
+SP4518,Solar Plant Alexismouth,425.15,2015-06-03,Model-713,31.7,241.2,Available,Missing,Expired,,Partial,Non-Compliant,Low
+SP2674,Solar Plant Bennettfurt,203.65,2015-09-17,Model-362,38,236.7,Available,Missing,Claimed,4,Expired,Non-Compliant,Low
+SP8351,Solar Plant Ashleystad,444.43,2020-02-20,Model-854,7.7,197.5,Available,Partial,,4,Expired,Under Review,Medium
+SP8357,Solar Plant East Brian,224.98,2020-05-25,Model-457,20.9,164.8,In Development,Partial,,,Expired,Under Review,Low
+SP7512,Solar Plant West Christianberg,131.11,2016-04-14,Model-677,24.7,259,Available,Complete,,0,Partial,Under Review,Medium
+SP8021,Solar Plant Mckinneymouth,402.5,2016-10-28,Model-374,24,178.5,Available,Complete,Active,4,Covered,Under Review,Low
+SP1581,Solar Plant Kimchester,214.05,2015-12-13,Model-144,15.7,244,In Development,Missing,Expired,,Expired,Compliant,Medium
+SP3115,Solar Plant East Kevinton,356.8,2019-05-22,Model-580,37.2,135.9,,Complete,Claimed,5,Expired,Compliant,Low
+SP2423,Solar Plant New Jonathan,376.73,2017-02-15,Model-753,5.7,204.6,,Partial,,1,Expired,Under Review,Medium
+SP2856,Solar Plant East Aaronshire,4.52,2021-12-21,Model-153,33.8,161.7,In Development,Complete,Active,4,Covered,Under Review,Medium
+SP2696,Solar Plant Port Dwayne,344.95,2021-04-01,Model-350,30,224.6,,Complete,Claimed,1,Expired,Under Review,Low
+SP1261,Solar Plant New Adriana,413.01,2015-03-03,Model-906,6.3,218,,Complete,Claimed,,Expired,Compliant,High
+SP5363,Solar Plant Stevenston,298.76,2023-01-07,Model-285,44.9,175,Available,Complete,,3,Covered,Under Review,High
+SP3305,Solar Plant North Anthonyfurt,37,2016-06-18,Model-919,28.3,140.3,In Development,Complete,Active,2,Covered,Non-Compliant,High
+SP5405,Solar Plant Terrellshire,168.15,2022-02-13,Model-890,28.1,134.2,In Development,Missing,Active,,Expired,Compliant,High
+SP1861,Solar Plant South Christy,282.03,2015-12-24,Model-644,34.1,254.2,,Missing,Expired,4,Covered,Compliant,Medium
+SP4315,Solar Plant Kellyport,421.97,2019-07-24,Model-632,17.6,148.2,In Development,Partial,Claimed,4,Covered,Under Review,High
+SP9606,Solar Plant Wilsonfurt,340.73,2020-02-21,Model-601,37,147.6,Available,Complete,,,Expired,Non-Compliant,Low
+SP5536,Solar Plant Lake David,401.77,2021-11-07,Model-532,41.6,223.4,In Development,Complete,,2,Expired,Under Review,Low
+SP2935,Solar Plant Sheilafort,312.42,2019-06-16,Model-235,2.3,221.4,,Complete,,,Covered,Compliant,Low
+SP6054,Solar Plant Craigborough,358.11,2017-05-11,Model-717,39.7,232.1,,Complete,,5,Covered,Under Review,Medium
+SP9942,Solar Plant Bethanyland,172.06,2019-11-13,Model-173,11.5,252.8,In Development,Partial,Expired,,Partial,Non-Compliant,High
+SP3130,Solar Plant Conleymouth,200.16,2018-02-20,Model-664,5.2,159.3,,Missing,,5,Expired,Non-Compliant,High
+SP6619,Solar Plant Steinland,233.87,2020-02-07,Model-900,17.2,103.9,In Development,Partial,,,Covered,Compliant,Low
+SP6714,Solar Plant North Cynthia,349.93,2017-02-18,Model-114,27.5,125.5,In Development,Complete,,4,Covered,Under Review,Medium
+SP5680,Solar Plant Vaughanstad,7.98,2019-07-21,Model-642,35.6,96.3,In Development,Partial,,1,Expired,Under Review,Medium
+SP1412,Solar Plant Scottmouth,306.15,2018-06-22,Model-281,29.3,143.8,Available,Partial,Claimed,,Covered,Non-Compliant,Low
+SP5839,Solar Plant South Edward,457.56,2016-04-03,Model-940,26.4,216.8,In Development,Partial,,,Covered,Non-Compliant,Medium
+SP5246,Solar Plant Castillomouth,473.46,2020-04-18,Model-220,5.4,200.2,,Complete,Active,,Covered,Under Review,High
+SP2150,Solar Plant Port Anthonymouth,338.66,2017-05-19,Model-404,7.3,119.9,Available,Missing,Active,,Expired,Compliant,Medium
+SP6616,Solar Plant Port Diane,365.82,2016-09-14,Model-543,37.7,191,,Partial,Active,,Partial,Non-Compliant,Low
+SP2017,Solar Plant Vanessastad,82.89,2018-08-12,Model-200,20.9,126,,Partial,Claimed,,Expired,Under Review,Medium
+SP6206,Solar Plant Stephanieburgh,88.4,2015-09-11,Model-504,7,178.8,In Development,Missing,Active,4,Partial,Under Review,High
+SP5248,Solar Plant Port Robert,369.84,2020-12-26,Model-713,35.9,266.2,,Missing,,4,Partial,Under Review,High
+SP8495,Solar Plant North Joshua,148.56,2017-07-09,Model-896,39.6,126.4,,Missing,Claimed,,Covered,Under Review,Medium
+SP7865,Solar Plant Lynnchester,498.75,2023-06-08,Model-159,43.3,174.9,,Complete,,4,Covered,Compliant,Low
+SP1774,Solar Plant Andersonchester,113.22,2019-06-05,Model-754,18.5,125.6,Available,Partial,Active,5,Covered,Non-Compliant,High
+SP8247,Solar Plant North Daniellemouth,463.35,2020-07-08,Model-579,39.5,192.7,Available,Complete,,4,Covered,Compliant,High
+SP8447,Solar Plant Smithport,133.57,2016-11-29,Model-184,22.8,241.7,,Partial,Active,3,Partial,Non-Compliant,Medium
+SP5077,Solar Plant West Catherine,497.61,2017-11-25,Model-951,36.9,215.6,Available,Complete,,3,Partial,Under Review,High
+SP9488,Solar Plant North Larry,122.22,2021-06-15,Model-919,15.7,198.4,Available,Missing,,,Partial,Compliant,Medium
+SP7214,Solar Plant North Megan,258.32,2021-10-28,Model-410,38.6,191.9,In Development,Partial,Claimed,,Expired,Non-Compliant,High
+SP4983,Solar Plant Thompsonton,436.25,2022-02-14,Model-740,22.6,118.9,Available,Partial,,,Partial,Under Review,Medium
+SP7720,Solar Plant Port Meghan,44.86,2023-02-23,Model-258,13.5,216.3,Available,Missing,Expired,5,Partial,Non-Compliant,High
+SP2039,Solar Plant Shahmouth,261.39,2019-08-20,Model-224,12.5,203.8,In Development,Partial,Active,,Covered,Non-Compliant,Medium
+SP6659,Solar Plant Paulaport,23.82,2020-11-02,Model-835,18.9,183.7,In Development,Missing,Active,5,Partial,Compliant,High
+SP4814,Solar Plant Rachelfurt,447.91,2018-04-06,Model-782,22.2,145.3,Available,Partial,,,Partial,Under Review,High
+SP3699,Solar Plant Lake Maria,50.34,2019-08-19,Model-872,10.3,258.8,Available,Complete,Claimed,5,Expired,Under Review,High
+SP9600,Solar Plant Mooneyville,130.33,2021-09-11,Model-211,3,118.1,Available,Partial,Claimed,,Expired,Compliant,Low
+SP4425,Solar Plant Jacksonfort,233.76,2020-06-29,Model-661,33.7,183.7,In Development,Complete,Claimed,,Covered,Under Review,Low
+SP7077,Solar Plant Nathantown,421.62,2023-05-08,Model-842,44.1,217.6,Available,Complete,,1,Expired,Non-Compliant,Low
+SP8863,Solar Plant Edwardmouth,402.38,2021-07-20,Model-318,31.4,111.5,In Development,Missing,Active,5,Expired,Non-Compliant,High
+SP8398,Solar Plant Lindatown,61.22,2018-03-26,Model-954,38.8,174.7,In Development,Partial,Expired,5,Expired,Non-Compliant,High
+SP6516,Solar Plant North Linda,194.32,2021-03-13,Model-888,21.9,209.8,,Complete,,,Covered,Compliant,High
+SP8204,Solar Plant West Danielport,187.25,2017-10-13,Model-725,2.3,115,In Development,Missing,,5,Expired,Under Review,High
+SP4623,Solar Plant Nicholsonfurt,492.79,2015-10-26,Model-332,44.1,267.4,,Partial,,2,Covered,Compliant,Low
+SP7375,Solar Plant Spencerborough,450,2019-10-17,Model-902,31.7,191.4,,Missing,,3,Partial,Compliant,High
+SP8186,Solar Plant North Jeffrey,194.58,2019-10-13,Model-571,34.6,256,Available,Complete,Expired,1,Covered,Compliant,Medium
+SP9836,Solar Plant North Matthew,183.26,2020-02-16,Model-822,15,118.6,In Development,Complete,Active,,Covered,Non-Compliant,Medium
+SP1441,Solar Plant East Peter,165.62,2017-04-24,Model-638,23.3,216.4,,Complete,Expired,0,Expired,Under Review,Medium
+SP5602,Solar Plant Davismouth,319.41,2023-11-11,Model-607,31.8,228,,Complete,Claimed,3,Partial,Non-Compliant,Medium
+SP3372,Solar Plant Traceystad,220.4,2021-07-22,Model-399,12.1,250.9,Available,Partial,,,Covered,Non-Compliant,Medium
+SP9710,Solar Plant New Ashleyfort,215.41,2022-09-27,Model-527,10.1,230.7,Available,Missing,,,Partial,Under Review,High
+SP7232,Solar Plant West Bianca,330.93,2018-04-11,Model-789,25.1,196.1,In Development,Partial,Claimed,1,Expired,Compliant,Medium
+SP4468,Solar Plant Kristinburgh,197.46,2022-07-05,Model-254,42.6,175.5,In Development,Partial,Expired,3,Partial,Non-Compliant,Low
+SP9136,Solar Plant Lake Nicholaschester,173.11,2021-10-10,Model-359,6.7,128.2,,Complete,,0,Covered,Compliant,High
+SP3384,Solar Plant Lake Raymond,53.05,2022-12-05,Model-482,26.2,219.5,,Missing,,5,Covered,Compliant,Medium
+SP9993,Solar Plant Singhside,431.1,2023-04-11,Model-376,22.6,100,,Complete,Active,1,Covered,Non-Compliant,Medium
+SP3267,Solar Plant Timothyfurt,121.97,2017-07-06,Model-717,2.8,210,In Development,Complete,Claimed,,Partial,Under Review,Low
+SP2921,Solar Plant Marieville,407.69,2015-04-29,Model-533,21.2,180.6,,Partial,,1,Partial,Compliant,Low
+SP4447,Solar Plant Lake Jamesville,442.02,2021-01-15,Model-107,30.5,246.4,Available,Missing,Active,1,Expired,Under Review,Low
+SP2488,Solar Plant Lake Steventon,78.81,2021-02-01,Model-277,38.9,188.8,,Missing,,,Partial,Non-Compliant,Low
+SP4550,Solar Plant North Justintown,103.18,2015-04-10,Model-900,16.3,225.3,In Development,Partial,Active,5,Partial,Under Review,High
+SP3110,Solar Plant New Davidton,443.22,2024-02-05,Model-856,13.6,173,In Development,Missing,Expired,,Expired,Non-Compliant,High
+SP8144,Solar Plant East Vanessatown,348.69,2022-11-02,Model-698,45,198.2,,Partial,Claimed,,Expired,Under Review,Medium
+SP5679,Solar Plant Denisestad,480.59,2016-12-10,Model-706,30.2,248.1,,Missing,Active,,Partial,Compliant,High
+SP6877,Solar Plant East Laurenport,340.57,2019-01-12,Model-896,19.8,101,,Partial,,3,Covered,Non-Compliant,High
+SP4949,Solar Plant Allenbury,434.99,2019-07-12,Model-522,0.8,203.8,,Missing,Active,,Expired,Compliant,Medium
+SP4796,Solar Plant New Edgar,379.33,2017-11-15,Model-608,10.2,140.7,In Development,Partial,Active,5,Covered,Under Review,High
+SP3476,Solar Plant West Matthewmouth,290.71,2019-11-28,Model-115,43.2,103.8,Available,Partial,Expired,,Partial,Non-Compliant,Low
+SP6611,Solar Plant East Brucefort,187.8,2020-02-22,Model-754,44.3,262.9,In Development,Partial,Expired,,Covered,Under Review,High
+SP4036,Solar Plant Reyestown,130.71,2021-02-25,Model-669,2,200.8,In Development,Complete,Active,,Partial,Under Review,Low
+SP7604,Solar Plant New Andreabury,337.07,2016-06-08,Model-110,43.8,216,In Development,Missing,,4,Expired,Under Review,High
+SP9672,Solar Plant Robinsontown,129.57,2022-11-23,Model-653,14.3,251.6,In Development,Complete,Expired,3,Covered,Non-Compliant,Medium
+SP5014,Solar Plant Kellyport,350.6,2015-07-26,Model-577,28.5,178.6,,Partial,Expired,4,Partial,Non-Compliant,Medium
+SP2350,Solar Plant Christineview,18.07,2022-11-24,Model-246,13.7,264.3,In Development,Missing,,1,Expired,Compliant,Medium
+SP1037,Solar Plant South Michaelborough,47.65,2018-10-29,Model-262,36.8,261.4,In Development,Missing,Expired,,Partial,Non-Compliant,High
+SP1730,Solar Plant West Nathanfort,144.14,2017-12-25,Model-594,27.8,213,Available,Missing,Expired,,Expired,Under Review,Low
+SP2819,Solar Plant Sarahview,377.9,2023-12-09,Model-486,26.8,112.9,In Development,Complete,Expired,,Covered,Compliant,Low
+SP3337,Solar Plant Nicoleberg,394.37,2015-12-25,Model-140,24,176.7,,Partial,Active,,Expired,Compliant,Low
+SP5239,Solar Plant West Nathanberg,67.43,2021-02-24,Model-783,41.8,262.9,Available,Missing,Active,,Covered,Non-Compliant,High
+SP6709,Solar Plant Kirkfurt,211.93,2015-09-19,Model-900,14.4,155.9,Available,Complete,Active,3,Covered,Non-Compliant,Low
+SP8888,Solar Plant Frostborough,414.84,2018-01-05,Model-464,23.7,178.8,,Complete,,0,Expired,Under Review,High
+SP1015,Solar Plant Mikaylamouth,214.5,2015-05-17,Model-837,2.4,219.5,In Development,Missing,Active,,Covered,Non-Compliant,Medium
+SP6009,Solar Plant West Kristine,367.41,2021-07-19,Model-591,10.7,133.3,,Missing,Active,5,Covered,Non-Compliant,Low
+SP1552,Solar Plant Lake Karen,356.56,2022-05-31,Model-221,4.2,98.6,,Complete,,,Partial,Non-Compliant,High
+SP3921,Solar Plant Stephanieview,258.71,2020-06-04,Model-211,40.6,239.5,In Development,Complete,,1,Partial,Compliant,Medium
+SP9987,Solar Plant Lake Stephanieberg,39.09,2015-10-09,Model-567,40.2,208.7,Available,Partial,,,Covered,Compliant,Low
+SP1527,Solar Plant New Scott,28.25,2021-02-04,Model-222,40.6,234.4,In Development,Missing,,,Expired,Compliant,Medium
+SP1791,Solar Plant Fergusonberg,42.9,2023-12-31,Model-584,35.5,150.2,Available,Missing,Expired,2,Partial,Non-Compliant,Medium
+SP9399,Solar Plant South Scott,309.89,2021-04-24,Model-792,25.6,253.3,,Complete,,,Expired,Under Review,Medium
+SP3324,Solar Plant North Marychester,35.59,2016-05-23,Model-252,10.8,217.6,,Complete,Claimed,,Covered,Non-Compliant,High
+SP7917,Solar Plant Andrewmouth,166.73,2021-01-11,Model-175,1.2,106.1,,Missing,Active,2,Expired,Under Review,Low
+SP2714,Solar Plant Lake Clinton,409.75,2016-02-24,Model-218,33.7,169.8,,Missing,Expired,2,Partial,Non-Compliant,Low
+SP7074,Solar Plant West Justin,359.23,2021-03-28,Model-613,33.8,94.2,In Development,Complete,,5,Expired,Compliant,Medium
+SP2452,Solar Plant New Thomas,497.84,2018-12-16,Model-238,28.3,237.6,Available,Complete,Active,,Expired,Compliant,Medium
+SP9622,Solar Plant Paulbury,399.32,2017-08-21,Model-645,28.2,241.5,In Development,Complete,Active,4,Covered,Non-Compliant,Low
+SP7279,Solar Plant North Meganborough,250.69,2015-12-30,Model-770,6.7,120.8,In Development,Missing,,1,Covered,Compliant,Medium
+SP9845,Solar Plant Robertport,67.9,2017-09-01,Model-593,12,178.6,,Complete,Active,5,Partial,Compliant,Medium
+SP7551,Solar Plant Petersonstad,415.77,2017-04-23,Model-102,28.9,215.8,,Missing,Claimed,5,Partial,Non-Compliant,High
+SP4307,Solar Plant Rileyville,387.8,2017-11-30,Model-306,42.5,249.5,In Development,Complete,,1,Partial,Non-Compliant,Low
+SP4461,Solar Plant South Michael,445.02,2016-08-29,Model-974,7.3,246.7,Available,Partial,,0,Covered,Non-Compliant,Low
+SP7563,Solar Plant Lake Brookeland,33.67,2019-01-27,Model-507,26.6,233.8,Available,Partial,Claimed,1,Expired,Compliant,Medium
+SP9989,Solar Plant Lake Lori,108.16,2019-01-28,Model-428,37.5,197.7,In Development,Partial,Claimed,4,Covered,Compliant,High
+SP7449,Solar Plant Elizabethburgh,252.57,2023-01-23,Model-200,7.4,224.8,,Missing,Active,0,Expired,Under Review,Low
+SP5216,Solar Plant Shelbyfort,186.84,2016-03-23,Model-433,20.6,174.9,In Development,Partial,,,Covered,Under Review,High
+SP9631,Solar Plant Michellefurt,420.57,2016-05-26,Model-660,8.1,94.1,In Development,Complete,Claimed,,Partial,Non-Compliant,Low
+SP8149,Solar Plant East Michaelhaven,148.21,2018-02-21,Model-404,20.2,225.3,,Partial,Active,,Partial,Under Review,Medium
+SP5359,Solar Plant West Jenniferport,130.36,2018-07-11,Model-604,0.7,193.5,In Development,Missing,,,Partial,Non-Compliant,Medium
+SP2094,Solar Plant Lake Carl,462.71,2022-07-23,Model-399,20.9,229.9,,Partial,Claimed,,Expired,Non-Compliant,Medium
+SP4738,Solar Plant South Robert,199.86,2019-06-17,Model-979,19.5,231.8,,Missing,Claimed,2,Partial,Compliant,Low
+SP8679,Solar Plant Lake Gina,88.81,2019-05-16,Model-876,7,114.6,In Development,Partial,,,Covered,Compliant,Medium
+SP3120,Solar Plant North Nicholas,388.68,2019-03-01,Model-848,42.6,215.3,,Missing,,,Expired,Under Review,Medium
+SP6395,Solar Plant Dixonville,294.23,2015-11-23,Model-141,23.5,132.9,Available,Missing,Claimed,,Partial,Non-Compliant,High
+SP6708,Solar Plant Kathleenview,237.26,2019-11-09,Model-827,43.8,93.6,In Development,Partial,Active,2,Expired,Compliant,High
+SP1884,Solar Plant Whitneyfort,412.86,2017-06-24,Model-630,19.7,224.2,In Development,Partial,,,Covered,Under Review,High
+SP8721,Solar Plant South Andrew,337.77,2019-08-17,Model-129,7.1,145.1,,Complete,,2,Partial,Compliant,High
+SP8740,Solar Plant New Tyler,130.19,2016-09-27,Model-948,41,102.4,,Complete,Active,1,Covered,Compliant,Medium
+SP2398,Solar Plant Lake Gregorychester,197.59,2019-02-13,Model-377,29.1,267.6,In Development,Partial,Claimed,,Expired,Non-Compliant,High
+SP1147,Solar Plant Cookeberg,245.07,2022-01-29,Model-796,1.8,124.6,Available,Partial,Active,5,Covered,Non-Compliant,Medium
+SP5078,Solar Plant Lake Emmaborough,332.43,2018-06-28,Model-379,12.6,114.5,,Missing,Claimed,,Covered,Under Review,Low
+SP1680,Solar Plant Thomasland,490.56,2018-10-23,Model-376,26.4,132.4,,Complete,,1,Expired,Non-Compliant,High
+SP6195,Solar Plant Whitehaven,499.16,2019-03-27,Model-392,18.9,184.3,Available,Missing,,5,Partial,Compliant,High
+SP7511,Solar Plant East William,31.72,2015-04-11,Model-514,21.2,197.8,Available,Partial,Expired,,Expired,Compliant,Medium
+SP7998,Solar Plant Haleyfurt,45.09,2019-05-10,Model-149,28.8,152.1,In Development,Partial,Expired,,Expired,Compliant,Low
+SP6631,Solar Plant Lambertstad,462.47,2016-02-21,Model-609,44.2,217,In Development,Partial,Active,,Expired,Under Review,Medium
+SP8157,Solar Plant Karenborough,269.06,2018-04-03,Model-726,38.6,165.3,,Partial,Claimed,5,Expired,Non-Compliant,Medium
+SP9888,Solar Plant Bowmanview,418.02,2020-10-08,Model-203,38.5,103.6,In Development,Complete,Claimed,,Covered,Non-Compliant,High
+SP3674,Solar Plant New Rebecca,155.37,2017-02-13,Model-757,13.5,160.8,,Missing,,,Covered,Non-Compliant,High
+SP4229,Solar Plant East Erik,320.53,2022-07-26,Model-344,25.2,152.4,In Development,Missing,Active,5,Expired,Under Review,High
+SP2304,Solar Plant Joyfort,469.75,2018-11-28,Model-548,32.7,244.6,,Complete,Active,4,Partial,Non-Compliant,High
+SP9007,Solar Plant West Julie,84.42,2016-05-15,Model-577,6.3,117.1,Available,Complete,,1,Covered,Under Review,High
+SP1267,Solar Plant Port Leslieville,99.04,2019-02-22,Model-413,34.6,257.4,,Missing,Expired,5,Expired,Under Review,Medium
+SP7965,Solar Plant Lake Joelton,401,2019-11-03,Model-997,11.2,250.7,Available,Missing,Active,5,Partial,Non-Compliant,Medium
+SP8698,Solar Plant North Ariana,492.59,2015-11-29,Model-890,30.8,254.2,Available,Complete,Active,1,Expired,Under Review,Low
+SP4489,Solar Plant Aaronborough,50.63,2023-07-07,Model-369,21.8,93.7,In Development,Partial,,2,Partial,Compliant,Low
+SP5148,Solar Plant South Briana,329.2,2023-07-09,Model-222,41.6,113.4,In Development,Missing,Expired,,Expired,Under Review,Low
+SP6700,Solar Plant Walterborough,151.32,2017-06-26,Model-394,22.4,149.3,In Development,Partial,,4,Covered,Compliant,Medium
+SP9117,Solar Plant Torresmouth,38.73,2016-06-24,Model-332,21.1,114.3,,Partial,,0,Expired,Compliant,Low
+SP9985,Solar Plant East Cameronhaven,20.93,2017-09-09,Model-919,35.4,130,,Complete,,,Partial,Under Review,High
+SP1617,Solar Plant Cherryport,335.88,2018-01-02,Model-799,6.2,223.6,,Missing,,1,Expired,Under Review,High
+SP2490,Solar Plant Wuside,93.41,2017-01-28,Model-603,25.1,106.5,In Development,Complete,Expired,,Covered,Non-Compliant,Low
+SP4462,Solar Plant South Sophia,493.35,2020-11-14,Model-315,35,180.7,,Partial,Expired,,Partial,Compliant,Low
+SP2631,Solar Plant Romeroview,448.57,2018-01-18,Model-609,17.1,236.8,In Development,Missing,Active,,Expired,Under Review,Low
+SP6770,Solar Plant North Martin,413.07,2017-03-29,Model-573,28.3,267.4,,Missing,Active,,Partial,Under Review,Low
+SP3345,Solar Plant Selenafurt,29.58,2023-02-05,Model-318,22.8,130.5,Available,Partial,Active,4,Covered,Under Review,High
+SP2697,Solar Plant South Jacqueline,221.02,2017-03-31,Model-510,19.5,206.2,Available,Partial,,3,Covered,Under Review,Low
+SP1041,Solar Plant North Tonya,16.77,2018-08-14,Model-144,29.5,219.2,Available,Partial,Active,0,Expired,Under Review,Low
+SP9404,Solar Plant New Tanyachester,455.5,2023-10-24,Model-409,12.9,237.4,In Development,Complete,Claimed,1,Expired,Under Review,High
+SP4095,Solar Plant Powersfort,100.22,2015-04-29,Model-583,5.3,179.2,In Development,Missing,Active,,Expired,Compliant,Low
+SP8213,Solar Plant Johnton,445.12,2018-08-31,Model-401,36.7,180.7,Available,Partial,,1,Expired,Under Review,High
+SP7239,Solar Plant Port Christopher,498.37,2017-06-26,Model-898,5.6,163.3,,Complete,,0,Expired,Compliant,High
+SP3705,Solar Plant Dickersonhaven,416.91,2023-09-17,Model-824,11.4,115.9,,Complete,,0,Expired,Compliant,High
+SP7908,Solar Plant Carlosville,181.36,2019-12-28,Model-821,29.5,204.1,,Missing,Claimed,,Covered,Under Review,High
+SP3087,Solar Plant Chelseaburgh,133.71,2016-05-07,Model-575,2.6,105.8,In Development,Partial,Claimed,5,Expired,Compliant,Medium
+SP2524,Solar Plant Lake Christian,100.87,2020-03-14,Model-684,9.9,115,,Complete,Expired,,Covered,Compliant,Low
+SP6545,Solar Plant Codyton,121.99,2021-11-15,Model-998,6.1,120.6,,Complete,,,Partial,Under Review,Medium
+SP7358,Solar Plant Port James,20.12,2015-12-07,Model-782,38.4,131.2,In Development,Partial,Expired,,Partial,Under Review,High
+SP3488,Solar Plant Kristinhaven,324.14,2022-03-10,Model-173,18.5,175.1,,Missing,Expired,2,Covered,Compliant,Medium
+SP2599,Solar Plant Port Juliemouth,372.18,2023-12-30,Model-746,35.7,102.1,,Partial,,0,Covered,Compliant,High
+SP9865,Solar Plant Lake Rebeccachester,433.48,2018-04-28,Model-804,39.2,208.4,Available,Partial,Active,,Partial,Under Review,Low
+SP5142,Solar Plant Kimberlyburgh,15.83,2019-09-21,Model-219,21.4,135.2,,Complete,Claimed,2,Covered,Compliant,High
+SP2418,Solar Plant East Matthewberg,187.33,2018-03-31,Model-104,28.7,112,,Complete,Expired,0,Covered,Under Review,Low
+SP6210,Solar Plant West Justinmouth,237.43,2018-03-30,Model-316,5,258.8,Available,Partial,Expired,,Partial,Non-Compliant,Medium
+SP7207,Solar Plant Michaelfort,321.63,2018-12-06,Model-426,4.7,267.7,Available,Partial,Active,4,Covered,Non-Compliant,Low
+SP9962,Solar Plant Deleontown,473.44,2021-09-30,Model-361,2.1,154.8,In Development,Missing,,1,Partial,Compliant,Medium
+SP5410,Solar Plant East Molly,284.95,2018-01-24,Model-839,15.5,108.8,Available,Partial,Active,5,Partial,Compliant,Low
+SP4824,Solar Plant North Chase,252.15,2019-04-03,Model-564,6.8,104.8,In Development,Partial,Expired,0,Covered,Under Review,High
+SP6825,Solar Plant Bethborough,384.31,2015-09-27,Model-412,1.8,171.3,In Development,Complete,Claimed,,Partial,Non-Compliant,High
+SP6362,Solar Plant Acevedoland,65.15,2019-08-19,Model-581,23.9,201.7,In Development,Missing,,,Partial,Compliant,High
+SP4879,Solar Plant Dennisberg,455.8,2023-06-17,Model-530,6.2,197.3,Available,Partial,Claimed,0,Expired,Non-Compliant,High
+SP7181,Solar Plant Robinsonfort,493.78,2021-05-07,Model-387,1.3,160.6,In Development,Complete,Expired,1,Partial,Compliant,High
+SP1745,Solar Plant Lake Lynnmouth,118.51,2017-07-08,Model-410,12.1,162.4,In Development,Partial,,0,Expired,Non-Compliant,Medium
+SP6577,Solar Plant Penaland,479.32,2022-01-02,Model-418,44.4,228,Available,Complete,Expired,5,Partial,Under Review,High
+SP6209,Solar Plant Mcdanielshire,448.21,2021-06-07,Model-900,8.8,145.7,Available,Missing,,1,Covered,Compliant,Low
+SP9972,Solar Plant South Deborah,346.51,2015-03-05,Model-695,23.6,197.7,Available,Complete,Claimed,1,Expired,Under Review,High
+SP7802,Solar Plant Marcusfort,314.57,2021-07-04,Model-922,2.8,159.8,,Missing,Expired,4,Partial,Under Review,Low
+SP9790,Solar Plant Robertburgh,76.12,2023-04-08,Model-663,6.6,225.2,,Complete,Claimed,4,Covered,Under Review,Low
+SP1056,Solar Plant East Bradleyberg,367.64,2019-09-27,Model-163,40.2,219.7,,Partial,,,Partial,Compliant,Medium
+SP2343,Solar Plant East Elizabeth,217.47,2019-03-05,Model-248,37.6,228.7,Available,Partial,Active,5,Covered,Under Review,Medium
+SP2090,Solar Plant Port Deborahmouth,432.59,2022-10-08,Model-901,25.5,254.9,Available,Complete,Active,,Covered,Compliant,Low
+SP5737,Solar Plant Lake Karenberg,428.38,2015-03-27,Model-678,33.9,157.3,,Partial,,1,Covered,Non-Compliant,Medium
+SP3226,Solar Plant Lewisland,163.01,2015-10-11,Model-285,26.3,156.7,Available,Partial,Expired,,Covered,Compliant,Medium
+SP3225,Solar Plant Rodriguezhaven,327.81,2017-08-08,Model-373,36.3,146.6,,Missing,Active,2,Covered,Under Review,Low
+SP9599,Solar Plant South Williamshire,264.59,2015-12-03,Model-843,3.5,165.4,In Development,Partial,Active,,Expired,Non-Compliant,Low
+SP1107,Solar Plant East Karen,271.88,2022-09-16,Model-221,12.3,180.7,Available,Complete,Expired,3,Covered,Under Review,Medium
+SP8541,Solar Plant Port Anthonychester,254.88,2021-12-02,Model-231,3.2,241.4,Available,Missing,,1,Partial,Compliant,High
+SP6977,Solar Plant South Louisborough,179.91,2016-11-11,Model-423,9.8,218.2,,Missing,,3,Partial,Under Review,High
+SP4933,Solar Plant Serranofort,157.89,2016-07-28,Model-377,8.1,215,In Development,Complete,,,Covered,Compliant,High
+SP8318,Solar Plant Joshualand,115.82,2020-05-26,Model-555,7.5,183.4,Available,Complete,Active,0,Expired,Non-Compliant,Low
+SP8638,Solar Plant South Katherineshire,150.13,2022-10-30,Model-291,33.2,162,In Development,Complete,,,Partial,Non-Compliant,Low
+SP1688,Solar Plant Tatestad,139.06,2022-05-18,Model-224,9.5,262.7,Available,Partial,Claimed,,Partial,Under Review,Medium
+SP4817,Solar Plant Novakmouth,47.08,2023-01-03,Model-169,0.6,173.7,,Complete,,5,Covered,Under Review,Medium
+SP4147,Solar Plant Shelbyshire,232.59,2023-02-21,Model-942,17.8,261.1,Available,Complete,Active,,Partial,Under Review,High
+SP2888,Solar Plant West Ralph,422.83,2016-11-11,Model-943,25,208.7,,Missing,,,Partial,Under Review,Medium
+SP2206,Solar Plant Maryhaven,355.38,2019-12-29,Model-356,23.6,146.4,In Development,Partial,,1,Partial,Under Review,Medium
+SP4631,Solar Plant New Allen,209.03,2019-11-08,Model-172,11.6,198.6,Available,Partial,Active,0,Partial,Compliant,High
+SP8795,Solar Plant Lake Madisonmouth,104.05,2022-04-17,Model-572,38.2,236,In Development,Partial,,5,Expired,Compliant,Low
+SP3968,Solar Plant North Stephaniestad,362.29,2023-11-09,Model-614,33.6,173.5,In Development,Complete,Active,,Covered,Compliant,High
+SP3743,Solar Plant Rodriguezberg,485.75,2019-10-29,Model-375,5.8,151.7,Available,Missing,Expired,,Partial,Under Review,High
+SP2877,Solar Plant Port Victoriaborough,184.34,2015-06-18,Model-949,18,168.7,,Partial,Claimed,,Expired,Compliant,High
+SP8288,Solar Plant New Josephshire,465.66,2016-12-19,Model-396,42.2,153.7,Available,Missing,Expired,,Expired,Compliant,Low
+SP3778,Solar Plant New Elijah,109.88,2019-08-17,Model-929,19.8,203.7,Available,Partial,Expired,,Partial,Compliant,Medium
+SP1495,Solar Plant Timothyfort,382.76,2023-07-17,Model-395,14.6,174.7,,Partial,Claimed,,Expired,Compliant,Low
+SP5428,Solar Plant South Dustintown,51.6,2016-09-23,Model-556,16.5,188.4,Available,Partial,Expired,0,Partial,Non-Compliant,High
+SP9027,Solar Plant Danielberg,272.83,2021-06-15,Model-258,40.2,125.3,In Development,Partial,Claimed,,Covered,Non-Compliant,High
+SP9636,Solar Plant Billychester,314.14,2017-11-27,Model-648,14.1,175.1,,Partial,Active,3,Covered,Compliant,Low
+SP8302,Solar Plant Livingstonberg,365.94,2016-07-22,Model-986,27.6,221.6,,Partial,,5,Expired,Under Review,High
+SP5165,Solar Plant Port Jacquelineview,288.75,2021-03-24,Model-305,9,137.7,Available,Partial,Active,4,Expired,Under Review,Low
+SP7134,Solar Plant Douglaschester,476.55,2019-03-25,Model-581,16.9,212.5,In Development,Partial,,4,Expired,Non-Compliant,High
+SP3098,Solar Plant Bradyfort,431.27,2017-04-02,Model-936,12.7,197.9,,Partial,Active,4,Expired,Under Review,Low
+SP7076,Solar Plant East Desireeville,106.17,2019-10-13,Model-302,43.2,132.1,In Development,Missing,,2,Covered,Under Review,High
+SP4856,Solar Plant Angelahaven,281.55,2017-08-17,Model-435,19.9,207.2,Available,Partial,,0,Expired,Non-Compliant,Medium
+SP7287,Solar Plant Lake Melindaville,150.17,2016-10-04,Model-152,40.7,176,,Complete,,1,Partial,Non-Compliant,High
+SP1190,Solar Plant Elliottborough,322.59,2018-11-13,Model-534,42.1,263.1,Available,Partial,Active,,Partial,Under Review,High
+SP3780,Solar Plant Bellport,471,2023-10-05,Model-792,19.1,181.2,In Development,Partial,Expired,,Partial,Under Review,Low
+SP7572,Solar Plant Hollandview,172.57,2019-05-10,Model-840,38.8,211.7,Available,Missing,Expired,,Covered,Non-Compliant,Medium
+SP8416,Solar Plant Port Nicholas,345.94,2016-12-05,Model-144,31,242,Available,Partial,,4,Partial,Compliant,High
+SP3728,Solar Plant Parkland,387.71,2021-07-07,Model-751,38.1,179.9,In Development,Complete,,5,Covered,Compliant,Medium
+SP3566,Solar Plant Patelstad,73.76,2019-11-10,Model-611,42,107.9,Available,Complete,,2,Partial,Non-Compliant,High
+SP1615,Solar Plant West Michaelborough,409.37,2023-10-26,Model-993,25.9,98,In Development,Partial,,2,Expired,Under Review,Low
+SP6983,Solar Plant New Jasonton,388.91,2021-02-03,Model-216,27.2,191.8,,Complete,Active,4,Partial,Under Review,Medium
+SP1462,Solar Plant Oconnellstad,383.62,2022-05-30,Model-848,38.1,209.2,In Development,Partial,Expired,3,Covered,Under Review,Low
+SP4593,Solar Plant Port Heather,443.18,2023-01-09,Model-850,13.8,223.8,In Development,Complete,Expired,,Covered,Non-Compliant,Medium
+SP1708,Solar Plant East Amy,251.56,2016-03-14,Model-658,1,134.9,Available,Partial,,,Covered,Non-Compliant,Low
+SP9179,Solar Plant Trujillohaven,476.09,2023-07-04,Model-777,41.5,130.5,Available,Partial,,,Expired,Compliant,Low
+SP1780,Solar Plant Alejandroberg,22.92,2019-11-15,Model-431,15.5,261.1,,Complete,Active,,Partial,Compliant,Medium
+SP7309,Solar Plant Michaeltown,149.48,2021-07-29,Model-373,36.9,137.3,In Development,Partial,,5,Partial,Compliant,High
+SP4301,Solar Plant Port Ashley,476.93,2024-01-14,Model-401,1.3,173.1,In Development,Partial,Expired,5,Expired,Under Review,Low
+SP9440,Solar Plant Lake Tina,122.28,2020-06-24,Model-164,20.3,181.8,,Partial,Claimed,0,Expired,Under Review,High
+SP8723,Solar Plant Shawnburgh,281.25,2020-09-09,Model-173,1.8,123.4,Available,Missing,Active,0,Covered,Under Review,High
+SP1641,Solar Plant Melissaland,103.52,2017-03-10,Model-835,2.2,244.9,In Development,Partial,Active,,Expired,Non-Compliant,Low
+SP5120,Solar Plant Howelltown,34.83,2018-04-03,Model-317,16.7,147.5,,Missing,Active,,Expired,Compliant,Medium
+SP9670,Solar Plant Wilcoxland,224.29,2019-03-09,Model-629,24.4,140.2,Available,Complete,Expired,,Covered,Under Review,Low
+SP4474,Solar Plant Martinezmouth,352.06,2019-11-12,Model-509,24.7,194,Available,Complete,,2,Expired,Non-Compliant,High
+SP1532,Solar Plant West Karenport,147.86,2018-08-11,Model-767,39.4,154.5,In Development,Partial,,5,Covered,Under Review,High
+SP9318,Solar Plant Port Kimberlyland,53.86,2020-01-14,Model-957,39.5,129.4,In Development,Partial,,,Partial,Compliant,High
+SP4921,Solar Plant East Karen,381.24,2015-11-23,Model-129,7.6,105,In Development,Partial,Claimed,0,Partial,Compliant,Low
+SP2884,Solar Plant Michaelhaven,420.92,2022-05-24,Model-566,26.1,261.9,In Development,Partial,,2,Covered,Non-Compliant,Medium
+SP6499,Solar Plant Port Thomas,266.49,2023-02-05,Model-939,19.6,156.4,,Missing,Claimed,,Partial,Compliant,Medium
+SP6075,Solar Plant Thomasside,295.47,2016-02-23,Model-185,14.1,254.3,,Partial,,,Partial,Compliant,Low
+SP2952,Solar Plant North Jeffrey,416.36,2024-02-16,Model-852,9.7,117.1,Available,Partial,,3,Expired,Non-Compliant,High
+SP2128,Solar Plant West Richardtown,232.3,2016-04-12,Model-233,11.6,180.6,,Missing,Active,4,Expired,Non-Compliant,Medium
+SP1939,Solar Plant Darrellside,15.38,2023-09-08,Model-899,28,233.1,Available,Partial,Active,,Partial,Non-Compliant,Medium
+SP5575,Solar Plant South Diana,288.9,2021-12-24,Model-180,13.6,140.5,In Development,Complete,,,Expired,Non-Compliant,Medium
+SP2711,Solar Plant Danielborough,291.47,2021-04-24,Model-198,2.7,251.4,In Development,Complete,Claimed,3,Partial,Non-Compliant,High
+SP5537,Solar Plant Weekshaven,87.88,2022-08-16,Model-860,32.9,173.3,In Development,Missing,Active,,Partial,Non-Compliant,High
+SP1610,Solar Plant Williamshaven,174.47,2023-04-28,Model-140,19.8,208.2,,Missing,,3,Expired,Compliant,Low
+SP7586,Solar Plant Lake Tracy,272.54,2018-06-11,Model-561,3.2,166.1,,Complete,,,Covered,Non-Compliant,Medium
+SP2998,Solar Plant Gregoryton,9.27,2017-06-26,Model-210,11.6,222.4,In Development,Partial,,,Covered,Non-Compliant,High
+SP6326,Solar Plant Lake Michaeltown,164.79,2019-12-06,Model-360,42.2,148,In Development,Complete,Claimed,,Partial,Under Review,Low
+SP7419,Solar Plant Campbellton,432.13,2019-09-13,Model-641,11.9,214,Available,Missing,Active,,Partial,Non-Compliant,Low
+SP2415,Solar Plant North Mathewburgh,498.45,2024-01-26,Model-442,35.8,175.3,In Development,Missing,,0,Partial,Under Review,High
+SP2035,Solar Plant South Julia,219.98,2022-11-24,Model-305,2.7,145.6,,Partial,Expired,4,Partial,Under Review,Low
+SP8955,Solar Plant Brittanyport,456.25,2015-05-24,Model-623,13.4,260.6,In Development,Complete,Active,3,Covered,Under Review,Low
+SP4272,Solar Plant East Adriana,82.66,2018-10-21,Model-419,10.6,160.9,Available,Complete,Expired,,Covered,Non-Compliant,Low
+SP2172,Solar Plant Mooreville,268.28,2016-11-25,Model-841,13.6,146.9,In Development,Partial,Claimed,3,Expired,Compliant,Medium
+SP3165,Solar Plant New Andrewburgh,317.94,2022-12-27,Model-112,1.9,206.4,,Missing,Active,0,Partial,Under Review,Low
+SP6915,Solar Plant Carolborough,62.8,2020-12-22,Model-611,13.2,181.6,In Development,Partial,Expired,3,Partial,Compliant,Low
+SP6308,Solar Plant Salinasview,315.2,2023-06-11,Model-825,19.8,239.5,,Partial,Claimed,4,Expired,Under Review,Low
+SP3564,Solar Plant Jillbury,60.74,2017-03-20,Model-921,1.3,170.1,,Partial,Claimed,4,Expired,Non-Compliant,Medium
+SP5529,Solar Plant East Harold,323.14,2021-05-22,Model-721,18.5,159.2,Available,Partial,,3,Expired,Compliant,Medium
+SP5670,Solar Plant Harringtonfort,304.42,2021-10-11,Model-972,18.6,235.5,Available,Complete,Claimed,0,Expired,Compliant,High
+SP2586,Solar Plant New Heatherville,83.06,2022-07-03,Model-317,6.7,132.4,Available,Complete,Active,0,Covered,Non-Compliant,Medium
+SP1195,Solar Plant Rileyfurt,65.47,2022-04-28,Model-885,25.9,258.5,,Partial,,,Expired,Compliant,High
+SP7893,Solar Plant Lake Garyburgh,90.24,2019-04-01,Model-158,5.3,218.3,,Partial,Expired,0,Expired,Compliant,Medium
+SP3357,Solar Plant South Ronaldland,478.28,2020-04-24,Model-466,28.9,120,Available,Complete,Active,,Expired,Compliant,Low
+SP4732,Solar Plant Marissaport,355,2017-06-21,Model-371,3.4,262.2,Available,Complete,Claimed,4,Partial,Non-Compliant,Low
+SP1090,Solar Plant East Kristen,345.5,2021-01-03,Model-666,39.6,97.2,,Missing,,2,Covered,Non-Compliant,Medium
+SP4596,Solar Plant Ramseybury,436.25,2016-09-02,Model-258,37.3,184.7,In Development,Complete,,,Covered,Non-Compliant,High
+SP8910,Solar Plant Hortonberg,123.48,2024-02-14,Model-709,30.2,124.7,Available,Missing,Active,,Covered,Non-Compliant,Medium
+SP6886,Solar Plant Port Dannytown,273.96,2016-03-12,Model-812,34.1,205.1,In Development,Complete,,,Covered,Under Review,Medium
+SP1212,Solar Plant Beardchester,221.19,2021-08-02,Model-182,39.9,129.1,Available,Partial,Active,3,Expired,Non-Compliant,Medium
+SP3783,Solar Plant Omartown,61.16,2017-01-15,Model-203,17.2,107.1,In Development,Partial,Expired,3,Expired,Under Review,Low
+SP9421,Solar Plant East James,261.52,2020-09-12,Model-210,4.9,92.8,In Development,Complete,Expired,1,Partial,Non-Compliant,High
+SP9291,Solar Plant Jessicaburgh,213.29,2020-12-25,Model-951,38.5,207.6,,Missing,Expired,0,Covered,Compliant,Low
+SP2630,Solar Plant North Stacy,143.15,2024-01-18,Model-109,2.9,104.8,,Complete,,,Covered,Non-Compliant,High
+SP7850,Solar Plant Stephensonmouth,244.75,2023-02-08,Model-297,24.8,248.8,Available,Missing,,1,Covered,Non-Compliant,Low
+SP4898,Solar Plant North Theresa,371.12,2017-02-01,Model-602,11.4,110.1,,Complete,Claimed,,Covered,Non-Compliant,Medium
+SP8444,Solar Plant East Christopher,322.39,2021-06-21,Model-443,27.4,246.9,Available,Missing,,,Expired,Under Review,Medium
+SP8952,Solar Plant Daveborough,69.86,2017-05-18,Model-348,8.4,225.6,Available,Missing,Expired,3,Expired,Under Review,Low
+SP2307,Solar Plant Arthurfort,432.38,2020-10-24,Model-242,22.6,242.9,Available,Complete,,,Partial,Non-Compliant,Low
+SP2797,Solar Plant Lake Tammyhaven,72.23,2015-04-07,Model-669,1,100,In Development,Complete,,4,Partial,Compliant,Low
+SP6472,Solar Plant Youngmouth,14.49,2024-01-06,Model-990,39.8,98,Available,Complete,Claimed,,Covered,Non-Compliant,Medium
+SP9118,Solar Plant East Kimburgh,153.81,2020-11-23,Model-459,31,258.6,In Development,Partial,,5,Covered,Under Review,Low
+SP9939,Solar Plant West Ryanfurt,4.54,2019-05-26,Model-488,3.2,140.8,Available,Partial,Active,0,Expired,Non-Compliant,Low
+SP9616,Solar Plant East Shannon,470.47,2020-03-18,Model-479,22.3,173.4,In Development,Complete,,,Partial,Compliant,High
+SP7367,Solar Plant Allenmouth,493.63,2016-07-03,Model-309,7,235.3,In Development,Missing,Expired,4,Expired,Non-Compliant,High
+SP1570,Solar Plant South Brittany,203.62,2018-06-08,Model-404,4.7,112.4,,Complete,,3,Partial,Non-Compliant,Medium
+SP9200,Solar Plant Morrisonbury,303.62,2019-02-26,Model-486,34.4,170.8,,Partial,Expired,5,Covered,Non-Compliant,Low
+SP9020,Solar Plant North Emilyhaven,490,2015-04-16,Model-814,1.3,127,Available,Complete,,2,Partial,Non-Compliant,High
+SP1662,Solar Plant Lake Williamview,370.42,2021-06-22,Model-293,23.7,144.5,Available,Partial,Active,4,Partial,Compliant,Low
+SP7699,Solar Plant West Sarah,252.44,2017-10-18,Model-985,36.8,224.2,In Development,Partial,,2,Covered,Non-Compliant,Low
+SP8941,Solar Plant Newmanport,126.94,2021-03-22,Model-803,21.6,213.4,,Partial,Expired,,Covered,Under Review,Medium
+SP1868,Solar Plant Geraldport,209.9,2017-03-20,Model-440,35.7,154,In Development,Partial,Expired,,Expired,Under Review,Low
+SP9956,Solar Plant Palmertown,265.42,2015-09-21,Model-197,16.9,208,In Development,Complete,,2,Partial,Non-Compliant,High
+SP6765,Solar Plant Port Shawn,84.61,2017-06-20,Model-868,28,125.2,,Missing,,,Partial,Compliant,High
+SP9379,Solar Plant Lake Bryan,75.54,2016-03-05,Model-715,11.6,262.7,,Partial,,,Covered,Non-Compliant,Medium
+SP2085,Solar Plant Davidsonberg,313.58,2017-02-03,Model-578,6.1,191,Available,Partial,Claimed,,Partial,Non-Compliant,Low
+SP2407,Solar Plant Lake Paigefurt,270.31,2021-03-03,Model-417,40,250.1,In Development,Missing,Claimed,5,Expired,Under Review,High
+SP9103,Solar Plant Anthonybury,46.55,2015-05-24,Model-625,11.8,130.2,Available,Complete,Active,4,Partial,Compliant,Medium
+SP4858,Solar Plant Port Sarahmouth,218.24,2018-07-11,Model-701,32.9,98.2,In Development,Partial,,2,Partial,Non-Compliant,Low
+SP6716,Solar Plant Thorntonmouth,361.17,2015-05-16,Model-479,36.5,178.5,In Development,Partial,,2,Partial,Compliant,Low
+SP3947,Solar Plant East Brittany,426.94,2016-07-29,Model-110,8.5,189.2,,Missing,,,Covered,Non-Compliant,Medium
+SP8115,Solar Plant East Ashleyfort,463.16,2015-05-23,Model-346,17,115.3,,Missing,Claimed,,Covered,Compliant,High
+SP8234,Solar Plant Jonesside,31.35,2019-12-12,Model-640,24.6,170.4,,Missing,Claimed,,Covered,Compliant,Low
+SP5610,Solar Plant Stanleychester,444.15,2017-12-06,Model-441,1.4,238.3,,Complete,Expired,0,Expired,Compliant,High
+SP1626,Solar Plant West Steven,162.55,2021-05-03,Model-249,20.9,120.3,In Development,Missing,Active,3,Partial,Under Review,Medium
+SP2995,Solar Plant Jacksonfurt,140.16,2018-07-21,Model-857,14.3,233.6,,Partial,,3,Partial,Compliant,Medium
+SP6146,Solar Plant New Danielview,400.05,2024-01-31,Model-798,12.2,147.2,Available,Missing,Claimed,5,Partial,Non-Compliant,Medium
+SP9889,Solar Plant Riceberg,196.46,2023-01-28,Model-593,43.3,269.1,Available,Missing,Claimed,0,Expired,Non-Compliant,Medium
+SP4241,Solar Plant East Daniel,211.01,2023-04-11,Model-256,20.8,180.9,Available,Missing,Active,4,Expired,Non-Compliant,High
+SP6902,Solar Plant West Teresa,227.07,2015-05-13,Model-433,4.3,209.9,,Complete,Active,,Expired,Compliant,Medium
+SP2246,Solar Plant West Jorge,192.97,2021-01-14,Model-181,19.2,140.7,In Development,Missing,Active,,Partial,Under Review,Medium
+SP4219,Solar Plant Carterside,26.84,2019-06-03,Model-588,18.4,193.5,In Development,Partial,Active,,Covered,Under Review,High
+SP1699,Solar Plant Port Dylan,149.61,2016-04-06,Model-506,9.7,148,,Missing,,,Covered,Compliant,High
+SP4992,Solar Plant South Andrew,6.29,2015-04-16,Model-869,34.7,265.7,,Complete,Claimed,,Covered,Compliant,High
+SP3508,Solar Plant New Cindy,13.44,2023-06-16,Model-284,4.9,220.1,Available,Complete,,3,Covered,Under Review,Medium
+SP7882,Solar Plant North David,23.56,2018-02-19,Model-455,34.3,237.1,In Development,Partial,Expired,,Covered,Compliant,Medium
+SP2829,Solar Plant Lake Monicaburgh,378.77,2023-01-27,Model-513,23.2,260.2,In Development,Missing,Claimed,2,Partial,Under Review,Low
+SP7021,Solar Plant Port Davidburgh,479.94,2020-03-22,Model-854,24.3,240.9,Available,Complete,Expired,3,Partial,Non-Compliant,High
+SP9873,Solar Plant Jenniferfort,98.42,2017-02-15,Model-375,14.4,150.9,In Development,Partial,,4,Partial,Non-Compliant,Medium
+SP3071,Solar Plant Port Taraland,354.56,2016-01-19,Model-661,36,111.1,,Missing,Claimed,1,Partial,Non-Compliant,High
+SP4644,Solar Plant Gonzalesmouth,224.59,2018-03-19,Model-834,30.2,267.7,,Partial,,,Partial,Non-Compliant,Low
+SP7469,Solar Plant Matthewfort,177.9,2020-05-23,Model-579,34.6,171.5,In Development,Missing,,4,Covered,Under Review,Medium
+SP1074,Solar Plant Lake Douglas,31.75,2015-03-06,Model-662,5.6,156.5,,Missing,Expired,,Covered,Under Review,Low
+SP2367,Solar Plant Lake Jamesmouth,356.93,2018-09-12,Model-501,43.2,262.1,In Development,Missing,,2,Expired,Compliant,Low
+SP5088,Solar Plant Nicoleburgh,305.09,2018-06-24,Model-851,11.5,228.9,Available,Partial,Claimed,,Partial,Compliant,High
+SP3558,Solar Plant Garciatown,495.71,2016-12-25,Model-174,20.2,155.2,Available,Complete,Expired,,Expired,Compliant,Medium
+SP8319,Solar Plant Hinesfort,285.71,2019-03-10,Model-409,19.5,227.7,Available,Complete,Expired,2,Covered,Non-Compliant,High
+SP1705,Solar Plant South Ruben,21.4,2016-05-14,Model-822,37,130.2,,Complete,,,Covered,Compliant,High
+SP2375,Solar Plant Smithfurt,296.61,2018-07-08,Model-218,30,128.2,Available,Partial,Active,4,Expired,Non-Compliant,Medium
+SP8291,Solar Plant Port Traci,68.68,2018-12-01,Model-432,10,263.3,Available,Missing,,3,Covered,Compliant,High
+SP8554,Solar Plant Richardton,224.1,2017-07-24,Model-610,2.3,130.4,,Partial,,,Expired,Compliant,High
+SP1667,Solar Plant Gilbertview,50.22,2015-09-30,Model-372,11.3,233.4,,Complete,,1,Partial,Compliant,Medium
+SP9936,Solar Plant West Sean,240.7,2019-09-13,Model-860,16.5,98.2,In Development,Complete,,5,Expired,Under Review,Low
+SP2863,Solar Plant North Samuel,48.05,2017-11-27,Model-466,43.2,188.1,Available,Missing,,5,Covered,Non-Compliant,Low
+SP3093,Solar Plant West Shelly,205.78,2022-03-24,Model-623,39.7,145.7,,Complete,Claimed,3,Partial,Non-Compliant,High
+SP1483,Solar Plant East Hailey,317.85,2018-12-14,Model-871,6.1,167.8,,Missing,,1,Expired,Non-Compliant,Low
+SP1376,Solar Plant West Mariaville,207.54,2020-04-26,Model-878,14.3,212,In Development,Partial,Expired,5,Covered,Compliant,Medium
+SP6933,Solar Plant Lisaview,296.95,2021-09-19,Model-900,35.9,254.7,,Partial,Expired,2,Expired,Under Review,Medium
+SP1738,Solar Plant North Robert,30.24,2019-09-14,Model-885,1.6,120.9,Available,Missing,Active,1,Covered,Compliant,Low
+SP3858,Solar Plant Jacobbury,309.24,2019-03-10,Model-479,22.7,191.5,Available,Partial,,1,Covered,Under Review,Low
+SP9067,Solar Plant Richardburgh,205.39,2018-04-28,Model-549,5.5,141.4,,Complete,Claimed,2,Partial,Non-Compliant,Medium
+SP8751,Solar Plant Jennifermouth,120.55,2016-01-26,Model-710,10.7,253.1,,Complete,Active,,Covered,Under Review,High
+SP9484,Solar Plant East Sarah,149.17,2016-08-31,Model-501,14.4,142.5,,Complete,,1,Covered,Under Review,High
+SP1980,Solar Plant Douglasside,490.36,2022-01-31,Model-671,4.3,157.8,,Complete,Active,0,Covered,Compliant,Low
+SP4544,Solar Plant Schmidtshire,447.13,2021-11-23,Model-886,15.6,177.5,,Missing,,,Covered,Under Review,Medium
+SP9774,Solar Plant Lisashire,105.42,2020-05-02,Model-233,9.3,193.8,,Missing,Active,,Expired,Non-Compliant,High
+SP4896,Solar Plant Kevinstad,300.87,2018-01-18,Model-891,23.4,234.9,Available,Complete,Expired,3,Partial,Compliant,Low
+SP7133,Solar Plant Dicksonbury,247.06,2020-02-21,Model-935,29.1,176.1,In Development,Partial,Claimed,1,Expired,Non-Compliant,High
+SP9763,Solar Plant North John,327.18,2015-07-13,Model-567,28,237.3,,Partial,Claimed,0,Covered,Non-Compliant,High
+SP3360,Solar Plant North Jenniferfurt,326.46,2016-04-05,Model-430,37.9,125.2,Available,Partial,,5,Expired,Non-Compliant,Low
+SP8230,Solar Plant Romerohaven,343.37,2021-06-16,Model-412,41.5,105.4,,Partial,Expired,,Covered,Non-Compliant,Medium
+SP9298,Solar Plant New Taraport,24.11,2019-12-05,Model-390,4.8,140.6,,Partial,Claimed,,Covered,Compliant,High
+SP7157,Solar Plant Rodriguezton,256.97,2020-03-14,Model-915,32.5,95.2,In Development,Partial,Claimed,,Partial,Under Review,Medium
+SP6339,Solar Plant West Vanessaville,245.49,2015-12-26,Model-574,19.7,233.3,Available,Partial,,,Partial,Under Review,High
+SP8983,Solar Plant Munozmouth,42.43,2021-04-06,Model-725,43.6,118.7,Available,Complete,,4,Partial,Compliant,High
+SP4094,Solar Plant Lake Vanessa,12.91,2016-07-18,Model-297,18.5,94.8,,Complete,,,Partial,Under Review,Medium
+SP2900,Solar Plant Robleshaven,461.78,2019-03-15,Model-942,18.3,198.8,,Complete,Claimed,,Expired,Compliant,High
+SP1202,Solar Plant East Matthew,257.25,2019-12-02,Model-725,43.9,185.1,In Development,Complete,,1,Partial,Compliant,Low
+SP5577,Solar Plant Wolfbury,163.12,2019-04-22,Model-511,24.4,188.7,In Development,Complete,,,Expired,Non-Compliant,Low
+SP3275,Solar Plant Stacyville,318.15,2020-09-26,Model-478,45,246,In Development,Partial,Claimed,,Partial,Under Review,Low
+SP8657,Solar Plant New Jessica,301.82,2023-08-28,Model-680,36.4,99.9,,Complete,,,Partial,Compliant,Medium
+SP7325,Solar Plant Port Nicholasburgh,406.25,2019-11-24,Model-684,4.6,231.8,In Development,Complete,,,Partial,Non-Compliant,Low
+SP1344,Solar Plant Danielsborough,204.25,2021-06-19,Model-925,17.6,242.4,In Development,Complete,Expired,3,Partial,Non-Compliant,Medium
+SP6873,Solar Plant Dickersonton,206.41,2019-01-28,Model-579,21,186,Available,Missing,Active,,Covered,Under Review,Medium
+SP2233,Solar Plant Port Danielle,278.64,2017-04-24,Model-544,15,249.1,In Development,Missing,,3,Partial,Compliant,Medium
+SP9132,Solar Plant Lake Derekside,282.02,2016-12-04,Model-318,29.5,118.4,,Missing,Claimed,,Covered,Non-Compliant,Low
+SP1852,Solar Plant New Carla,337.55,2017-03-19,Model-503,29.1,167.5,In Development,Complete,Expired,,Partial,Under Review,Medium
+SP3848,Solar Plant East Kelliberg,156.83,2023-05-04,Model-542,17.7,159.8,Available,Missing,,,Covered,Non-Compliant,Low
+SP9839,Solar Plant North Davidtown,189.49,2019-12-07,Model-975,7,124.2,In Development,Partial,,,Covered,Under Review,Medium
+SP9110,Solar Plant East Amandaland,293.83,2018-03-11,Model-396,17.5,166.3,In Development,Partial,Active,0,Covered,Under Review,High
+SP7443,Solar Plant Port Amberborough,137.79,2020-08-24,Model-878,10.2,95.8,Available,Missing,,0,Covered,Under Review,High
+SP8659,Solar Plant Sierraberg,489.23,2020-08-25,Model-577,20.2,185.2,Available,Partial,,5,Covered,Compliant,Medium
+SP4356,Solar Plant North Charles,433.33,2015-05-20,Model-554,15.2,169.7,Available,Partial,Active,5,Expired,Non-Compliant,High
+SP3842,Solar Plant Robertsonmouth,81.51,2023-06-10,Model-717,17.7,256.1,In Development,Partial,,1,Partial,Under Review,Low
+SP1289,Solar Plant West Connie,391.79,2022-12-02,Model-875,15.8,220.1,Available,Complete,Active,5,Expired,Compliant,Medium
+SP5565,Solar Plant South Thomasburgh,412.53,2020-02-23,Model-344,12.3,221.5,,Complete,,4,Partial,Under Review,High
+SP5939,Solar Plant Miamouth,459.79,2023-09-24,Model-112,30.8,115.6,,Complete,,4,Covered,Non-Compliant,Low
+SP5192,Solar Plant Armstrongbury,240.62,2016-07-02,Model-479,12.2,140,In Development,Complete,,2,Partial,Compliant,Low
+SP1265,Solar Plant Whiteville,463.5,2022-11-20,Model-497,3.7,105.1,Available,Complete,Claimed,2,Partial,Compliant,Medium
+SP7403,Solar Plant Brittanystad,156.3,2016-10-29,Model-945,37.4,248.7,,Complete,,5,Covered,Under Review,Low
+SP6272,Solar Plant Davisport,158.08,2017-02-07,Model-901,20.2,195.5,Available,Complete,,,Expired,Compliant,High
+SP8081,Solar Plant Lake Jameshaven,122.95,2019-08-22,Model-221,8.3,262.7,Available,Missing,Expired,0,Partial,Under Review,High
+SP3212,Solar Plant Wilsonshire,219.5,2022-06-27,Model-658,25.3,159.5,,Complete,Expired,4,Partial,Non-Compliant,Medium
+SP8103,Solar Plant Lake Robertfurt,34.4,2019-04-22,Model-801,6.2,246.2,In Development,Complete,,1,Covered,Under Review,Low
+SP9468,Solar Plant Lake Laura,12.27,2017-08-10,Model-190,9.9,107,Available,Complete,,2,Covered,Non-Compliant,High
+SP1531,Solar Plant Lyonsstad,235.85,2023-04-05,Model-106,37.7,126.7,In Development,Missing,Expired,,Expired,Non-Compliant,High
+SP1836,Solar Plant Morrisborough,161.57,2015-11-04,Model-103,8.9,125.3,In Development,Complete,,3,Expired,Non-Compliant,High
+SP3593,Solar Plant Port Jennifer,313.62,2022-06-08,Model-731,6.2,108.4,,Partial,,,Covered,Non-Compliant,High
+SP8752,Solar Plant Mcculloughchester,402.31,2020-08-13,Model-781,17.6,185.7,,Complete,Claimed,3,Partial,Compliant,Medium
+SP6277,Solar Plant North Taylorstad,160.64,2015-07-25,Model-160,44.1,234.9,In Development,Missing,Expired,3,Covered,Compliant,Medium
+SP2153,Solar Plant Amandashire,100.39,2019-06-21,Model-188,32.2,141.7,Available,Partial,Expired,4,Covered,Compliant,High
+SP6585,Solar Plant Lake Kyle,148.68,2021-10-26,Model-761,27.4,267,,Missing,Claimed,1,Expired,Under Review,Medium
+SP1551,Solar Plant West Lisaburgh,336.49,2017-10-20,Model-251,19.2,223.5,,Complete,Active,,Covered,Under Review,Medium
+SP2737,Solar Plant Peterstad,312.99,2015-09-13,Model-774,9.1,267.7,Available,Complete,,0,Covered,Under Review,High
+SP4470,Solar Plant Port Michelleland,237.03,2017-11-06,Model-249,5.9,254.8,,Missing,Expired,,Partial,Under Review,Medium
+SP2300,Solar Plant Smithport,108.71,2015-11-15,Model-164,7.9,110.7,Available,Complete,Active,5,Partial,Under Review,High
+SP5076,Solar Plant East Elizabethside,91.25,2021-10-07,Model-257,36.4,210.7,In Development,Missing,Active,,Expired,Non-Compliant,Medium
+SP5532,Solar Plant Tateberg,285.34,2016-08-16,Model-999,35.8,171.3,Available,Missing,,0,Expired,Under Review,High
+SP4162,Solar Plant New John,499.99,2017-08-18,Model-202,6,207.8,Available,Partial,Active,1,Covered,Under Review,Medium
+SP6559,Solar Plant Palmerburgh,105.28,2015-07-07,Model-520,20.5,152.5,In Development,Missing,Active,,Partial,Compliant,Medium
+SP5124,Solar Plant Jennifertown,446.99,2017-05-13,Model-464,31.4,129.7,,Partial,Claimed,,Partial,Compliant,Low
+SP4336,Solar Plant Brownmouth,443.26,2021-04-14,Model-546,7.2,94.4,In Development,Complete,Active,,Covered,Under Review,High
+SP1403,Solar Plant New Jeffrey,452.17,2015-09-11,Model-386,8.4,121.7,,Partial,,,Expired,Compliant,Low
+SP7653,Solar Plant Phamton,166.55,2018-06-26,Model-957,16.6,130.2,In Development,Complete,Expired,5,Expired,Non-Compliant,Medium
+SP5970,Solar Plant South Brianna,496.13,2021-12-02,Model-462,4.9,104.7,Available,Missing,,,Expired,Compliant,Low
+SP6434,Solar Plant Gregorymouth,344.12,2022-11-05,Model-620,44.4,253.2,In Development,Partial,,2,Partial,Under Review,High
+SP5265,Solar Plant North Caleb,137.31,2022-09-24,Model-780,19.9,99.6,,Complete,Expired,,Covered,Compliant,High
+SP2754,Solar Plant Port Deanna,245.44,2019-12-30,Model-514,36.1,115.8,,Partial,,1,Covered,Compliant,Medium
+SP6125,Solar Plant East Bethview,298.46,2019-07-20,Model-734,43.2,226.1,Available,Partial,Expired,1,Covered,Non-Compliant,High
+SP1377,Solar Plant North Robert,477.55,2020-03-07,Model-822,21.2,263.8,In Development,Complete,Expired,4,Partial,Compliant,High
+SP2554,Solar Plant Deborahport,35.2,2015-11-28,Model-889,16.2,160.9,,Complete,Active,,Covered,Non-Compliant,High
+SP9215,Solar Plant West Rebekahbury,289.72,2015-05-11,Model-524,0.4,134.5,,Complete,Expired,5,Partial,Under Review,Low
+SP5761,Solar Plant Jordantown,206.74,2021-10-27,Model-357,24.5,245.1,In Development,Partial,,,Expired,Under Review,High
+SP9577,Solar Plant Lake Deanna,241.96,2021-08-18,Model-278,25,158.7,,Complete,,,Partial,Compliant,High
+SP3638,Solar Plant East Deannachester,150.45,2015-04-04,Model-500,14.2,224.8,Available,Missing,,3,Covered,Compliant,High
+SP5462,Solar Plant Robertburgh,23.4,2021-03-07,Model-614,30.8,218.2,In Development,Complete,Expired,0,Covered,Under Review,Medium
+SP2461,Solar Plant Ericborough,191.78,2023-03-19,Model-852,26.1,226.8,,Complete,Expired,,Partial,Under Review,Low
+SP2261,Solar Plant East Candace,276.04,2023-05-15,Model-868,22.3,188.4,Available,Complete,Expired,2,Partial,Compliant,High
+SP4816,Solar Plant North Jill,158.38,2020-03-13,Model-824,24.6,214.4,,Missing,,,Partial,Compliant,Low
+SP3971,Solar Plant Andersonfurt,216.44,2021-02-15,Model-575,33.2,155.6,,Complete,,0,Partial,Under Review,High
+SP7626,Solar Plant New Loganchester,6.73,2015-08-20,Model-360,12.1,138.3,In Development,Missing,Expired,,Expired,Non-Compliant,High
+SP1323,Solar Plant West Jorgefurt,111.09,2017-11-02,Model-561,21,194.4,,Missing,,,Partial,Compliant,Low
+SP8823,Solar Plant Blackwellfurt,215.57,2015-06-22,Model-801,34,247.5,In Development,Partial,,,Partial,Compliant,Medium
+SP2596,Solar Plant West Tammymouth,320.17,2017-05-29,Model-858,19.2,214.9,In Development,Partial,,,Partial,Non-Compliant,High
+SP4866,Solar Plant West Jasonhaven,320.26,2019-03-27,Model-886,17.4,167.2,In Development,Partial,Expired,,Covered,Compliant,High
+SP1378,Solar Plant East Jennifershire,188.03,2017-05-31,Model-846,9.5,244.6,In Development,Missing,Claimed,4,Expired,Under Review,High
+SP7889,Solar Plant Serranoshire,431.29,2022-01-07,Model-360,37.9,208.9,Available,Partial,,5,Covered,Under Review,Medium
+SP9793,Solar Plant Christinamouth,265.09,2019-12-05,Model-818,19.1,154.6,Available,Partial,,0,Covered,Compliant,Low
+SP6729,Solar Plant Aaronmouth,247.06,2020-04-11,Model-657,36.4,239.1,,Missing,,4,Covered,Non-Compliant,High
+SP3724,Solar Plant Johnburgh,470.55,2023-09-04,Model-440,37,252,In Development,Missing,,5,Partial,Non-Compliant,Medium
+SP6925,Solar Plant Lucasfurt,377.87,2016-05-11,Model-253,31.4,174.5,,Partial,,1,Partial,Under Review,High
+SP9073,Solar Plant South Julia,117.06,2021-06-12,Model-220,24,227.5,,Missing,,4,Partial,Non-Compliant,Medium
+SP7719,Solar Plant Mendozaborough,328.31,2016-12-25,Model-902,40.9,188.6,In Development,Complete,Expired,5,Expired,Under Review,High
+SP2868,Solar Plant Lake Bethanytown,302.72,2016-05-14,Model-574,4.5,154.2,,Partial,Expired,0,Expired,Compliant,Medium
+SP1250,Solar Plant Marshallbury,165.69,2018-08-29,Model-878,38.4,122.7,Available,Partial,Expired,,Covered,Under Review,Medium
+SP7453,Solar Plant Castilloborough,407.73,2018-04-30,Model-593,6.1,139.8,Available,Complete,,,Expired,Compliant,High
+SP7697,Solar Plant South Ronaldbury,129.06,2019-02-13,Model-458,1.7,185.1,,Complete,Expired,3,Partial,Compliant,High
+SP9843,Solar Plant New Shannon,98.71,2017-05-04,Model-453,32,157.7,Available,Complete,Active,,Expired,Non-Compliant,Low
+SP6288,Solar Plant East Lindaberg,418.12,2019-09-13,Model-395,3.8,254.9,Available,Missing,Active,,Expired,Non-Compliant,Low
+SP2793,Solar Plant New Crystalside,109.46,2020-12-27,Model-585,17.3,168.3,,Complete,Active,3,Covered,Under Review,High
+SP3448,Solar Plant South Andrewborough,303.43,2022-11-19,Model-182,7.4,176.3,Available,Missing,Claimed,,Partial,Under Review,Medium
+SP9835,Solar Plant Edwardborough,268.54,2023-08-09,Model-227,44.3,204.3,Available,Complete,,,Partial,Under Review,High
+SP1636,Solar Plant Martinezhaven,185.64,2020-03-16,Model-633,23.3,186.4,In Development,Missing,,,Covered,Compliant,Medium
+SP9134,Solar Plant Terrishire,272.61,2023-10-18,Model-558,11.5,196.4,In Development,Missing,Expired,,Expired,Non-Compliant,Low
+SP9049,Solar Plant Gouldport,7.06,2017-07-09,Model-798,6.5,120.3,,Missing,,0,Covered,Compliant,High
+SP8257,Solar Plant Kariburgh,304.35,2017-06-25,Model-265,34.8,210,In Development,Complete,,3,Partial,Under Review,Medium
+SP4334,Solar Plant Brendaberg,19.48,2015-04-12,Model-565,22,218.3,,Partial,,0,Partial,Compliant,Low
+SP8997,Solar Plant Annberg,349.86,2016-08-20,Model-335,31.5,215.1,,Complete,Expired,,Expired,Non-Compliant,High
+SP5025,Solar Plant Robertfort,401.2,2020-01-02,Model-346,40.2,114.9,Available,Missing,Active,,Partial,Non-Compliant,Low
+SP1754,Solar Plant West Alex,477.18,2019-11-11,Model-493,26.3,252.3,,Missing,Claimed,3,Covered,Non-Compliant,Low
+SP6908,Solar Plant Fletcherfort,20.18,2022-08-05,Model-489,40.9,231.6,,Complete,,,Expired,Under Review,Low
+SP2787,Solar Plant Mathisville,284.87,2016-03-02,Model-589,30.1,173,Available,Missing,Expired,5,Covered,Compliant,Low
+SP9276,Solar Plant South Laura,153.19,2019-04-07,Model-210,28.7,235.4,Available,Missing,Active,0,Covered,Compliant,High
+SP5770,Solar Plant East Cheryl,6.89,2015-09-23,Model-370,21,233,,Missing,Expired,,Expired,Under Review,Medium
+SP8832,Solar Plant East Teresaside,76.76,2015-09-07,Model-805,27.2,241.9,,Complete,Expired,,Expired,Non-Compliant,Low
+SP7964,Solar Plant East Brianbury,317.78,2023-09-09,Model-993,30.3,91.2,In Development,Partial,Claimed,5,Covered,Non-Compliant,High
+SP9608,Solar Plant Lake Brandistad,128.66,2017-08-20,Model-764,2.3,137.6,In Development,Partial,Expired,1,Expired,Compliant,Low
+SP3710,Solar Plant West Amandashire,280.96,2019-03-12,Model-809,13.5,258.9,Available,Partial,,,Partial,Non-Compliant,Medium
+SP5049,Solar Plant North Stacyside,399.12,2019-10-18,Model-616,6.2,120.9,In Development,Missing,Claimed,,Expired,Under Review,Low
+SP5256,Solar Plant Lindseyborough,474.72,2023-02-06,Model-483,31.3,255,Available,Partial,Claimed,0,Covered,Under Review,High
+SP6582,Solar Plant New Toddstad,36.53,2016-04-09,Model-343,32.3,239.6,Available,Missing,Expired,,Partial,Under Review,Medium
+SP9732,Solar Plant Alexanderland,48.05,2020-12-16,Model-479,38.8,166.8,In Development,Missing,,0,Partial,Under Review,Medium
+SP4438,Solar Plant Whiteburgh,269.3,2017-02-21,Model-329,37.6,147.2,In Development,Missing,Active,0,Expired,Under Review,Low
+SP8919,Solar Plant Michaelview,485.83,2015-10-06,Model-702,37.6,224.5,Available,Partial,Active,5,Covered,Compliant,Low
+SP7341,Solar Plant Lake Margaret,305.55,2020-10-05,Model-596,25.1,251.4,Available,Complete,,5,Expired,Under Review,High
+SP5573,Solar Plant Harveybury,352.17,2020-10-17,Model-591,27.4,151,Available,Complete,Expired,2,Partial,Compliant,Low
+SP2116,Solar Plant Ariashaven,332.07,2019-03-09,Model-312,7.7,92.4,Available,Missing,Claimed,2,Covered,Non-Compliant,Medium
+SP8836,Solar Plant Hintonshire,61.71,2018-09-04,Model-726,35,195.4,In Development,Complete,Expired,,Covered,Under Review,Medium
+SP1574,Solar Plant Adamsborough,124.04,2015-04-04,Model-716,5.1,239.9,Available,Partial,Active,2,Partial,Non-Compliant,Medium
+SP1372,Solar Plant Port Johnnymouth,425.19,2023-06-23,Model-601,26.4,159.7,In Development,Partial,Active,4,Covered,Non-Compliant,Low
+SP8681,Solar Plant Amandamouth,383.19,2019-11-02,Model-243,17,224.2,,Complete,Active,,Expired,Non-Compliant,Low
+SP4114,Solar Plant Timothyland,470.33,2022-04-21,Model-788,28,206.5,In Development,Partial,,1,Expired,Non-Compliant,High
+SP5499,Solar Plant Byrdmouth,5.32,2024-01-12,Model-979,7,91.8,Available,Missing,Active,,Covered,Under Review,Low
+SP7400,Solar Plant South Donald,299.75,2022-08-23,Model-484,1.7,150.3,In Development,Partial,Expired,2,Expired,Under Review,High
+SP8389,Solar Plant Jakechester,20.49,2016-07-10,Model-613,27.4,218.7,Available,Missing,Expired,4,Partial,Under Review,Low
+SP5844,Solar Plant Woodmouth,338.2,2019-04-25,Model-425,37.5,119.2,In Development,Complete,Claimed,,Partial,Under Review,High
+SP8850,Solar Plant Joneston,322.72,2018-04-18,Model-727,40.5,222.5,,Complete,Active,,Partial,Non-Compliant,Low
+SP5329,Solar Plant Wallacebury,327.05,2022-10-03,Model-664,29.5,243.9,In Development,Complete,Claimed,5,Covered,Non-Compliant,Low
+SP8165,Solar Plant New Christopher,12.37,2019-08-09,Model-126,7.7,164.8,,Partial,Expired,3,Covered,Compliant,Medium
+SP4028,Solar Plant Rhodeschester,171.35,2023-09-09,Model-499,20.1,159.6,,Complete,Expired,3,Partial,Compliant,Low
+SP2764,Solar Plant Kimberlychester,338.86,2018-07-27,Model-581,15.4,246.7,In Development,Partial,Claimed,,Partial,Non-Compliant,High
+SP4684,Solar Plant West Christinashire,45.31,2023-09-22,Model-293,8.5,251.5,,Partial,,2,Partial,Compliant,High
+SP4378,Solar Plant New Jennifermouth,133.23,2019-03-02,Model-246,14.6,191,In Development,Complete,Claimed,3,Expired,Under Review,Low
+SP4186,Solar Plant Michaelside,376.89,2015-11-28,Model-562,43.1,148.5,In Development,Partial,Expired,,Covered,Under Review,Medium
+SP7124,Solar Plant Port Jacob,36.34,2018-10-15,Model-543,23.2,166.8,,Partial,,4,Expired,Under Review,Medium
+SP8539,Solar Plant Charlesfurt,319.63,2019-01-19,Model-105,20,144.9,Available,Complete,,2,Covered,Compliant,Medium
+SP9818,Solar Plant Lake Andrea,88.52,2019-01-30,Model-779,35.9,223.1,In Development,Complete,,1,Covered,Non-Compliant,Medium
+SP7530,Solar Plant Adamsview,306.78,2019-04-10,Model-663,15.8,176.3,Available,Complete,,2,Covered,Compliant,Low
+SP6229,Solar Plant Claudiafurt,344.44,2022-04-02,Model-991,17.7,260.8,Available,Complete,Expired,4,Expired,Non-Compliant,Low
+SP2068,Solar Plant Fisherport,116.53,2021-07-30,Model-172,39.9,225.9,In Development,Partial,Expired,,Expired,Under Review,High
+SP1347,Solar Plant North Markchester,486.84,2023-02-04,Model-320,14.4,97,Available,Missing,,,Partial,Non-Compliant,Low
+SP3756,Solar Plant Lake Heidi,423.53,2020-09-02,Model-388,30.7,158.4,,Complete,Expired,2,Partial,Under Review,Low
+SP3938,Solar Plant Smithside,154.1,2021-04-08,Model-135,4,160.4,,Partial,Active,,Expired,Under Review,High
+SP5293,Solar Plant Port Lisa,61.1,2022-06-30,Model-947,24.1,90.7,Available,Missing,,3,Partial,Under Review,Medium
+SP8410,Solar Plant New Alexisstad,486.37,2016-11-03,Model-387,1.8,128,In Development,Partial,,5,Partial,Compliant,Medium
+SP1725,Solar Plant East Ellenmouth,222.88,2022-01-06,Model-641,25.2,120.8,,Complete,Expired,1,Partial,Non-Compliant,High
+SP7846,Solar Plant Sanchezfort,173.78,2017-07-04,Model-236,29.3,200.1,Available,Missing,Active,3,Partial,Under Review,High
+SP7282,Solar Plant Port Kathleenstad,457.72,2022-02-13,Model-971,32.2,266.2,In Development,Missing,Claimed,2,Expired,Under Review,Medium
+SP2333,Solar Plant Mendozachester,117.83,2021-02-10,Model-265,23.6,114.2,Available,Complete,,1,Expired,Under Review,Medium
+SP4191,Solar Plant Woodardtown,388.34,2020-02-08,Model-202,20.7,117.1,,Missing,,4,Expired,Under Review,High
+SP8122,Solar Plant Jameshaven,102.84,2017-08-22,Model-642,35,202.6,Available,Missing,,4,Expired,Non-Compliant,Low
+SP4947,Solar Plant Dunnmouth,125.22,2023-03-03,Model-387,35.9,244.8,In Development,Partial,Expired,,Expired,Compliant,Medium
+SP9238,Solar Plant South Jonathan,130.7,2017-12-18,Model-676,19.7,111.8,Available,Partial,Active,,Covered,Under Review,High
+SP2614,Solar Plant Manningfort,15.09,2020-11-14,Model-775,5.5,147,In Development,Partial,,0,Partial,Non-Compliant,High
+SP7044,Solar Plant West Sarahland,306.96,2018-05-28,Model-329,28.6,131.9,Available,Partial,,2,Covered,Compliant,Low
+SP5429,Solar Plant East Lindsayside,497.56,2022-11-07,Model-586,20.9,132.7,In Development,Partial,,4,Expired,Under Review,Medium
+SP7729,Solar Plant South Jose,23.9,2017-12-14,Model-830,31.6,216.8,Available,Missing,,5,Covered,Non-Compliant,High
+SP5066,Solar Plant Johnberg,269.08,2022-05-22,Model-272,35.3,202.7,Available,Partial,,5,Covered,Non-Compliant,Low
+SP4543,Solar Plant Garciatown,499.39,2016-05-09,Model-738,35.7,230.8,,Partial,Claimed,,Partial,Non-Compliant,High
+SP9660,Solar Plant Sharonport,278.51,2021-06-13,Model-280,22.4,189.2,,Partial,Expired,5,Partial,Non-Compliant,Low
+SP7887,Solar Plant Herreraland,476.62,2023-11-16,Model-620,22.7,200.7,In Development,Complete,Expired,1,Expired,Compliant,Medium
+SP3499,Solar Plant Alexaberg,82.28,2017-07-22,Model-889,15.4,151.5,Available,Missing,Claimed,,Covered,Compliant,Low
+SP3697,Solar Plant Peterton,414.13,2020-10-15,Model-786,41.6,156.9,Available,Missing,,3,Expired,Non-Compliant,Medium
+SP6439,Solar Plant Port Sara,51.75,2016-07-05,Model-378,23.8,192.5,In Development,Missing,Claimed,2,Expired,Under Review,Medium
+SP5214,Solar Plant New Krista,266.82,2016-08-24,Model-159,25.2,129,,Complete,Claimed,,Partial,Non-Compliant,Medium
+SP2373,Solar Plant East Marychester,189.51,2023-05-10,Model-146,11.4,146.6,,Complete,,0,Expired,Under Review,Low
+SP6798,Solar Plant South Shannonshire,307.88,2015-04-30,Model-543,15.7,232.8,,Missing,Active,3,Expired,Under Review,High
+SP5896,Solar Plant Port Ryan,84.48,2018-04-08,Model-431,33.7,187.9,In Development,Partial,,0,Covered,Compliant,Low
+SP2455,Solar Plant Brianfort,289.46,2023-07-27,Model-955,6.8,93.4,Available,Missing,,,Covered,Non-Compliant,Low
+SP8392,Solar Plant New Ethanhaven,435.16,2019-08-05,Model-900,27,126.6,Available,Complete,Expired,,Partial,Under Review,Low
+SP7953,Solar Plant West Ginaville,257.65,2018-12-12,Model-628,42,92.1,,Partial,Active,,Expired,Compliant,Low
+SP7327,Solar Plant Torreschester,58.38,2023-05-24,Model-502,6.9,171.3,Available,Missing,Claimed,2,Partial,Under Review,High
+SP1016,Solar Plant Sullivanside,6.15,2022-03-05,Model-270,28,118.8,Available,Complete,,3,Partial,Non-Compliant,High
+SP7170,Solar Plant Theresamouth,48.68,2023-11-22,Model-572,33,178.6,In Development,Partial,,4,Covered,Under Review,High
+SP4245,Solar Plant Christopherport,455.53,2023-10-28,Model-833,17.2,138.8,,Complete,Expired,1,Partial,Non-Compliant,Medium
+SP5033,Solar Plant East Jeffreyville,193.79,2024-01-25,Model-199,12.2,218.2,In Development,Missing,,,Covered,Compliant,Medium
+SP9389,Solar Plant Michelleberg,328.38,2022-02-12,Model-554,35.6,224.5,In Development,Partial,,4,Partial,Non-Compliant,Low
+SP1209,Solar Plant Gutierrezview,375.6,2020-11-09,Model-106,11.9,113.7,,Missing,Expired,,Expired,Under Review,High
+SP5005,Solar Plant Michaelchester,25.18,2021-06-07,Model-684,15.8,128.7,,Missing,,5,Expired,Non-Compliant,Low
+SP6320,Solar Plant North Christophermouth,487.99,2021-08-10,Model-181,26.3,247.2,Available,Partial,,2,Expired,Under Review,Low
+SP7171,Solar Plant North Vanessafurt,314.49,2022-03-02,Model-505,25,134.3,In Development,Missing,Expired,5,Covered,Under Review,High
+SP7105,Solar Plant Port Carolynland,192.73,2023-06-19,Model-569,17.3,171.5,Available,Partial,Expired,1,Covered,Compliant,Medium
+SP3009,Solar Plant Port Dawn,279.84,2021-07-18,Model-455,40,186.2,,Complete,Expired,,Expired,Compliant,Medium
+SP5764,Solar Plant Anthonyborough,39.92,2024-02-18,Model-928,43.5,170.5,Available,Partial,Claimed,,Expired,Compliant,Medium
+SP5828,Solar Plant Juliafort,312.78,2016-07-09,Model-538,19.3,169,Available,Missing,,,Expired,Under Review,Medium
+SP9174,Solar Plant Charlesmouth,217.1,2016-11-18,Model-866,1,106,Available,Partial,Claimed,3,Partial,Non-Compliant,Medium
+SP2618,Solar Plant South Kristina,269.41,2015-07-02,Model-274,31.5,197.8,In Development,Complete,,,Covered,Under Review,Low
+SP2489,Solar Plant West Brooke,407.41,2017-11-19,Model-603,22.2,239.4,,Complete,,,Covered,Non-Compliant,High
+SP3392,Solar Plant New Joshua,187.42,2021-08-06,Model-935,7.7,222.3,In Development,Missing,,3,Expired,Non-Compliant,Medium
+SP7618,Solar Plant Coopermouth,429.67,2023-11-05,Model-401,29.5,197.2,,Missing,Expired,,Covered,Non-Compliant,High
+SP5132,Solar Plant Dannyton,336.78,2017-11-07,Model-567,38.2,254.2,Available,Partial,,,Covered,Non-Compliant,Low
+SP9099,Solar Plant Lake Edwin,454.49,2022-04-16,Model-190,21.4,103.5,Available,Complete,Expired,2,Covered,Under Review,High
+SP7741,Solar Plant Jacobsonberg,411.6,2019-02-23,Model-296,5.7,104,In Development,Complete,Expired,,Expired,Non-Compliant,High
+SP2759,Solar Plant North Linda,4.34,2015-03-20,Model-230,37.4,126.5,Available,Complete,Active,1,Covered,Compliant,Medium
+SP5118,Solar Plant East Rickyburgh,181.7,2022-12-05,Model-792,34.2,127,In Development,Partial,,,Partial,Under Review,Low
+SP2843,Solar Plant West Christopherbury,65.4,2023-05-07,Model-425,19.9,202.7,,Complete,,0,Partial,Non-Compliant,High
+SP2761,Solar Plant Jacksonhaven,133.43,2023-12-29,Model-252,32,122.1,In Development,Missing,Active,,Covered,Under Review,Low
+SP8587,Solar Plant Lake Andrew,40.14,2021-11-06,Model-537,4.6,127.8,In Development,Partial,,3,Covered,Compliant,Medium
+SP7430,Solar Plant East Ryanland,460.95,2015-03-09,Model-899,9.9,172.9,,Complete,,,Expired,Compliant,Low
+SP2862,Solar Plant North Jessicaside,167.91,2019-08-08,Model-770,7.4,230.8,In Development,Missing,Claimed,,Covered,Non-Compliant,High
+SP3381,Solar Plant Port Alyssa,190.62,2018-12-25,Model-778,17.1,143.9,In Development,Complete,,,Covered,Under Review,High
+SP9574,Solar Plant South Derek,266.17,2015-09-29,Model-442,19.8,218.8,In Development,Missing,Claimed,5,Partial,Under Review,High
+SP8474,Solar Plant East Danielchester,427.67,2015-06-10,Model-215,22.5,174,Available,Complete,Expired,,Covered,Compliant,Medium
+SP6584,Solar Plant Judyton,307.26,2020-12-01,Model-711,10,227.7,Available,Missing,Active,,Partial,Under Review,High
+SP7141,Solar Plant South Tara,116.89,2015-04-25,Model-661,39,227.8,In Development,Partial,,,Covered,Compliant,High
+SP2855,Solar Plant Stephaniemouth,175.74,2017-07-27,Model-466,7.7,136.6,Available,Partial,,1,Partial,Under Review,High
+SP3096,Solar Plant Port Jasmin,24.81,2019-11-07,Model-459,36.4,124.3,Available,Partial,,2,Expired,Under Review,Medium
+SP2809,Solar Plant Wolfeville,41.94,2023-10-19,Model-688,41.6,191.5,,Partial,Active,,Partial,Under Review,Low
+SP6169,Solar Plant West Connor,411.81,2017-02-08,Model-329,14,220.6,Available,Missing,,5,Covered,Under Review,Low
+SP8606,Solar Plant Evansshire,191.17,2018-04-29,Model-835,13,212.5,In Development,Missing,,1,Covered,Compliant,High
+SP4074,Solar Plant Jeffreyview,177.24,2019-06-04,Model-426,32.6,98.9,Available,Partial,,3,Expired,Under Review,Low
+SP1920,Solar Plant Kirkshire,30.09,2015-03-20,Model-300,29.9,169.2,,Partial,Active,5,Covered,Non-Compliant,High
+SP7663,Solar Plant Melvinville,209.69,2021-04-21,Model-710,27.7,260.3,,Partial,Claimed,5,Partial,Under Review,Medium
+SP1121,Solar Plant Joshuaport,289.59,2018-06-09,Model-752,1.1,117.1,,Missing,,3,Partial,Compliant,High
+SP5182,Solar Plant East Robert,441.5,2016-08-24,Model-702,5.9,171.6,In Development,Partial,,,Expired,Compliant,Low
+SP2682,Solar Plant South George,24.1,2018-03-14,Model-445,24.1,208.9,Available,Missing,Active,3,Covered,Non-Compliant,Medium
+SP4993,Solar Plant East Justin,339.04,2018-04-23,Model-520,7.5,156.8,Available,Missing,Expired,,Expired,Non-Compliant,Low
+SP3431,Solar Plant South Louisport,185.15,2023-05-16,Model-872,11.7,258.8,Available,Partial,Claimed,,Covered,Compliant,Medium
+SP3450,Solar Plant Johnview,345.83,2016-03-11,Model-789,30.1,217.5,In Development,Complete,Active,,Covered,Under Review,High
+SP6789,Solar Plant Kyleport,379.91,2020-02-22,Model-466,13.7,240.6,Available,Partial,Claimed,2,Expired,Under Review,Medium
+SP1665,Solar Plant New Laurafurt,85.31,2018-11-16,Model-265,37.5,102.9,,Complete,,4,Covered,Under Review,Medium
+SP5688,Solar Plant Lake Janet,218.15,2019-09-18,Model-479,36,205.1,,Partial,,5,Partial,Under Review,Low
+SP6858,Solar Plant North Tylershire,496.86,2016-03-06,Model-441,7,231.9,,Missing,Active,0,Partial,Non-Compliant,Medium
+SP8911,Solar Plant Tonyamouth,305.45,2016-01-23,Model-278,25.6,208.4,,Missing,Claimed,3,Partial,Under Review,High
+SP3210,Solar Plant Port Stephanieport,243.8,2020-01-15,Model-486,2.7,158.8,In Development,Partial,,,Partial,Under Review,Medium
+SP6835,Solar Plant North Laurenland,258.36,2023-05-28,Model-832,24.6,127.1,In Development,Missing,Expired,4,Expired,Under Review,Medium
+SP5419,Solar Plant Lake Olivia,43.75,2023-11-09,Model-744,41.1,127.3,,Partial,Claimed,4,Partial,Non-Compliant,Medium
+SP2444,Solar Plant Thompsonhaven,445.29,2023-09-29,Model-975,4,184,,Complete,Claimed,0,Partial,Compliant,Medium
+SP6591,Solar Plant Odonnelltown,252.21,2022-05-11,Model-680,44,254.3,,Partial,,2,Covered,Compliant,High
+SP5369,Solar Plant South Eric,101.96,2015-03-19,Model-976,29.5,95.1,,Missing,Expired,1,Expired,Compliant,Low
+SP6655,Solar Plant North Michael,254.08,2022-12-25,Model-819,9.7,93,Available,Complete,,,Partial,Non-Compliant,Low
+SP1136,Solar Plant South Kristy,444.05,2021-09-21,Model-843,44.9,117.2,Available,Partial,Claimed,1,Covered,Under Review,Low
+SP5284,Solar Plant North Melissaborough,270.13,2015-12-23,Model-104,22.4,219.5,,Complete,Claimed,1,Covered,Compliant,High
+SP9540,Solar Plant Wilsonton,184.42,2020-05-22,Model-654,39.4,242.6,In Development,Complete,Expired,0,Partial,Under Review,Low
+SP1931,Solar Plant Baileyport,76.67,2023-09-26,Model-435,31.3,221.7,In Development,Partial,,3,Partial,Compliant,Low
+SP4326,Solar Plant Melindaport,41.98,2016-01-20,Model-855,10.7,117,,Partial,Claimed,,Expired,Compliant,Medium
+SP5880,Solar Plant Port Jessica,349.04,2016-06-30,Model-563,42.9,140,In Development,Missing,Active,,Covered,Non-Compliant,Low
+SP4546,Solar Plant Clarkshire,447.97,2018-12-02,Model-194,18.1,259.9,,Partial,Claimed,,Covered,Under Review,Low
+SP5651,Solar Plant Port Lauraborough,51.9,2018-05-15,Model-127,44.7,132.7,In Development,Partial,,5,Covered,Compliant,Low
+SP4492,Solar Plant Port Danielbury,492.9,2018-08-23,Model-744,1.5,147.1,Available,Missing,,,Partial,Non-Compliant,High
+SP8904,Solar Plant Waltersport,289.88,2018-02-04,Model-387,5.1,232.8,Available,Complete,,4,Covered,Non-Compliant,High
+SP6186,Solar Plant Jodytown,348.13,2019-03-07,Model-518,35.6,240.5,,Missing,,,Partial,Non-Compliant,Low
+SP9068,Solar Plant Calhounberg,152.85,2020-07-13,Model-640,37,103,Available,Missing,Claimed,2,Covered,Under Review,Low
+SP1476,Solar Plant Lake Alexismouth,354.52,2019-12-26,Model-539,6,222.1,Available,Partial,,3,Covered,Non-Compliant,Medium
+SP8208,Solar Plant West Justinport,440.88,2020-01-01,Model-306,33.7,256,Available,Complete,,,Expired,Under Review,High
+SP4350,Solar Plant South Brianfurt,410.53,2021-07-17,Model-475,21.5,111.9,Available,Complete,Active,,Expired,Under Review,Low
+SP5966,Solar Plant Port Morgan,146.61,2022-08-26,Model-737,32.6,240,Available,Partial,,3,Covered,Under Review,Medium
+SP5374,Solar Plant Antonioview,281.35,2019-12-20,Model-295,9.8,97.6,Available,Complete,Expired,,Expired,Non-Compliant,High
+SP7407,Solar Plant Bethanyside,190.27,2019-12-06,Model-858,38.2,162.4,In Development,Missing,,1,Expired,Under Review,Medium
+SP6987,Solar Plant Chavezfort,291.74,2022-12-03,Model-878,38,267.1,,Partial,Expired,2,Covered,Under Review,Low
+SP3142,Solar Plant Heatherville,73.75,2022-03-30,Model-468,8.6,118.4,,Missing,,3,Partial,Under Review,Low
+SP2083,Solar Plant South Gabrielletown,46.09,2016-01-19,Model-821,31.4,197.1,,Partial,,1,Partial,Non-Compliant,Medium
+SP2561,Solar Plant New Lindsay,298.51,2020-06-01,Model-306,32.7,238.4,Available,Missing,Claimed,5,Partial,Compliant,High
+SP7639,Solar Plant Lake Brandonview,115.94,2017-01-06,Model-856,29.1,175.2,,Complete,Expired,0,Partial,Compliant,High
+SP2110,Solar Plant Smithtown,318.88,2020-03-24,Model-745,18.3,207.4,,Complete,Claimed,3,Partial,Under Review,Medium
+SP9607,Solar Plant East Bruce,56.22,2019-11-10,Model-329,2.8,169.5,,Complete,Expired,0,Partial,Non-Compliant,Low
+SP5560,Solar Plant Nelsonmouth,476.75,2017-01-22,Model-242,35,134.7,In Development,Partial,,4,Partial,Non-Compliant,Low
+SP8700,Solar Plant Laurenport,469.74,2017-06-03,Model-270,2.9,141.1,Available,Partial,Expired,1,Expired,Non-Compliant,Medium
+SP3766,Solar Plant Petersonborough,54.9,2017-10-25,Model-982,31.9,239.9,In Development,Missing,,,Expired,Compliant,Low
+SP2649,Solar Plant New Amanda,413.59,2021-05-15,Model-245,32.9,163.7,Available,Missing,,3,Covered,Non-Compliant,Medium
+SP6257,Solar Plant Masonhaven,368.2,2015-08-03,Model-844,10.4,187.4,In Development,Missing,Expired,,Expired,Non-Compliant,Low
+SP1800,Solar Plant Levineborough,356.15,2016-02-08,Model-794,27.9,103.6,Available,Partial,Claimed,,Covered,Non-Compliant,Medium
+SP8704,Solar Plant South Thomas,494.42,2016-07-06,Model-189,19.6,162.4,,Partial,,,Expired,Under Review,High
+SP1743,Solar Plant Lake Donaldville,135.35,2017-02-01,Model-555,16.2,100.7,Available,Complete,Claimed,,Expired,Compliant,High
+SP9155,Solar Plant Edwardside,252.55,2016-10-30,Model-928,9.3,113.1,,Complete,Expired,0,Partial,Non-Compliant,Medium
+SP3088,Solar Plant Davisburgh,229.4,2018-05-15,Model-428,36.4,190.9,Available,Missing,,2,Covered,Under Review,High
+SP2217,Solar Plant Coreyshire,373.03,2020-01-22,Model-561,28.1,145.3,Available,Partial,,,Covered,Compliant,High
+SP6596,Solar Plant North Jimberg,50.59,2016-04-06,Model-317,43.3,164,In Development,Complete,,,Expired,Under Review,Low
+SP7490,Solar Plant Theresamouth,403.7,2016-04-25,Model-678,24.5,129.6,,Partial,Claimed,2,Partial,Under Review,Medium
+SP4041,Solar Plant Port Lynn,329.94,2018-01-20,Model-995,10.5,173.3,Available,Partial,Active,4,Partial,Compliant,Medium
+SP3698,Solar Plant Jasonland,179.1,2016-01-04,Model-236,30.6,197.6,In Development,Complete,,,Covered,Non-Compliant,Medium
+SP5563,Solar Plant East Ashleyville,60.21,2019-11-01,Model-213,8.9,227.9,,Partial,,2,Covered,Under Review,Low
+SP3826,Solar Plant Port Mary,283.74,2019-11-29,Model-371,39.7,166.3,,Partial,,5,Covered,Under Review,High
+SP1652,Solar Plant Weaverberg,402.66,2017-01-06,Model-396,12.4,194.5,In Development,Complete,,2,Expired,Non-Compliant,Medium
+SP2040,Solar Plant East Taylor,243.47,2016-11-08,Model-461,26.2,103.7,,Missing,Expired,1,Expired,Under Review,High
+SP3427,Solar Plant Port Nancyton,137.87,2018-05-15,Model-374,13.7,154.4,,Partial,Active,1,Expired,Non-Compliant,Low
+SP2371,Solar Plant Zacharyside,398.26,2023-01-13,Model-840,38,247,Available,Partial,Active,,Expired,Under Review,Medium
+SP5999,Solar Plant New Vanessa,376.48,2018-11-12,Model-175,30.4,204.7,In Development,Partial,Claimed,,Covered,Non-Compliant,Low
+SP2497,Solar Plant East Peterchester,7.69,2020-12-14,Model-146,42.2,105.5,Available,Missing,Claimed,,Covered,Under Review,Low
+SP2882,Solar Plant Mckenzieberg,92.49,2022-11-12,Model-969,3.3,172.1,In Development,Missing,,,Partial,Compliant,Medium
+SP3332,Solar Plant Frankburgh,437.98,2023-02-17,Model-609,16.4,183.4,In Development,Partial,Claimed,1,Partial,Under Review,Low
+SP3390,Solar Plant Whitemouth,366.02,2018-03-27,Model-244,35.8,200.7,In Development,Partial,Expired,5,Covered,Under Review,Low
+SP8088,Solar Plant South Curtis,309.35,2023-03-20,Model-969,14.6,177.5,In Development,Complete,Expired,4,Covered,Compliant,High
+SP4900,Solar Plant Port Darrellfort,405.82,2018-08-01,Model-332,7.4,120.3,Available,Partial,Claimed,4,Partial,Non-Compliant,Low
+SP2156,Solar Plant East Kevinview,137.53,2022-11-23,Model-526,10.3,201.1,In Development,Complete,,,Covered,Compliant,High
+SP9465,Solar Plant Vasquezburgh,134.84,2022-10-22,Model-613,29.5,95,Available,Missing,Active,0,Covered,Compliant,Low
+SP1492,Solar Plant Martinezland,233.82,2023-11-27,Model-851,16.2,187.8,In Development,Missing,Active,0,Covered,Under Review,Medium
+SP4296,Solar Plant South Jessicaberg,362.26,2021-10-17,Model-758,38.2,145.1,Available,Partial,Active,2,Expired,Compliant,Medium
+SP9915,Solar Plant Lake William,230.05,2015-10-07,Model-811,9.6,208.1,In Development,Missing,,,Covered,Under Review,High
+SP7298,Solar Plant Kevinport,251.49,2017-03-25,Model-196,15,226.5,In Development,Complete,Expired,,Expired,Compliant,Low
+SP7485,Solar Plant Danielleport,164.15,2017-10-02,Model-450,6.6,260.9,,Missing,,1,Covered,Non-Compliant,Medium
+SP8301,Solar Plant Belltown,250.25,2021-04-09,Model-610,36.7,244.8,In Development,Missing,Active,,Expired,Non-Compliant,Medium
+SP7669,Solar Plant South Nathantown,292.85,2019-05-22,Model-891,18.3,213.5,Available,Complete,Active,5,Partial,Non-Compliant,Medium
+SP5430,Solar Plant North Kevinborough,344.91,2020-11-13,Model-201,26.1,199.8,Available,Complete,,4,Partial,Non-Compliant,Medium
+SP7216,Solar Plant New Patty,110.67,2018-06-13,Model-639,23.9,211.2,In Development,Partial,,3,Covered,Under Review,Medium
+SP8842,Solar Plant Bakerview,183.17,2023-04-05,Model-274,44.7,150.6,Available,Complete,Expired,2,Partial,Non-Compliant,Low
+SP2585,Solar Plant Brooksborough,330.56,2019-05-07,Model-123,33,261.5,In Development,Partial,Active,0,Partial,Non-Compliant,Low
+SP5907,Solar Plant East Patrickland,267.62,2018-10-14,Model-332,1.7,119.3,In Development,Complete,Expired,5,Partial,Under Review,Low
+SP8696,Solar Plant North Bradley,419.88,2022-06-07,Model-862,33.3,210.3,Available,Complete,Expired,,Expired,Non-Compliant,Medium
+SP3670,Solar Plant Melissaberg,441.62,2016-12-26,Model-939,23.6,127,Available,Missing,Claimed,,Covered,Non-Compliant,Medium
+SP9751,Solar Plant Lake Saraland,15.53,2015-11-06,Model-244,3.8,256.9,Available,Partial,,1,Partial,Non-Compliant,Low
+SP9462,Solar Plant Hernandezshire,241.34,2021-01-20,Model-615,3,195.9,,Partial,,,Covered,Under Review,Low
+SP8865,Solar Plant West Megan,116.19,2023-11-17,Model-325,20.2,126.8,In Development,Partial,Claimed,3,Expired,Under Review,Low
+SP4990,Solar Plant West Amy,446.96,2022-12-22,Model-136,21.3,260.4,In Development,Partial,Expired,2,Partial,Compliant,Medium
+SP5084,Solar Plant Millerchester,426.6,2016-07-26,Model-366,42.8,258.6,In Development,Complete,,,Partial,Non-Compliant,Medium
+SP3318,Solar Plant East Chloemouth,406.74,2018-10-25,Model-708,11.8,169.1,,Partial,Claimed,4,Partial,Non-Compliant,High
+SP9356,Solar Plant Rodriguezchester,204.19,2017-03-01,Model-487,7.8,204.3,Available,Partial,Expired,2,Partial,Compliant,Low
+SP9059,Solar Plant Port Alicefurt,65.96,2017-02-15,Model-273,13.5,165.3,In Development,Missing,,1,Expired,Compliant,Medium
+SP5728,Solar Plant East Sarahside,408.68,2015-03-13,Model-667,23.7,126.6,,Missing,Active,,Expired,Non-Compliant,Medium
+SP1732,Solar Plant New Grantburgh,479.16,2018-02-05,Model-709,27.9,110,,Missing,,4,Partial,Compliant,Medium
+SP6421,Solar Plant North Jamesburgh,174.27,2017-05-18,Model-943,31.6,134.7,,Complete,Active,,Expired,Compliant,High
+SP8827,Solar Plant East John,123.91,2018-03-21,Model-498,17.2,193.3,In Development,Missing,Claimed,0,Partial,Non-Compliant,Low
+SP5657,Solar Plant Ralphbury,140.76,2018-07-26,Model-442,4.7,154.2,In Development,Complete,Expired,,Expired,Under Review,Medium
+SP7774,Solar Plant North Jose,372.3,2015-06-11,Model-250,23.2,181.4,In Development,Missing,,,Covered,Under Review,Low
+SP7724,Solar Plant Lake Stephanie,399.66,2021-12-20,Model-426,33.7,227.9,Available,Missing,Expired,1,Covered,Compliant,High
+SP8218,Solar Plant Mitchellhaven,315.95,2015-07-15,Model-239,30.7,208.5,In Development,Partial,Active,,Partial,Non-Compliant,Medium
+SP1819,Solar Plant South Jared,39.11,2015-05-29,Model-137,36.9,158.3,Available,Complete,Expired,3,Partial,Under Review,Low
+SP4422,Solar Plant Lake Kendraberg,415.72,2015-06-07,Model-874,41,222,In Development,Complete,,0,Covered,Compliant,High
+SP3388,Solar Plant South Brianville,398.12,2019-03-31,Model-709,18.6,136.7,,Partial,,0,Covered,Compliant,Medium
+SP6697,Solar Plant Amandafort,87.3,2016-12-21,Model-695,37.5,151.1,Available,Partial,,4,Expired,Non-Compliant,Low
+SP1379,Solar Plant Nicholasmouth,320.68,2017-07-17,Model-561,21.1,266.8,In Development,Partial,,1,Expired,Under Review,Low
+SP3006,Solar Plant Terrybury,74.36,2015-08-20,Model-627,1,108.4,Available,Partial,Active,2,Covered,Non-Compliant,Low
+SP8819,Solar Plant North Curtismouth,26.73,2019-07-03,Model-339,16.8,249.7,,Complete,Expired,0,Covered,Non-Compliant,Medium
+SP1467,Solar Plant Lake Teresa,272.54,2017-03-03,Model-482,16.6,167.1,,Complete,Active,,Partial,Compliant,Medium
+SP6130,Solar Plant Fosterbury,117.09,2023-05-12,Model-315,9.9,179.2,In Development,Complete,Active,,Expired,Compliant,Low
+SP7723,Solar Plant West Karen,400.92,2019-07-20,Model-804,19.4,108.6,Available,Missing,Active,0,Covered,Under Review,High
+SP8925,Solar Plant West Rachelland,184.16,2022-10-03,Model-200,43.7,263.4,,Missing,,5,Covered,Non-Compliant,High
+SP4040,Solar Plant New Christopherstad,403.42,2015-12-05,Model-197,31.6,122.5,In Development,Partial,Expired,3,Expired,Compliant,Medium
+SP2106,Solar Plant New Shelly,384.49,2018-11-26,Model-741,17.8,200.6,Available,Missing,Active,1,Covered,Under Review,High
+SP3904,Solar Plant North Christinaburgh,110.12,2019-01-31,Model-483,31,91.5,,Missing,Expired,5,Expired,Compliant,High
+SP5914,Solar Plant Port Desiree,222.52,2020-01-15,Model-561,30.6,131.1,Available,Partial,Expired,5,Expired,Under Review,High
+SP8391,Solar Plant West Tiffany,390.21,2016-04-15,Model-555,5.1,235.2,In Development,Partial,Expired,,Covered,Non-Compliant,Medium
+SP3349,Solar Plant Lake Debrahaven,402.16,2015-05-20,Model-372,23.5,197,Available,Missing,,0,Covered,Non-Compliant,Medium
+SP2286,Solar Plant Penningtonland,89.06,2022-12-08,Model-714,24.4,94.8,In Development,Partial,Active,,Expired,Non-Compliant,High
+SP3185,Solar Plant Fernandezstad,296.67,2023-06-16,Model-899,19.9,220.3,,Complete,,4,Covered,Non-Compliant,Low
+SP4913,Solar Plant Smithview,292.77,2022-03-03,Model-578,6.3,164.2,Available,Missing,Claimed,3,Covered,Under Review,Medium
+SP9522,Solar Plant South Cynthiaberg,168.06,2021-01-27,Model-648,34.8,184.8,Available,Complete,Expired,5,Partial,Non-Compliant,Low
+SP6944,Solar Plant East Devin,341.73,2018-01-20,Model-110,4.2,222.3,Available,Partial,,,Partial,Under Review,Low
+SP6521,Solar Plant Woodborough,200.91,2024-02-11,Model-768,5.9,240.4,,Missing,Expired,,Partial,Non-Compliant,Medium
+SP2706,Solar Plant Jamesshire,243.36,2019-02-26,Model-226,7.3,162.2,,Missing,,,Expired,Compliant,Medium
+SP3368,Solar Plant Lake Nancy,406.17,2015-10-27,Model-826,38.6,240.9,In Development,Missing,Claimed,5,Partial,Non-Compliant,Medium

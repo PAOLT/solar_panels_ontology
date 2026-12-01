@@ -1,0 +1,597 @@
+modkey,makertag,pnlkind,rated_w,effpct,degyrrate,tempcoeff,nomoptempc
+Model-102,Longi,Mono-PERC,650,20.86,0.36,-0.389,45.7 °C
+Model-892,,HJT,650,21.65,0.88,-0.446,45.5 °C
+Model-677,Longi,Poly-PERC,450,21.93,0.94,,46.7 °C
+Model-932,Canadian Solar,HJT,600,18.22,0.61,-0.414,42.0 °C
+Model-569,Longi,Mono-PERC,600,19.42,0.83,-0.412,42.1 °C
+Model-529,JA Solar,Bifacial,600,22.25,1.2,-0.392,45.1 °C
+Model-229,JinkoSolar,TOPCon,600,22.13,0.64,-0.37,42.6 °C
+Model-664,JA Solar,Mono-PERC,450,19.34,0.69,,44.2 °C
+Model-980,JinkoSolar,TOPCon,600,19.8,0.64,-0.414,44.3 °C
+Model-100,Canadian Solar,HJT,600,22.32,0.71,-0.443,45.0 °C
+Model-979,JinkoSolar,Poly-PERC,550,21.33,1.01,,43.7 °C
+Model-251,JinkoSolar,Mono-PERC,450,20.24,0.47,-0.438,42.5 °C
+Model-385,Trina,HJT,650,21.88,0.8,-0.394,47.7 °C
+Model-962,Trina,HJT,450,19.37,0.34,,46.8 °C
+Model-194,,HJT,500,18.32,0.94,,44.9 °C
+Model-303,Canadian Solar,Bifacial,600,19.31,0.91,,43.9 °C
+Model-946,Longi,HJT,650,21.03,0.82,,46.7 °C
+Model-236,Longi,Bifacial,550,18.07,0.65,-0.395,43.1 °C
+Model-988,Longi,TOPCon,450,21.65,1.08,-0.373,47.0 °C
+Model-189,Canadian Solar,TOPCon,600,21.04,1.19,,42.4 °C
+Model-825,JA Solar,Bifacial,550,21.17,0.82,,47.8 °C
+Model-644,,Poly-PERC,600,19.33,0.54,,47.8 °C
+Model-125,Trina,HJT,650,22.52,0.85,,48.0 °C
+Model-712,JinkoSolar,Poly-PERC,600,21.64,0.41,-0.438,45.5 °C
+Model-579,Longi,TOPCon,650,18.12,0.68,-0.417,43.1 °C
+Model-898,Longi,Poly-PERC,600,19.98,0.9,,47.7 °C
+Model-298,,Poly-PERC,650,19.82,0.87,,45.0 °C
+Model-211,JA Solar,Mono-PERC,600,18.07,1.04,-0.434,42.3 °C
+Model-431,Trina,HJT,450,19.33,0.63,-0.396,47.9 °C
+Model-675,,TOPCon,500,18.59,1.15,-0.419,45.6 °C
+Model-365,Trina,TOPCon,650,19.24,0.86,-0.402,45.3 °C
+Model-280,JA Solar,TOPCon,600,22.52,1.06,-0.41,47.6 °C
+Model-603,JA Solar,Bifacial,600,18.51,1.12,,45.0 °C
+Model-291,,TOPCon,450,20.15,1.08,-0.374,42.1 °C
+Model-795,JA Solar,Poly-PERC,650,22.03,1.05,-0.369,44.5 °C
+Model-400,,Mono-PERC,600,22.15,0.91,-0.441,47.7 °C
+Model-586,,HJT,450,22.1,0.43,-0.374,46.0 °C
+Model-910,Trina,TOPCon,650,22.42,0.82,,47.3 °C
+Model-399,,Mono-PERC,500,22.42,0.41,-0.421,43.2 °C
+Model-734,,Bifacial,650,21.83,1.07,-0.441,47.1 °C
+Model-748,,Bifacial,550,19.77,0.35,,47.2 °C
+Model-802,JA Solar,Poly-PERC,550,19.51,0.56,,43.9 °C
+Model-434,,HJT,550,20.03,0.34,,47.9 °C
+Model-261,JinkoSolar,Bifacial,550,20.57,1.19,-0.441,44.5 °C
+Model-947,Longi,TOPCon,450,21.78,0.42,,43.1 °C
+Model-840,Longi,TOPCon,450,22.99,0.65,-0.434,43.9 °C
+Model-347,JA Solar,Mono-PERC,550,20.57,0.92,-0.388,47.2 °C
+Model-668,JinkoSolar,Bifacial,450,22.95,0.33,-0.357,44.5 °C
+Model-149,,Bifacial,600,20.7,0.94,,44.1 °C
+Model-582,,Bifacial,650,21.55,0.3,,44.0 °C
+Model-680,,HJT,550,21.32,0.39,-0.423,45.0 °C
+Model-661,JA Solar,Mono-PERC,500,18.6,0.99,,45.0 °C
+Model-357,Canadian Solar,HJT,550,19.86,0.74,-0.393,43.2 °C
+Model-565,,Poly-PERC,500,20.51,0.32,,45.0 °C
+Model-716,,Bifacial,600,22.69,0.8,-0.35,42.4 °C
+Model-375,JA Solar,Mono-PERC,500,18.07,0.41,-0.353,42.4 °C
+Model-995,,Bifacial,450,18.93,0.37,,43.7 °C
+Model-914,Trina,HJT,650,20.11,0.64,,47.3 °C
+Model-473,JinkoSolar,HJT,500,18.3,0.84,,45.3 °C
+Model-444,,Poly-PERC,500,19.41,0.31,,42.6 °C
+Model-121,Longi,TOPCon,450,19.19,0.85,,47.5 °C
+Model-956,Trina,HJT,550,18.34,0.68,-0.381,47.0 °C
+Model-574,JinkoSolar,Poly-PERC,650,19.44,1,,46.5 °C
+Model-751,Canadian Solar,HJT,600,22.53,0.47,-0.429,43.2 °C
+Model-617,Longi,Poly-PERC,450,21.12,1.08,,46.8 °C
+Model-592,,Poly-PERC,500,18.1,1.05,-0.401,47.0 °C
+Model-393,JA Solar,HJT,600,20.12,0.5,-0.426,44.1 °C
+Model-630,,Mono-PERC,500,20.15,0.83,-0.406,46.5 °C
+Model-306,Longi,TOPCon,450,19.48,0.97,,47.1 °C
+Model-842,JA Solar,Poly-PERC,550,18.66,0.51,-0.409,46.5 °C
+Model-244,,HJT,500,18.23,0.84,,44.5 °C
+Model-307,,Poly-PERC,600,21.32,0.93,-0.436,42.1 °C
+Model-767,JinkoSolar,HJT,550,19.98,0.63,,47.7 °C
+Model-447,JinkoSolar,Poly-PERC,500,19.63,0.52,,46.7 °C
+Model-971,Trina,HJT,500,22.18,0.48,,47.2 °C
+Model-412,Trina,Poly-PERC,650,22.14,0.3,,46.9 °C
+Model-790,,Mono-PERC,650,21.14,0.72,-0.421,47.1 °C
+Model-204,,Poly-PERC,550,20.94,1.03,-0.397,43.7 °C
+Model-792,Trina,Mono-PERC,600,20.25,1.13,-0.379,44.2 °C
+Model-728,,HJT,500,22.47,1.14,-0.382,45.7 °C
+Model-929,Canadian Solar,TOPCon,450,22.51,0.94,,46.0 °C
+Model-647,Canadian Solar,TOPCon,500,18.29,0.56,-0.431,42.9 °C
+Model-720,Trina,TOPCon,500,21.51,1.19,-0.389,46.0 °C
+Model-752,,Poly-PERC,650,20.99,0.89,-0.436,45.4 °C
+Model-164,,Mono-PERC,450,21.81,0.69,,45.5 °C
+Model-223,,Poly-PERC,550,20.32,0.45,-0.417,46.7 °C
+Model-147,Trina,TOPCon,500,19.89,0.42,,47.7 °C
+Model-938,,Bifacial,500,19.47,0.4,-0.371,47.5 °C
+Model-990,,Bifacial,450,18.28,1.1,,45.4 °C
+Model-774,Trina,Bifacial,650,19.88,0.51,-0.411,45.3 °C
+Model-451,,TOPCon,650,20.89,1.05,,42.3 °C
+Model-903,,TOPCon,550,20.92,0.41,-0.431,45.3 °C
+Model-166,Trina,Mono-PERC,600,18.76,0.47,,45.3 °C
+Model-235,,Poly-PERC,500,20.16,0.58,,43.9 °C
+Model-583,,Poly-PERC,650,20.81,1,-0.4,46.5 °C
+Model-289,JinkoSolar,HJT,550,19.28,0.73,,43.4 °C
+Model-290,JA Solar,TOPCon,650,21.5,0.58,,46.3 °C
+Model-738,JA Solar,TOPCon,450,21.23,1.07,-0.373,46.2 °C
+Model-277,,TOPCon,550,19.99,0.56,-0.403,42.8 °C
+Model-901,,HJT,650,21.21,0.56,-0.408,44.0 °C
+Model-248,JA Solar,Bifacial,650,21.41,1.11,-0.363,47.2 °C
+Model-265,,TOPCon,550,20.74,1.04,-0.41,44.9 °C
+Model-608,JA Solar,Mono-PERC,450,19.19,0.31,-0.403,42.4 °C
+Model-389,JinkoSolar,Bifacial,550,20.69,0.69,-0.423,45.3 °C
+Model-177,Longi,Bifacial,450,21.8,0.81,,47.3 °C
+Model-623,JA Solar,HJT,600,21.25,0.44,-0.402,44.3 °C
+Model-350,,Bifacial,500,21.5,0.77,,47.5 °C
+Model-743,JA Solar,Bifacial,650,21.01,1.13,-0.369,44.2 °C
+Model-715,JA Solar,Bifacial,650,19.18,0.62,,46.8 °C
+Model-253,JinkoSolar,TOPCon,600,22.63,0.96,,42.1 °C
+Model-486,,Poly-PERC,600,20.8,1.14,-0.373,46.2 °C
+Model-378,Canadian Solar,Bifacial,450,21.41,0.77,,47.4 °C
+Model-708,JA Solar,Mono-PERC,650,22.85,0.42,,43.3 °C
+Model-165,,Bifacial,600,21.61,0.71,,44.9 °C
+Model-282,Longi,Bifacial,500,22.12,0.39,-0.447,46.4 °C
+Model-736,JA Solar,HJT,500,18.63,0.68,,47.9 °C
+Model-639,Longi,HJT,600,18.42,0.48,-0.415,42.1 °C
+Model-360,JinkoSolar,Bifacial,450,19.13,0.44,,44.4 °C
+Model-905,,HJT,450,18.72,0.34,,46.2 °C
+Model-464,Longi,Mono-PERC,500,19.18,0.63,,46.1 °C
+Model-940,Canadian Solar,TOPCon,650,20.49,1.04,,45.4 °C
+Model-484,Trina,HJT,450,19.45,1.04,-0.362,45.0 °C
+Model-200,JinkoSolar,Poly-PERC,500,22.4,0.68,-0.427,47.1 °C
+Model-888,JinkoSolar,Mono-PERC,500,20.79,1.18,-0.398,46.1 °C
+Model-340,Trina,Poly-PERC,600,20.23,0.56,,48.0 °C
+Model-287,,Bifacial,500,21.61,0.85,,47.9 °C
+Model-508,Canadian Solar,TOPCon,550,18.49,1.02,-0.389,43.0 °C
+Model-689,Canadian Solar,Poly-PERC,550,20.34,1.15,-0.358,42.9 °C
+Model-974,JinkoSolar,HJT,450,19.67,0.7,,42.3 °C
+Model-555,JinkoSolar,TOPCon,500,18.64,0.41,,42.7 °C
+Model-141,,Bifacial,650,22.46,0.89,-0.399,42.9 °C
+Model-504,JinkoSolar,TOPCon,550,22.57,1.07,-0.374,47.1 °C
+Model-860,Canadian Solar,HJT,650,20.02,0.82,-0.418,42.7 °C
+Model-750,Longi,TOPCon,600,22.44,0.38,-0.389,45.9 °C
+Model-325,,HJT,500,18.69,0.97,,44.9 °C
+Model-666,Canadian Solar,Poly-PERC,550,19.91,1,-0.434,44.3 °C
+Model-441,,HJT,550,22.45,0.79,-0.4,45.2 °C
+Model-570,JA Solar,Bifacial,500,20.18,1.1,-0.41,42.4 °C
+Model-332,,TOPCon,500,18.03,0.77,,44.8 °C
+Model-847,,Mono-PERC,550,21.99,0.97,-0.393,42.4 °C
+Model-120,Canadian Solar,Mono-PERC,600,22.45,0.52,-0.417,44.4 °C
+Model-312,,Mono-PERC,450,18.46,0.37,,45.0 °C
+Model-518,,Mono-PERC,600,20.92,0.93,,42.2 °C
+Model-854,,Poly-PERC,650,19.98,0.5,-0.437,45.4 °C
+Model-690,JA Solar,Bifacial,650,18.78,0.35,-0.386,45.3 °C
+Model-634,,HJT,550,22.41,0.89,-0.391,43.8 °C
+Model-535,,HJT,600,21.06,0.77,-0.396,42.7 °C
+Model-342,,Poly-PERC,650,19.3,1.13,,46.7 °C
+Model-456,JinkoSolar,Bifacial,550,19.58,0.81,-0.353,46.8 °C
+Model-278,Longi,Mono-PERC,500,18.47,0.76,-0.428,46.1 °C
+Model-383,,TOPCon,500,18.28,0.73,-0.356,44.6 °C
+Model-588,Trina,TOPCon,600,20.31,0.71,-0.427,43.9 °C
+Model-845,,TOPCon,650,18.3,1.13,-0.389,46.0 °C
+Model-262,Longi,Poly-PERC,500,21.97,0.79,-0.449,45.4 °C
+Model-217,JinkoSolar,TOPCon,550,22.85,1.02,-0.415,43.2 °C
+Model-830,,Poly-PERC,500,20.27,0.87,-0.365,42.5 °C
+Model-394,Trina,Bifacial,550,20.64,0.64,,47.3 °C
+Model-808,,Mono-PERC,600,22.29,0.72,-0.423,44.2 °C
+Model-279,JA Solar,Bifacial,500,22.44,1.04,-0.37,43.2 °C
+Model-132,JinkoSolar,Poly-PERC,450,21.09,0.58,,45.8 °C
+Model-352,,Bifacial,450,19.68,1.03,-0.353,44.5 °C
+Model-179,Trina,HJT,600,20.78,0.66,-0.361,43.0 °C
+Model-480,Trina,HJT,550,22.77,1.11,,42.7 °C
+Model-989,,Poly-PERC,450,22.64,0.88,-0.415,45.6 °C
+Model-174,Longi,HJT,600,20.02,1,,46.5 °C
+Model-931,Canadian Solar,Bifacial,450,19.81,0.43,,42.2 °C
+Model-421,Longi,Mono-PERC,500,19.33,0.9,-0.438,45.6 °C
+Model-975,JA Solar,TOPCon,450,22.46,0.78,,42.7 °C
+Model-487,JinkoSolar,TOPCon,650,19.74,0.86,-0.354,44.3 °C
+Model-749,,HJT,450,22.03,0.91,-0.404,47.9 °C
+Model-853,Canadian Solar,Bifacial,450,19,0.59,,43.8 °C
+Model-945,,TOPCon,550,19.12,0.55,-0.372,46.8 °C
+Model-201,,Mono-PERC,500,19.34,0.34,,46.9 °C
+Model-414,JA Solar,Mono-PERC,450,18.22,0.64,-0.357,43.2 °C
+Model-162,JA Solar,Poly-PERC,550,19.2,0.48,,45.3 °C
+Model-538,Trina,TOPCon,450,21.27,0.64,-0.411,44.1 °C
+Model-301,,Bifacial,600,18.89,0.94,-0.379,46.4 °C
+Model-212,Canadian Solar,Mono-PERC,650,21.72,1.12,,44.4 °C
+Model-766,,Poly-PERC,550,18.15,0.45,-0.373,45.1 °C
+Model-622,JA Solar,TOPCon,450,22.09,0.45,-0.376,42.3 °C
+Model-665,JinkoSolar,TOPCon,450,21.38,0.54,-0.39,44.4 °C
+Model-341,JinkoSolar,Poly-PERC,600,18.92,0.97,-0.381,45.0 °C
+Model-799,Longi,Bifacial,600,21.69,0.58,-0.378,45.5 °C
+Model-146,,Mono-PERC,450,19,1.06,-0.403,46.6 °C
+Model-203,JA Solar,HJT,550,19.3,0.81,-0.439,43.8 °C
+Model-331,Longi,TOPCon,500,19.71,0.96,-0.388,43.6 °C
+Model-547,Trina,Mono-PERC,600,22.3,0.99,-0.443,45.9 °C
+Model-190,,Bifacial,500,20.89,0.37,,46.5 °C
+Model-260,,Poly-PERC,450,19.65,0.78,,44.0 °C
+Model-328,Longi,Mono-PERC,650,20.35,0.75,,46.8 °C
+Model-968,Longi,HJT,550,18.02,0.73,-0.39,47.9 °C
+Model-366,JinkoSolar,HJT,500,18.69,1.15,-0.412,44.5 °C
+Model-800,Canadian Solar,TOPCon,550,22.36,1.12,,42.4 °C
+Model-600,,HJT,450,20.87,0.34,,47.8 °C
+Model-466,JA Solar,HJT,650,18.93,1.2,-0.362,47.8 °C
+Model-195,Canadian Solar,HJT,600,22.94,0.85,,45.5 °C
+Model-275,Canadian Solar,HJT,450,22.41,0.34,,45.5 °C
+Model-491,,TOPCon,550,21.55,0.56,,45.6 °C
+Model-333,,Bifacial,550,22.52,0.87,-0.402,44.5 °C
+Model-823,Canadian Solar,HJT,650,18.35,0.48,-0.449,42.2 °C
+Model-391,Trina,Mono-PERC,450,19.32,0.47,,43.3 °C
+Model-534,Canadian Solar,Mono-PERC,650,22.67,0.46,-0.362,42.0 °C
+Model-806,JA Solar,TOPCon,550,21.62,1.03,,45.9 °C
+Model-643,,Bifacial,550,21.05,0.7,-0.412,47.6 °C
+Model-838,Longi,Bifacial,650,22.68,0.41,-0.388,44.3 °C
+Model-590,JA Solar,Bifacial,500,19.76,0.96,,44.0 °C
+Model-973,,Bifacial,650,22.77,0.35,-0.384,48.0 °C
+Model-481,Longi,HJT,650,19.25,0.91,,43.5 °C
+Model-218,,Poly-PERC,450,18.45,1.19,,42.3 °C
+Model-713,Trina,TOPCon,550,18.95,0.43,,45.7 °C
+Model-362,,Poly-PERC,550,20.75,0.88,,44.2 °C
+Model-457,Canadian Solar,Poly-PERC,500,18.54,1,,46.8 °C
+Model-374,,Bifacial,550,20.13,0.64,,43.5 °C
+Model-144,Longi,TOPCon,550,20.92,0.55,-0.426,45.7 °C
+Model-580,,TOPCon,600,19.95,0.93,-0.449,44.1 °C
+Model-753,Longi,Poly-PERC,600,21.39,0.7,,45.2 °C
+Model-153,Longi,Bifacial,550,21.45,0.77,-0.43,46.1 °C
+Model-906,Longi,HJT,550,22.77,0.75,,45.2 °C
+Model-285,JA Solar,TOPCon,650,20.75,0.37,-0.42,46.3 °C
+Model-919,,Poly-PERC,650,21.25,0.67,-0.408,45.3 °C
+Model-890,Canadian Solar,HJT,650,18.62,0.71,-0.409,44.7 °C
+Model-632,Trina,Mono-PERC,500,20.84,0.82,-0.431,42.8 °C
+Model-601,,Bifacial,600,22.63,1.03,,44.4 °C
+Model-532,,Mono-PERC,500,21.77,0.7,,43.9 °C
+Model-717,,Bifacial,650,18.31,0.73,-0.351,44.5 °C
+Model-173,Longi,Bifacial,600,19.58,1.18,-0.425,44.5 °C
+Model-900,Canadian Solar,Mono-PERC,650,18.51,0.88,,42.5 °C
+Model-114,Canadian Solar,Poly-PERC,600,19.65,0.95,-0.421,46.6 °C
+Model-642,Canadian Solar,Poly-PERC,450,21.64,1.07,-0.368,42.9 °C
+Model-281,Trina,HJT,650,22.55,0.44,,42.1 °C
+Model-220,Longi,Poly-PERC,450,20.94,0.66,-0.404,43.0 °C
+Model-404,,HJT,500,20.33,0.89,-0.417,46.2 °C
+Model-543,,Mono-PERC,650,18.52,0.83,,48.0 °C
+Model-497,JA Solar,Poly-PERC,650,20.73,1.01,,47.5 °C
+Model-896,,TOPCon,550,22.84,0.5,,45.0 °C
+Model-159,Trina,HJT,550,22.89,0.53,,47.0 °C
+Model-754,,Poly-PERC,450,18.91,0.78,-0.372,43.8 °C
+Model-184,JinkoSolar,Poly-PERC,650,22.83,0.81,,47.8 °C
+Model-951,,HJT,600,18.49,0.55,-0.389,45.0 °C
+Model-410,Longi,Bifacial,600,18.68,0.94,-0.361,42.7 °C
+Model-740,JA Solar,Mono-PERC,450,19.8,0.84,,47.0 °C
+Model-258,JinkoSolar,TOPCon,550,21.4,0.69,,45.5 °C
+Model-224,,TOPCon,500,19.97,0.91,,45.2 °C
+Model-835,,TOPCon,650,22.8,0.87,,45.2 °C
+Model-782,,Poly-PERC,600,20.15,0.94,-0.397,42.1 °C
+Model-872,Trina,HJT,650,18.91,1.11,,45.7 °C
+Model-318,JinkoSolar,HJT,650,21.44,1.06,,42.5 °C
+Model-954,JinkoSolar,TOPCon,550,21.55,0.82,-0.41,44.1 °C
+Model-725,,HJT,650,21.03,0.43,-0.382,47.1 °C
+Model-902,,Mono-PERC,550,19.24,1.16,-0.361,47.3 °C
+Model-571,JA Solar,Poly-PERC,650,20.3,0.94,,43.4 °C
+Model-822,Canadian Solar,Poly-PERC,450,19.1,0.77,-0.412,46.6 °C
+Model-638,,TOPCon,500,22.09,0.59,-0.385,45.2 °C
+Model-607,JinkoSolar,Poly-PERC,650,22.4,0.9,,42.9 °C
+Model-733,JinkoSolar,Bifacial,600,22.07,0.37,,45.9 °C
+Model-527,,TOPCon,450,20.19,0.6,,47.9 °C
+Model-789,JA Solar,HJT,650,22.69,0.68,,42.9 °C
+Model-254,Trina,HJT,450,18.31,1.06,-0.406,45.9 °C
+Model-359,,TOPCon,550,20.9,0.32,,42.7 °C
+Model-482,Canadian Solar,Poly-PERC,650,18.4,0.38,-0.35,45.3 °C
+Model-376,Canadian Solar,Poly-PERC,500,20.77,0.7,-0.444,42.9 °C
+Model-533,Canadian Solar,Mono-PERC,650,19.8,1.17,,46.7 °C
+Model-107,JA Solar,TOPCon,600,19.75,0.93,-0.394,43.6 °C
+Model-856,,HJT,550,18.64,1.14,-0.433,43.2 °C
+Model-698,,Bifacial,550,18.36,0.54,,44.0 °C
+Model-706,JinkoSolar,Mono-PERC,450,20.74,0.55,-0.433,43.8 °C
+Model-522,Trina,TOPCon,500,21.1,0.75,,45.9 °C
+Model-810,,HJT,650,22.93,0.92,-0.366,46.1 °C
+Model-115,JA Solar,HJT,550,19.01,0.58,-0.446,44.5 °C
+Model-669,,TOPCon,500,22.17,0.82,,46.5 °C
+Model-110,JA Solar,TOPCon,550,21.62,0.63,-0.351,42.2 °C
+Model-653,Trina,Bifacial,600,20.3,0.89,-0.382,47.8 °C
+Model-577,JinkoSolar,HJT,550,21.24,0.54,-0.354,43.2 °C
+Model-246,Trina,TOPCon,450,19.86,0.51,-0.403,45.3 °C
+Model-594,JinkoSolar,Mono-PERC,500,21.62,1.13,,46.2 °C
+Model-140,,Bifacial,450,19.31,1.12,,44.4 °C
+Model-783,,Mono-PERC,450,21.6,0.77,-0.39,43.2 °C
+Model-837,JinkoSolar,Bifacial,600,22.31,0.84,,42.5 °C
+Model-591,Trina,Poly-PERC,550,19.84,0.9,,46.7 °C
+Model-221,,HJT,650,18.8,1.18,-0.364,42.4 °C
+Model-567,,TOPCon,500,20.39,0.96,-0.359,47.5 °C
+Model-222,Canadian Solar,Bifacial,500,18.94,0.45,,46.0 °C
+Model-584,,Mono-PERC,600,21.73,0.76,,42.4 °C
+Model-252,JA Solar,HJT,650,20.24,0.79,-0.376,44.0 °C
+Model-175,JinkoSolar,Bifacial,550,19.42,0.79,-0.434,47.6 °C
+Model-613,JinkoSolar,TOPCon,600,18.32,0.34,-0.37,42.2 °C
+Model-238,,TOPCon,600,18.22,0.71,,47.4 °C
+Model-645,JinkoSolar,Bifacial,550,21.39,0.8,-0.385,44.4 °C
+Model-770,Canadian Solar,Mono-PERC,500,18.61,0.42,,45.5 °C
+Model-593,Trina,Bifacial,550,21.48,0.97,-0.369,43.3 °C
+Model-507,Longi,TOPCon,450,22.53,0.54,-0.365,44.3 °C
+Model-428,,Poly-PERC,600,20.42,0.38,-0.386,46.5 °C
+Model-433,Canadian Solar,Bifacial,450,18.83,0.74,-0.363,42.8 °C
+Model-660,,HJT,650,18.3,0.89,-0.387,45.8 °C
+Model-604,,HJT,650,20.12,0.7,-0.449,47.6 °C
+Model-876,,TOPCon,500,20.18,1.05,-0.436,44.2 °C
+Model-848,JA Solar,TOPCon,550,18.88,0.34,-0.358,42.7 °C
+Model-827,,Mono-PERC,450,19.95,1.01,,45.7 °C
+Model-129,JA Solar,TOPCon,450,20.7,0.99,-0.428,47.2 °C
+Model-948,,Poly-PERC,500,20.99,0.88,,44.4 °C
+Model-377,,TOPCon,650,19.16,0.4,-0.441,43.4 °C
+Model-796,Longi,Poly-PERC,600,22.66,1.1,,43.8 °C
+Model-379,JinkoSolar,Mono-PERC,650,21.74,0.99,,44.9 °C
+Model-392,,Bifacial,500,19.2,0.53,-0.441,44.5 °C
+Model-514,JinkoSolar,HJT,550,22.4,0.46,-0.406,42.9 °C
+Model-609,JinkoSolar,TOPCon,600,19.61,0.41,,47.3 °C
+Model-726,,Mono-PERC,650,22.32,1.13,-0.419,47.3 °C
+Model-757,,Mono-PERC,500,18.8,0.63,,42.9 °C
+Model-344,,Bifacial,450,21.73,1.12,-0.35,46.2 °C
+Model-548,Longi,Bifacial,600,21.37,0.74,,47.7 °C
+Model-413,,TOPCon,450,19.68,0.46,-0.432,44.6 °C
+Model-997,,HJT,650,22.66,0.92,-0.387,44.6 °C
+Model-369,,Mono-PERC,550,18.59,0.71,,45.1 °C
+Model-573,Canadian Solar,HJT,500,21.34,1.05,-0.394,44.6 °C
+Model-315,JinkoSolar,Poly-PERC,600,20.03,0.47,,43.2 °C
+Model-758,Canadian Solar,TOPCon,650,21.85,0.94,,43.7 °C
+Model-510,Trina,HJT,650,22.56,0.45,-0.442,47.2 °C
+Model-409,,Bifacial,450,22.5,1.17,-0.424,43.9 °C
+Model-401,,Poly-PERC,550,22.73,0.76,-0.421,47.4 °C
+Model-824,Longi,TOPCon,650,18.59,0.34,,43.7 °C
+Model-821,JA Solar,Poly-PERC,600,21.07,0.99,,45.7 °C
+Model-575,JA Solar,Poly-PERC,450,19.9,0.89,,43.1 °C
+Model-684,,Mono-PERC,500,22.94,0.53,,45.2 °C
+Model-998,,Bifacial,450,20.91,0.49,,44.7 °C
+Model-616,,HJT,450,21.55,1.11,-0.448,44.2 °C
+Model-746,,Bifacial,450,19.05,0.79,-0.358,44.9 °C
+Model-804,,TOPCon,550,21.29,0.32,,42.5 °C
+Model-219,JA Solar,HJT,500,21.33,0.73,-0.383,47.0 °C
+Model-104,,Mono-PERC,550,22.45,0.52,,46.7 °C
+Model-316,JinkoSolar,Mono-PERC,550,20.52,0.88,-0.39,44.3 °C
+Model-426,Longi,Mono-PERC,500,20.65,0.96,-0.351,47.8 °C
+Model-361,,Mono-PERC,500,19.98,1,-0.403,47.0 °C
+Model-839,,Poly-PERC,550,19.37,0.95,-0.408,46.0 °C
+Model-564,,Mono-PERC,600,22,0.62,-0.399,45.4 °C
+Model-581,,TOPCon,600,20.55,0.75,,45.1 °C
+Model-530,JinkoSolar,Bifacial,500,20.25,0.37,-0.371,42.9 °C
+Model-387,Longi,TOPCon,500,21.65,0.93,-0.433,44.9 °C
+Model-418,,TOPCon,600,20.39,0.47,,44.5 °C
+Model-695,Longi,Poly-PERC,550,19.05,1.15,,47.4 °C
+Model-922,JinkoSolar,HJT,600,19.98,0.36,-0.356,43.2 °C
+Model-663,,Bifacial,650,22.99,0.39,-0.401,44.4 °C
+Model-163,,HJT,500,20.5,0.53,-0.408,44.0 °C
+Model-678,JA Solar,Bifacial,450,22.24,0.63,,43.4 °C
+Model-373,,TOPCon,550,18.39,1,-0.444,42.6 °C
+Model-843,,TOPCon,550,19,0.79,-0.387,45.0 °C
+Model-231,Longi,HJT,600,22.84,0.92,,45.0 °C
+Model-423,,Mono-PERC,500,18.68,0.4,-0.355,45.4 °C
+Model-169,,Poly-PERC,500,20,0.46,-0.365,46.9 °C
+Model-942,Longi,TOPCon,500,20.81,0.73,-0.361,44.2 °C
+Model-943,JA Solar,Poly-PERC,650,20.42,0.48,-0.407,44.1 °C
+Model-356,,TOPCon,600,20.64,1.02,-0.444,47.1 °C
+Model-172,Longi,Bifacial,450,22.55,0.93,-0.419,45.0 °C
+Model-747,Canadian Solar,Bifacial,500,22.19,0.43,,47.3 °C
+Model-572,JinkoSolar,TOPCon,600,21.1,0.97,,46.8 °C
+Model-614,JinkoSolar,HJT,650,21.43,0.95,,43.0 °C
+Model-949,JinkoSolar,HJT,550,18.65,0.42,-0.357,42.4 °C
+Model-396,Canadian Solar,TOPCon,500,18.01,0.42,,47.2 °C
+Model-395,,Mono-PERC,650,21.52,0.64,-0.379,47.7 °C
+Model-556,Trina,HJT,650,21.4,1.06,,42.3 °C
+Model-648,,Mono-PERC,500,19.85,0.76,,42.0 °C
+Model-986,,Poly-PERC,450,22.81,1.11,,42.1 °C
+Model-305,,Bifacial,450,22.29,1.18,-0.358,42.7 °C
+Model-936,JA Solar,Bifacial,450,19.31,0.8,,44.8 °C
+Model-302,Canadian Solar,Bifacial,500,18.92,0.6,,42.6 °C
+Model-381,Canadian Solar,Poly-PERC,550,20.33,0.87,-0.374,46.9 °C
+Model-435,Canadian Solar,Bifacial,600,22.68,0.47,-0.388,44.4 °C
+Model-152,,Poly-PERC,450,22.01,0.8,-0.363,44.2 °C
+Model-611,Canadian Solar,Poly-PERC,500,20.02,0.82,-0.411,43.9 °C
+Model-993,,TOPCon,500,21.05,1.14,-0.444,46.3 °C
+Model-216,,HJT,650,22.09,0.5,-0.379,43.9 °C
+Model-850,JA Solar,TOPCon,450,22.01,0.31,,45.0 °C
+Model-658,,Mono-PERC,450,20.82,0.96,-0.43,45.1 °C
+Model-777,Trina,TOPCon,550,19.68,1.09,-0.435,47.7 °C
+Model-317,Trina,Mono-PERC,550,20.56,1.13,-0.442,47.7 °C
+Model-629,JA Solar,Bifacial,650,22.59,0.74,-0.4,44.2 °C
+Model-509,,Mono-PERC,450,22.73,0.56,-0.379,42.8 °C
+Model-957,JinkoSolar,Poly-PERC,450,18.13,0.75,-0.416,44.0 °C
+Model-566,Trina,Mono-PERC,600,19.3,0.32,-0.446,45.0 °C
+Model-939,Longi,TOPCon,600,19.89,0.57,-0.43,45.5 °C
+Model-185,Trina,TOPCon,600,20.31,0.95,,46.6 °C
+Model-852,,Poly-PERC,600,19.6,0.65,-0.381,42.9 °C
+Model-233,,Mono-PERC,450,22.03,0.89,,42.9 °C
+Model-899,Longi,Mono-PERC,600,20.93,0.95,-0.362,45.5 °C
+Model-868,,Bifacial,650,20.7,0.73,,47.7 °C
+Model-180,Canadian Solar,TOPCon,600,19.78,0.31,,47.0 °C
+Model-198,,HJT,500,18.33,0.87,,46.2 °C
+Model-561,Longi,TOPCon,450,22.29,0.68,-0.373,43.5 °C
+Model-210,Canadian Solar,Bifacial,650,20.41,0.84,,45.7 °C
+Model-641,,Mono-PERC,550,19.3,0.91,-0.388,45.4 °C
+Model-442,JA Solar,HJT,650,22.9,0.93,-0.405,45.2 °C
+Model-419,,Poly-PERC,600,19.3,0.84,-0.402,45.0 °C
+Model-841,Longi,TOPCon,450,20.98,0.5,-0.438,46.1 °C
+Model-112,Canadian Solar,HJT,650,21.12,0.95,-0.422,42.6 °C
+Model-921,,Mono-PERC,500,19.88,0.58,-0.427,45.6 °C
+Model-721,Canadian Solar,HJT,450,22.55,0.63,-0.412,46.8 °C
+Model-972,Canadian Solar,Poly-PERC,450,22.82,1.13,,47.3 °C
+Model-885,Trina,HJT,550,21.04,0.67,-0.377,45.3 °C
+Model-158,,Bifacial,450,19.3,0.34,-0.389,46.2 °C
+Model-371,Trina,TOPCon,500,22.52,0.72,-0.402,46.9 °C
+Model-709,,TOPCon,450,22.5,0.91,-0.38,46.8 °C
+Model-812,,HJT,450,19.07,0.35,-0.368,44.1 °C
+Model-182,JA Solar,TOPCon,600,20.25,0.68,-0.427,45.2 °C
+Model-109,JinkoSolar,HJT,500,18.73,0.35,-0.426,46.0 °C
+Model-297,,Poly-PERC,600,20.44,0.56,-0.377,47.2 °C
+Model-602,,TOPCon,650,22.62,0.37,-0.373,47.0 °C
+Model-443,,Poly-PERC,500,21.65,0.9,-0.426,44.1 °C
+Model-348,,HJT,650,20.79,0.38,-0.383,42.2 °C
+Model-242,Trina,TOPCon,600,18.2,0.72,-0.432,42.6 °C
+Model-459,Trina,Poly-PERC,500,22.27,0.6,-0.362,43.3 °C
+Model-488,,Bifacial,550,18.53,0.55,-0.372,44.0 °C
+Model-479,Trina,TOPCon,450,19.63,1.03,-0.436,42.9 °C
+Model-309,Longi,Poly-PERC,600,18.42,0.8,,42.4 °C
+Model-814,,TOPCon,500,19.42,0.45,-0.426,47.1 °C
+Model-293,Longi,HJT,650,18.16,0.35,,46.3 °C
+Model-985,Trina,Poly-PERC,550,19.56,0.83,-0.356,43.9 °C
+Model-803,,HJT,550,21.97,1.12,-0.364,43.9 °C
+Model-440,Trina,HJT,600,20.51,0.32,,43.9 °C
+Model-197,Canadian Solar,Bifacial,450,21.15,0.72,,44.9 °C
+Model-578,JinkoSolar,HJT,550,22.09,1.03,-0.443,43.6 °C
+Model-417,,Bifacial,550,21.56,0.47,,44.1 °C
+Model-625,,Poly-PERC,550,20.66,0.55,-0.358,46.3 °C
+Model-701,,TOPCon,600,19.65,1.15,-0.38,42.2 °C
+Model-346,Canadian Solar,HJT,600,21.21,0.49,-0.435,44.8 °C
+Model-640,,Poly-PERC,650,21.62,0.91,,46.4 °C
+Model-249,Canadian Solar,Bifacial,650,22.81,0.92,-0.357,43.4 °C
+Model-857,JinkoSolar,Poly-PERC,600,21.37,0.65,-0.38,45.0 °C
+Model-798,Trina,HJT,650,20.59,0.4,-0.383,43.2 °C
+Model-256,JinkoSolar,Poly-PERC,450,21.1,0.71,-0.44,44.0 °C
+Model-181,Canadian Solar,Bifacial,550,18.08,0.92,,47.6 °C
+Model-506,Longi,Bifacial,550,19.03,0.76,-0.409,43.8 °C
+Model-869,Canadian Solar,HJT,650,22.5,0.96,,46.3 °C
+Model-284,JA Solar,TOPCon,650,19.36,0.39,-0.376,44.7 °C
+Model-455,,Poly-PERC,500,20.15,0.93,,43.0 °C
+Model-513,Canadian Solar,Bifacial,450,21.45,1.02,-0.441,44.0 °C
+Model-834,,TOPCon,600,18.09,0.91,-0.431,46.5 °C
+Model-662,JA Solar,HJT,450,18.13,0.86,-0.442,44.6 °C
+Model-501,Canadian Solar,Mono-PERC,450,22.11,0.43,-0.44,42.7 °C
+Model-851,,Poly-PERC,550,19.51,1.12,,46.3 °C
+Model-432,,Mono-PERC,450,18.84,0.46,-0.39,42.6 °C
+Model-610,Longi,HJT,500,19.77,0.36,-0.42,42.8 °C
+Model-372,Canadian Solar,Mono-PERC,450,18.13,0.54,,43.1 °C
+Model-871,,Mono-PERC,450,19.56,0.84,,46.9 °C
+Model-878,Longi,HJT,450,18.2,0.87,,47.0 °C
+Model-549,,Mono-PERC,600,21.61,1.18,-0.435,45.8 °C
+Model-710,Longi,HJT,500,18.81,0.99,-0.369,44.6 °C
+Model-671,,HJT,650,22.32,0.8,-0.396,46.4 °C
+Model-886,,Bifacial,600,18.61,0.99,,47.1 °C
+Model-891,,Bifacial,450,21.73,0.67,-0.427,44.0 °C
+Model-935,JA Solar,Poly-PERC,650,20.32,0.9,,42.3 °C
+Model-430,Longi,HJT,600,18.16,0.45,-0.382,44.2 °C
+Model-390,,Mono-PERC,450,18.46,1.12,-0.396,46.3 °C
+Model-915,,Bifacial,600,20.28,0.39,-0.384,46.1 °C
+Model-511,,Poly-PERC,450,18.34,0.61,,43.4 °C
+Model-478,JA Solar,Poly-PERC,550,21.45,0.75,-0.382,42.4 °C
+Model-925,,TOPCon,550,20.39,0.48,-0.449,45.6 °C
+Model-544,,Mono-PERC,600,18.81,0.33,,44.3 °C
+Model-503,Trina,Poly-PERC,550,21.73,0.61,-0.445,45.3 °C
+Model-961,JA Solar,Poly-PERC,600,22.27,0.6,-0.353,47.0 °C
+Model-542,Canadian Solar,Poly-PERC,600,19.35,0.9,,44.1 °C
+Model-554,Canadian Solar,HJT,450,18.94,0.32,,45.6 °C
+Model-875,Canadian Solar,TOPCon,450,19.17,0.39,,47.6 °C
+Model-801,,Bifacial,600,21.79,0.96,,44.2 °C
+Model-106,JA Solar,Poly-PERC,600,21.88,0.9,-0.418,42.5 °C
+Model-103,Longi,Bifacial,600,22.97,0.69,,43.0 °C
+Model-657,JinkoSolar,Poly-PERC,650,21.54,0.34,,43.2 °C
+Model-731,Longi,HJT,650,20.11,1.01,-0.376,44.2 °C
+Model-781,Canadian Solar,Mono-PERC,600,20.71,0.62,-0.423,47.0 °C
+Model-160,Longi,Poly-PERC,450,19.79,0.72,,44.9 °C
+Model-188,,Poly-PERC,650,19.73,0.74,,46.9 °C
+Model-761,,HJT,450,22.83,0.72,,46.1 °C
+Model-214,Trina,Mono-PERC,600,21.38,0.43,,43.4 °C
+Model-257,JinkoSolar,HJT,500,20.27,0.98,,46.4 °C
+Model-999,Trina,Mono-PERC,450,20.33,0.76,-0.387,47.0 °C
+Model-202,,Mono-PERC,450,21.65,0.55,-0.392,47.7 °C
+Model-520,,TOPCon,650,18.05,0.76,-0.396,47.7 °C
+Model-546,Canadian Solar,Mono-PERC,600,22.44,1.12,,47.8 °C
+Model-386,JA Solar,Bifacial,500,22.41,0.42,,47.3 °C
+Model-844,,Mono-PERC,650,19.69,1.12,,42.9 °C
+Model-462,Canadian Solar,TOPCon,650,22.83,0.89,-0.419,45.7 °C
+Model-620,Canadian Solar,HJT,500,18.17,1.07,-0.394,47.6 °C
+Model-780,JA Solar,TOPCon,550,19.21,1.01,,43.1 °C
+Model-889,Canadian Solar,HJT,600,20.84,0.52,-0.351,48.0 °C
+Model-524,Canadian Solar,Mono-PERC,550,21.26,1.02,,45.5 °C
+Model-500,,HJT,450,18.38,0.5,,43.4 °C
+Model-723,Longi,TOPCon,650,22,0.58,,44.1 °C
+Model-858,JinkoSolar,HJT,600,22.27,0.33,-0.446,43.9 °C
+Model-846,,Mono-PERC,500,19.07,1.19,-0.436,45.4 °C
+Model-818,,HJT,550,22.61,0.82,-0.394,44.0 °C
+Model-458,Longi,HJT,450,22.15,1.18,,44.5 °C
+Model-453,Trina,Mono-PERC,450,19.46,0.78,-0.371,43.1 °C
+Model-683,JinkoSolar,HJT,650,18.64,1.2,-0.449,44.6 °C
+Model-585,JA Solar,Bifacial,450,23,0.4,-0.39,45.2 °C
+Model-227,,TOPCon,500,19.03,0.47,,43.0 °C
+Model-633,Trina,TOPCon,600,19.89,0.72,-0.41,47.9 °C
+Model-558,,Poly-PERC,650,20.85,0.44,-0.429,43.9 °C
+Model-335,,Mono-PERC,650,19.99,0.52,-0.393,47.4 °C
+Model-250,Longi,Poly-PERC,650,22.99,0.39,,46.6 °C
+Model-493,Longi,TOPCon,600,19.33,0.61,-0.374,42.3 °C
+Model-489,Trina,Bifacial,500,20.94,0.59,-0.371,45.6 °C
+Model-589,Longi,TOPCon,500,20.21,0.33,-0.357,45.7 °C
+Model-320,Trina,Bifacial,450,21.33,0.75,-0.365,44.5 °C
+Model-370,JA Solar,Mono-PERC,650,19.01,0.84,,46.3 °C
+Model-805,Canadian Solar,TOPCon,550,20.19,0.6,-0.389,44.1 °C
+Model-764,,Mono-PERC,550,20.13,0.85,-0.352,43.8 °C
+Model-809,,HJT,650,21.78,0.96,-0.387,42.8 °C
+Model-483,,Bifacial,600,22.35,0.71,,45.5 °C
+Model-343,Canadian Solar,HJT,650,20.86,0.6,-0.405,44.5 °C
+Model-329,JinkoSolar,Poly-PERC,600,22.18,1.2,-0.42,46.0 °C
+Model-702,Longi,Bifacial,550,21.05,0.68,-0.358,46.6 °C
+Model-596,JA Solar,Mono-PERC,500,21.85,0.75,-0.446,45.5 °C
+Model-243,Trina,Poly-PERC,600,20.16,0.54,,44.0 °C
+Model-788,JA Solar,Poly-PERC,550,20.73,0.57,,42.5 °C
+Model-425,Canadian Solar,TOPCon,650,22.17,0.69,-0.436,44.7 °C
+Model-727,Trina,Poly-PERC,450,19.37,0.54,-0.359,42.7 °C
+Model-126,Trina,Mono-PERC,450,19.35,0.78,-0.372,42.5 °C
+Model-499,,TOPCon,650,19.23,1.16,-0.374,47.3 °C
+Model-562,JinkoSolar,Poly-PERC,500,20.95,0.37,-0.445,45.2 °C
+Model-105,JinkoSolar,Bifacial,500,18.8,0.88,-0.354,42.7 °C
+Model-779,Canadian Solar,TOPCon,600,19.59,0.64,,45.9 °C
+Model-991,,TOPCon,500,21.83,0.32,,47.2 °C
+Model-388,JA Solar,Poly-PERC,550,21.86,0.76,-0.377,46.8 °C
+Model-135,,Bifacial,450,18.49,0.49,-0.382,47.4 °C
+Model-676,,TOPCon,650,19.21,0.56,-0.415,44.4 °C
+Model-775,Longi,Bifacial,600,19.23,0.7,,45.7 °C
+Model-272,Trina,Poly-PERC,450,18.8,0.44,-0.377,42.4 °C
+Model-786,,Mono-PERC,450,18.15,0.65,,46.2 °C
+Model-308,,TOPCon,500,18.9,0.7,,43.4 °C
+Model-955,,Bifacial,550,19.29,0.73,-0.351,44.5 °C
+Model-628,JinkoSolar,Bifacial,450,19.57,0.72,-0.422,44.5 °C
+Model-502,JA Solar,HJT,500,21.24,0.6,-0.431,42.5 °C
+Model-270,Longi,Bifacial,650,21.96,0.85,,43.6 °C
+Model-833,,Mono-PERC,500,18.42,0.84,-0.371,43.2 °C
+Model-199,Longi,HJT,500,20.07,0.66,,47.1 °C
+Model-505,Trina,Poly-PERC,500,18.24,0.63,,46.0 °C
+Model-928,JA Solar,Mono-PERC,600,21.77,1.01,,44.2 °C
+Model-866,,Bifacial,550,19.83,1.12,-0.384,47.5 °C
+Model-274,,Poly-PERC,550,19.59,0.54,-0.413,42.6 °C
+Model-296,Trina,Mono-PERC,450,20.17,0.49,,47.5 °C
+Model-230,Trina,Poly-PERC,500,19.21,0.77,-0.416,42.8 °C
+Model-537,Canadian Solar,TOPCon,600,18.51,0.65,-0.376,42.3 °C
+Model-778,JA Solar,TOPCon,600,22.32,0.51,,47.5 °C
+Model-215,,Bifacial,600,19.36,0.98,-0.361,47.9 °C
+Model-635,Longi,HJT,600,20.98,1.04,,44.6 °C
+Model-711,JA Solar,Bifacial,450,20.88,1.02,,43.6 °C
+Model-688,Trina,TOPCon,450,22.4,0.47,-0.385,42.2 °C
+Model-300,Canadian Solar,Bifacial,650,18.16,0.91,,42.0 °C
+Model-651,,Bifacial,650,22.03,1.07,-0.449,43.6 °C
+Model-445,,TOPCon,650,18.53,0.73,-0.424,45.3 °C
+Model-286,Longi,HJT,550,22.25,1.17,-0.408,47.6 °C
+Model-832,Canadian Solar,Mono-PERC,600,22.08,0.38,-0.391,44.4 °C
+Model-744,JinkoSolar,Bifacial,450,21.02,0.97,-0.416,46.5 °C
+Model-976,Trina,TOPCon,500,20.59,1,,43.4 °C
+Model-819,,Poly-PERC,650,19.09,0.67,,47.8 °C
+Model-654,,Poly-PERC,500,19.65,1.08,-0.36,46.7 °C
+Model-855,JinkoSolar,Poly-PERC,600,19.1,1.08,,43.7 °C
+Model-563,,HJT,500,21.37,0.73,-0.352,42.0 °C
+Model-127,Longi,Bifacial,650,22.81,0.59,,46.2 °C
+Model-539,,HJT,650,22.41,0.46,-0.367,47.1 °C
+Model-475,,Poly-PERC,550,19.5,0.9,-0.432,45.1 °C
+Model-737,,HJT,550,20.31,0.83,,42.9 °C
+Model-295,,TOPCon,600,18.1,0.49,-0.359,42.1 °C
+Model-314,Longi,TOPCon,500,21.36,0.42,-0.368,42.5 °C
+Model-468,,HJT,650,19.98,1.18,,47.6 °C
+Model-745,JA Solar,Mono-PERC,550,19.6,0.75,,43.9 °C
+Model-982,Longi,Mono-PERC,450,22.51,1.01,,45.9 °C
+Model-245,Canadian Solar,HJT,450,19.57,0.46,,44.2 °C
+Model-794,,Poly-PERC,650,19.37,0.78,-0.392,47.3 °C
+Model-213,Longi,Mono-PERC,650,21.13,0.32,,46.4 °C
+Model-461,,Poly-PERC,550,22.72,0.92,-0.374,47.4 °C
+Model-463,JA Solar,HJT,650,21.21,0.45,,43.2 °C
+Model-969,,HJT,600,20.38,0.82,-0.441,45.7 °C
+Model-526,Canadian Solar,TOPCon,650,21.69,0.9,-0.367,47.0 °C
+Model-154,JA Solar,TOPCon,450,21.62,0.31,-0.45,42.3 °C
+Model-811,Canadian Solar,Mono-PERC,650,18.62,0.56,-0.427,46.3 °C
+Model-196,,Poly-PERC,550,22.86,0.7,-0.368,45.6 °C
+Model-450,,Bifacial,600,22.02,0.41,-0.389,44.8 °C
+Model-123,Trina,Bifacial,450,18.16,0.93,-0.403,44.0 °C
+Model-862,,TOPCon,450,20.06,0.7,-0.439,44.5 °C
+Model-615,Trina,Bifacial,650,20.1,0.95,-0.428,44.3 °C
+Model-599,Longi,Mono-PERC,500,19.02,1.08,-0.382,47.7 °C
+Model-136,Longi,Poly-PERC,650,22.94,0.89,-0.425,45.5 °C
+Model-531,,Bifacial,500,22.27,0.55,-0.352,43.8 °C
+Model-273,Longi,TOPCon,450,22.43,0.83,,47.2 °C
+Model-667,,Bifacial,500,18.59,0.68,,47.9 °C
+Model-498,Canadian Solar,Mono-PERC,450,18.63,0.35,-0.354,44.8 °C
+Model-239,,Bifacial,650,22.77,0.62,-0.419,45.0 °C
+Model-137,Trina,Bifacial,600,22.21,1.05,-0.391,43.5 °C
+Model-874,JA Solar,Bifacial,450,20.38,0.67,-0.405,44.6 °C
+Model-627,Canadian Solar,HJT,600,22.27,1.19,-0.397,42.9 °C
+Model-339,Canadian Solar,Bifacial,550,21.57,1.08,,43.8 °C
+Model-741,,Mono-PERC,500,20.92,0.64,-0.35,46.8 °C
+Model-686,Trina,Mono-PERC,450,21.76,1.08,-0.432,45.1 °C
+Model-714,JinkoSolar,Mono-PERC,550,21,0.82,-0.381,44.1 °C
+Model-768,Longi,Poly-PERC,450,22.98,0.46,-0.43,42.6 °C
+Model-226,JA Solar,Bifacial,500,22.68,1.14,-0.368,43.5 °C
+Model-826,Longi,HJT,600,22.37,0.93,-0.449,47.6 °C

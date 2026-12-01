@@ -1,0 +1,50 @@
+ReportNum,FacilityTag,reporting_year,QUARTER,report_status,SUBMITTED_DATE,water_usage_liters,carbon_footprint_tons,WASTE_RECYCLED_KG,land_impact_notes,WILDLIFE_INCIDENTS,community_summary,REPORT_AUTHOR,verified_by,ENTRY_TIMESTAMP
+ER-23Q1-SP9227,SP9227,2023,Q1,Approved,2023-04-12,"510,234 Liters",5.3 tons CO2e,155.8 kg,No significant impact noted.,0,Hosted community open house.,Emily White,EcoVerify Inc,2023-04-12 14:00:00
+ER-23Q2-SP9227,SP9227,2023,Q2,Approved,2023-07-15,495876,5.1,149.2,Minor erosion controlled with new silt fencing.,0,Sponsored local science fair.,Emily White,EcoVerify Inc,2023-07-15 11:30:00
+ER-23Q3-SP9227,SP9227,2023,Q3,Approved,2023-10-14,"505,345 Liters",5.2 tons CO2e,151.0 kg,All parameters within compliance.,1,"Bird nesting observed, deterrents installed.",Emily White,EcoVerify Inc,2023-10-14 09:00:00
+ER-23Q4-SP9227,SP9227,2023,Q4,Approved,2024-01-16,489456,5.0,145.5,Winter ground cover stable.,0,Donation to local park fund.,Emily White,EcoVerify Inc,2024-01-16 13:15:00
+ER-24Q1-SP9227,SP9227,2024,Q1,Submitted,2024-04-15,"512,458 Liters",5.4 tons CO2e,158.3 kg,"Routine quarterly check, no new issues.",0,Participated in town hall meeting.,Emily White,EcoVerify Inc,2024-04-15 14:05:00
+ER-23Q3-SP6740,SP6740,2023,Q3,Approved,2023-10-18,850112,8.9,250.7,Initial vegetation seeding successful.,2,"Two deer sightings near perimeter, no incidents.",John Green,EcoSure LLC,2023-10-18 10:20:00
+ER-23Q4-SP6740,SP6740,2023,Q4,Approved,2024-01-19,"835,987 Liters",8.5 tons CO2e,245.1 kg,Post-construction soil settlement monitored.,1,"Coyote sighting on camera, fence integrity confirmed.",John Green,EcoSure LLC,2024-01-19 11:00:00
+ER-24Q1-SP6740,SP6740,2024,Q1,Submitted,2024-04-20,855432,9.1,255.4,No new environmental concerns identified.,0,Educational tour for local high school.,John Green,EcoSure LLC,2024-04-20 10:15:00
+ER-23Q1-SP7738,SP7738,2023,Q1,Approved,2023-04-14,"785,432 Liters",8.2 tons CO2e,230.1 kg,Water runoff channels cleared of debris.,0,No community engagement this quarter.,Sam Johnson,GreenLeaf Consulting,2023-04-14 15:00:00
+ER-23Q2-SP7738,SP7738,2023,Q2,Approved,2023-07-17,799123,8.4,235.6,Monitored endangered plant species area.,0,Meeting with local environmental group.,Sam Johnson,GreenLeaf Consulting,2023-07-17 12:45:00
+ER-23Q3-SP7738,SP7738,2023,Q3,Approved,2023-10-16,"778,901 Liters",8.1 tons CO2e,228.9 kg,No issues to report.,1,"Small mammal burrow found, relocated by specialist.",Sam Johnson,GreenLeaf Consulting,2023-10-16 11:30:00
+ER-23Q4-SP7738,SP7738,2023,Q4,Approved,2024-01-18,765432,7.9,225.0,Winter preparations completed for erosion control.,0,Holiday charity drive contribution.,Sam Johnson,GreenLeaf Consulting,2024-01-18 14:00:00
+ER-24Q1-SP7738,SP7738,2024,Q1,Draft,,790123,8.3,233.7,,0,,Sam Johnson,,2024-04-10 09:10:00
+ER-23Q2-SP8899,SP8899,2023,Q2,Approved,2023-07-20,"350,123 Liters",3.6 tons CO2e,105.4 kg,Compliance with local water usage ordinances verified.,0,Informational flyers distributed to neighbors.,Maria Garcia,EcoSure LLC,2023-07-20 10:00:00
+ER-23Q3-SP8899,SP8899,2023,Q3,Approved,2023-10-19,345678,3.5,103.2,Routine inspection confirmed no new issues.,0,No community engagement this quarter.,Maria Garcia,EcoSure LLC,2023-10-19 13:00:00
+ER-23Q4-SP8899,SP8899,2023,Q4,Submitted,2024-01-22,"340,987 Liters",3.4 tons CO2e,101.5 kg,Winterization of drainage complete.,1,"Gopher activity noted near fence line, no damage.",Maria Garcia,EcoSure LLC,2024-01-22 14:15:00
+ER-24Q1-SP8899,SP8899,2024,Q1,Submitted,2024-04-22,352345,3.7,106.8,Spring growth management plan initiated.,0,Public access trail maintenance contribution.,Maria Garcia,EcoSure LLC,2024-04-22 15:00:00
+ER-23Q3-SP1402,SP1402,2023,Q3,Approved,2023-10-20,"650,432 Liters",6.8 tons CO2e,195.1 kg,No issues to report.,0,No community engagement this quarter.,John Green,EcoSure LLC,2023-10-20 11:00:00
+ER-23Q4-SP1402,SP1402,2023,Q4,Approved,2024-01-23,640876,6.6,190.4,No issues to report.,0,No community engagement this quarter.,John Green,EcoSure LLC,2024-01-23 10:30:00
+ER-24Q1-SP1402,SP1402,2024,Q1,Submitted,2024-04-23,"655,123 Liters",6.9 tons CO2e,198.2 kg,Minor weed growth observed.,0,No community engagement this quarter.,John Green,EcoSure LLC,2024-04-23 12:00:00
+ER-23Q4-SP9934,SP9934,2023,Q4,Approved,2024-01-24,950123,9.8,285.3,Completed annual pollinator-friendly seeding.,1,Beehives installed by local beekeeper.,Emily White,EcoVerify Inc,2024-01-24 13:45:00
+ER-24Q1-SP9934,SP9934,2024,Q1,Submitted,2024-04-24,"960,432 Liters",9.9 tons CO2e,288.1 kg,Monitoring new beehive activity.,0,Presentation at local sustainability conference.,Emily White,EcoVerify Inc,2024-04-24 14:20:00
+ER-22Q4-SP8083,SP8083,2022,Q4,Approved,2023-01-20,250432,2.6,75.1,No issues to report.,0,No community engagement this quarter.,Sam Johnson,GreenLeaf Consulting,2023-01-20 09:30:00
+ER-23Q1-SP8083,SP8083,2023,Q1,Approved,2023-04-18,"255,876 Liters",2.7 tons CO2e,78.2 kg,No issues to report.,0,No community engagement this quarter.,Sam Johnson,GreenLeaf Consulting,2023-04-18 10:15:00
+ER-23Q2-SP8083,SP8083,2023,Q2,Submitted,2023-07-19,249876,2.5,74.3,No issues to report.,0,No community engagement this quarter.,Sam Johnson,GreenLeaf Consulting,2023-07-19 11:00:00
+ER-23Q3-SP8083,SP8083,2023,Q3,Submitted,2023-10-23,"253,456 Liters",2.6 tons CO2e,76.5 kg,No issues to report.,0,No community engagement this quarter.,Sam Johnson,GreenLeaf Consulting,2023-10-23 14:00:00
+ER-23Q4-SP8083,SP8083,2023,Q4,Submitted,2024-01-25,248765,2.4,73.9,No issues to report.,0,No community engagement this quarter.,Sam Johnson,GreenLeaf Consulting,2024-01-25 15:30:00
+ER-24Q1-SP8083,SP8083,2024,Q1,Draft,,254321,2.7,77.0,,0,,Sam Johnson,,2024-04-11 10:00:00
+ER-23Q1-SP3203,SP3203,2023,Q1,Approved,2023-04-19,"450,123 Liters",4.7 tons CO2e,135.2 kg,No issues to report.,0,No community engagement this quarter.,Maria Garcia,EcoSure LLC,2023-04-19 11:45:00
+ER-23Q2-SP3203,SP3203,2023,Q2,Approved,2023-07-21,455876,4.8,138.1,No issues to report.,0,No community engagement this quarter.,Maria Garcia,EcoSure LLC,2023-07-21 12:30:00
+ER-23Q3-SP3203,SP3203,2023,Q3,Approved,2023-10-24,"448,901 Liters",4.6 tons CO2e,133.5 kg,No issues to report.,1,Fox den observed near eastern fence.,Maria Garcia,EcoSure LLC,2023-10-24 13:15:00
+ER-23Q4-SP3203,SP3203,2023,Q4,Submitted,2024-01-26,445432,4.5,131.0,No issues to report.,0,No community engagement this quarter.,Maria Garcia,EcoSure LLC,2024-01-26 14:45:00
+ER-24Q1-SP3203,SP3203,2024,Q1,Submitted,2024-04-25,"452,345 Liters",4.8 tons CO2e,137.8 kg,No issues to report.,0,No community engagement this quarter.,Maria Garcia,EcoSure LLC,2024-04-25 15:30:00
+ER-23Q2-SP6863,SP6863,2023,Q2,Approved,2023-07-22,580123,6.1,175.4,No issues to report.,0,No community engagement this quarter.,John Green,EcoSure LLC,2023-07-22 09:00:00
+ER-23Q3-SP6863,SP6863,2023,Q3,Approved,2023-10-25,"575,678 Liters",6.0 tons CO2e,172.3 kg,No issues to report.,0,No community engagement this quarter.,John Green,EcoSure LLC,2023-10-25 10:10:00
+ER-23Q4-SP6863,SP6863,2023,Q4,Approved,2024-01-29,570987,5.9,170.1,No issues to report.,0,No community engagement this quarter.,John Green,EcoSure LLC,2024-01-29 11:20:00
+ER-24Q1-SP6863,SP6863,2024,Q1,Submitted,2024-04-26,"582,345 Liters",6.2 tons CO2e,177.8 kg,No issues to report.,0,No community engagement this quarter.,John Green,EcoSure LLC,2024-04-26 12:30:00
+ER-23Q3-SP2045,SP2045,2023,Q3,Approved,2023-10-26,180432,1.9,55.1,No issues to report.,0,No community engagement this quarter.,Emily White,EcoVerify Inc,2023-10-26 13:40:00
+ER-23Q4-SP2045,SP2045,2023,Q4,Submitted,2024-01-30,"178,876 Liters",1.8 tons CO2e,53.2 kg,No issues to report.,0,No community engagement this quarter.,Emily White,EcoVerify Inc,2024-01-30 14:50:00
+ER-24Q1-SP2045,SP2045,2024,Q1,Submitted,2024-04-29,182123,2.0,56.4,No issues to report.,0,No community engagement this quarter.,Emily White,EcoVerify Inc,2024-04-29 15:00:00
+ER-22Q3-SP7429,SP7429,2022,Q3,Approved,2022-10-14,"750,123 Liters",7.8 tons CO2e,225.4 kg,No issues to report.,0,No community engagement this quarter.,Sam Johnson,GreenLeaf Consulting,2022-10-14 09:00:00
+ER-22Q4-SP7429,SP7429,2022,Q4,Approved,2023-01-13,745678,7.6,222.1,No issues to report.,1,Raptor perch installed on transmission pole.,Sam Johnson,GreenLeaf Consulting,2023-01-13 10:00:00
+ER-23Q1-SP7429,SP7429,2023,Q1,Approved,2023-04-13,"755,876 Liters",7.9 tons CO2e,228.2 kg,No issues to report.,0,No community engagement this quarter.,Sam Johnson,GreenLeaf Consulting,2023-04-13 11:00:00
+ER-23Q2-SP7429,SP7429,2023,Q2,Approved,2023-07-13,749876,7.7,224.3,No issues to report.,0,No community engagement this quarter.,Sam Johnson,GreenLeaf Consulting,2023-07-13 12:00:00
+ER-23Q3-SP7429,SP7429,2023,Q3,Approved,2023-10-13,"753,456 Liters",7.8 tons CO2e,226.5 kg,No issues to report.,0,No community engagement this quarter.,Sam Johnson,GreenLeaf Consulting,2023-10-13 13:00:00
+ER-23Q4-SP7429,SP7429,2023,Q4,Submitted,2024-01-12,748765,7.5,223.9,No issues to report.,0,No community engagement this quarter.,Sam Johnson,GreenLeaf Consulting,2024-01-12 14:00:00
+ER-24Q1-SP7429,SP7429,2024,Q1,Submitted,2024-04-12,"754,321 Liters",7.9 tons CO2e,227.0 kg,No issues to report.,0,No community engagement this quarter.,Sam Johnson,GreenLeaf Consulting,2024-04-12 15:00:00
+ER-24Q1-SP5605,SP5605,2024,Q1,Draft,,480123,5.1,145.7,,0,,Maria Garcia,,2024-04-11 11:00:00
+ER-24Q1-SP1639,SP1639,2024,Q1,Draft,,150123,1.6,45.2,,0,,John Green,,2024-04-12 11:30:00

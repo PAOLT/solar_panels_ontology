@@ -1,0 +1,65 @@
+WorkOrderLink,ProcedureLink,executionStatus,NOTES
+WO-1002,PROC-02,Completed,Completed with no issues noted.
+WO-1004,PROC-07,Completed,Site perimeter is clear.
+WO-1004,PROC-24,Completed,Herbicide applied according to safety guidelines.
+WO-1010,PROC-20,Completed,Repaired small hole in north fence.
+WO-1013,PROC-02,Skipped,Work order is still Open. Not yet executed.
+WO-1016,PROC-09,Completed,All extinguishers passed inspection.
+WO-1017,PROC-21,Completed,Firmware updated to latest stable version on all inverters.
+WO-1020,PROC-19,In Progress,Awaiting scheduled outage to perform test.
+WO-1023,PROC-43,Completed,Replaced three faded warning signs.
+WO-1026,PROC-13,Open,Scheduled for January next year.
+WO-1029,PROC-24,Completed,Applied herbicide around sensitive equipment areas.
+WO-1032,PROC-08,Completed,Scan data uploaded to server. One minor anomaly found.
+WO-1034,PROC-32,Completed,All camera lenses are clean and clear.
+WO-1037,PROC-10,Open,Scheduled for next month.
+WO-1040,PROC-05,Completed,All E-stop buttons passed functional test.
+WO-1042,PROC-06,In Progress,Currently executing torque checks on Block A.
+WO-1044,PROC-15,Completed,Pyranometer and anemometer cleaned and calibrated.
+WO-1046,PROC-25,Completed,Restocked bandages and eyewash solution.
+WO-1049,PROC-01,Skipped,WO created in error.
+WO-1052,PROC-49,Completed,BESS health check passed.
+WO-1054,PROC-37,Completed,Bait stations refilled.
+WO-1057,PROC-40,Completed,No new nests found. Deterrents are effective.
+WO-1060,PROC-28,In Progress,Awaiting nighttime for EL testing.
+WO-1062,PROC-36,Closed,All roads inspected minor pothole noted for future repair.
+WO-1064,PROC-41,Completed,Spill kits are fully stocked and accessible.
+WO-1067,PROC-14,Completed,Two pairs of HV gloves were found to be expired and were replaced.
+WO-1070,PROC-05,Failed,E-stop #7 failed to disengage the main contactor. New WO created to repair.
+WO-1072,PROC-40,Completed,All air filters replaced on schedule.
+WO-1075,PROC-18,Completed,Soiling sensors cleaned.
+WO-1078,PROC-22,Open,Scheduled for next quarter.
+WO-1002,PROC-04,Completed,All combiner box terminals torqued to spec.
+WO-1004,PROC-29,Completed,Drainage channels cleared of summer growth.
+WO-1010,PROC-32,Completed,Cleaned all security cameras.
+WO-1016,PROC-25,Completed,First aid kits checked.
+WO-1017,PROC-30,Completed,SCADA system health check passed.
+WO-1023,PROC-20,Completed,Fence inspection complete.
+WO-1029,PROC-07,Skipped,Vegetation was minimal
+WO-1032,PROC-04,Completed,Performed thermal scan in conjunction with visual inspection.
+WO-1034,PROC-15,Completed,Weather station sensors are clean.
+WO-1040,PROC-09,Completed,Fire extinguishers checked.
+WO-1042,PROC-38,In Progress,Testing tracker motors.
+WO-1044,PROC-31,Completed,Junction box inspection showed no issues.
+WO-1046,PROC-41,Completed,Spill kits checked.
+WO-1052,PROC-33,Completed,Megger test passed on all strings.
+WO-1054,PROC-07,Completed,Vegetation trimmed.
+WO-1057,PROC-29,Completed,Drainage cleared.
+WO-1064,PROC-09,Completed,Fire extinguishers checked.
+WO-1072,PROC-02,Completed,Panel cleaning complete.
+WO-1002,PROC-06,Completed,Torque values within spec.
+WO-1004,PROC-47,Skipped,Robotic cleaner down for maintenance. Manual cleaning performed instead.
+WO-1010,PROC-43,Completed,All signage checked.
+WO-1016,PROC-41,Completed,Spill kits are ready.
+WO-1017,PROC-45,Completed,DAS rebooted successfully.
+WO-1023,PROC-36,Completed,Access roads are clear.
+WO-1029,PROC-29,Completed,Culverts cleared.
+WO-1032,PROC-10,Completed,IV curve data collected for 5% of strings.
+WO-1034,PROC-48,Completed,Wind sensor calibrated.
+WO-1040,PROC-25,Completed,First aid kits are stocked.
+WO-1042,PROC-34,In Progress,Anti-theft bolt check underway.
+WO-1046,PROC-09,Completed,Extinguishers are good.
+WO-1052,PROC-35,Completed,Contractor performed MV switchgear maintenance.
+WO-1057,PROC-07,Completed,Vegetation managed.
+WO-1062,PROC-20,Completed,Fence is secure.
+WO-1072,PROC-47,Completed,Robotic cleaning successful.

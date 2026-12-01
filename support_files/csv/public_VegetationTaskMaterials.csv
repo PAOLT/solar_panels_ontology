@@ -1,0 +1,760 @@
+material_usage_id,veg_log_ref,material_name,quantity_used,unit_of_measure,cost_per_unit_usd,total_cost_usd,batch_number,safety_sds_ref,application_method,supplier_vendor,usage_timestamp,environmental_impact_rating,waste_generated_kg,applicator_license_id,target_pest_plant,dilution_ratio,inventory_deducted
+VMU-AB066841,VEG-8870FC1E,Roundup Pro,20.85,Gallons,11.24,257.47,hD89kd,SDS--worker,Install,ChemDirect,2025-08-20 23:27:45.422707,Medium,0.32,,,,t
+VMU-24835627,VEG-DAF2CE83,Replacement Trimmer Line,19.49,Gallons,10.78,230.77,,SDS--candidate,Backpack,Local Hardware,2025-06-15 02:42:44.971225,High,0.55,os95Pv,General Grass,,t
+VMU-5DA6C769,VEG-B51ACCF1,Roundup Pro,14.46,Kg,18.94,406.74,Ei99wl,SDS--I,Install,ChemDirect,2026-01-01 10:10:13.882802,Low,0.53,,,1:100,t
+VMU-7F3DEFE9,VEG-AE813816,Replacement Trimmer Line,23.18,Kg,13.83,239.77,Rm36mY,SDS--behind,Pour,AgSupply Co,2025-07-11 09:06:59.682,Medium,0.42,jF85zR,,Pre-mixed,t
+VMU-10D05AE0,VEG-FCE468AD,Mulch,11.21,Gallons,8.9,302.19,,SDS--third,Backpack,ChemDirect,2025-04-17 14:06:09.645738,High,0.57,,Thistle,Pre-mixed,t
+VMU-BC9134D5,VEG-9BBF6B4A,Mulch,20.49,Rolls,17.62,374.52,,SDS--meet,,AgSupply Co,2025-08-17 16:29:58.433173,High,0.67,,,,t
+VMU-1F73DBD0,VEG-84E403F2,Diesel Fuel,14.48,Liters,15.68,51.93,,SDS--song,Spray Boom,Local Hardware,2025-09-18 17:58:34.366731,High,0.48,,,,t
+VMU-CD9656CD,VEG-50A43A96,Mulch,21.22,Kg,6.43,419.02,,SDS--behavior,Backpack,Local Hardware,2025-03-27 03:40:28.721518,Medium,0.53,IF33rT,,,t
+VMU-46755AED,VEG-37A7E39A,Replacement Trimmer Line,12.98,Kg,14.71,333.57,Ha76fT,SDS--their,,Local Hardware,2025-06-01 06:23:11.684741,Medium,0.5,,General Grass,1:100,t
+VMU-9B5FD4D7,VEG-8D3EF38F,Replacement Trimmer Line,11.91,Rolls,12.85,235,ez30EQ,SDS--wide,Backpack,Local Hardware,2025-02-21 18:05:13.884319,Low,0.5,,,1:50,t
+VMU-710D6B12,VEG-E6AF9F71,Roundup Pro,14.27,Kg,13.7,417.84,fS39vh,SDS--increase,Pour,Local Hardware,2025-04-05 00:06:54.901541,Medium,0.43,,,,t
+VMU-3CB27413,VEG-14CFF8EB,Diesel Fuel,14.59,Rolls,17.4,264.81,TW79Dm,SDS--water,,Local Hardware,2025-04-06 00:24:31.974463,Low,0.55,XR98qo,,,t
+VMU-6F8F0985,VEG-0675B337,Mulch,28.24,Gallons,14.05,338.39,,SDS--tough,Install,Local Hardware,2025-04-02 21:23:07.194382,Low,0.53,,,,t
+VMU-DA795216,VEG-5E5E1297,Diesel Fuel,17.8,Gallons,14.2,416.21,,SDS--high,,Local Hardware,2025-07-03 22:44:55.025986,Low,0.43,,Thistle,,t
+VMU-CCC0CB91,VEG-780626C4,Mulch,23.4,Kg,16.77,261,,SDS--suddenly,Spray Boom,AgSupply Co,2026-01-02 06:39:43.944754,High,0.32,,,,t
+VMU-99D98AC4,VEG-070A969A,Replacement Trimmer Line,24.54,Gallons,21.5,240.93,,SDS--including,Spray Boom,Local Hardware,2025-08-03 22:02:12.62848,Low,0.48,,General Grass,,t
+VMU-85FF34BA,VEG-65408669,Roundup Pro,16.83,Liters,18.83,370.92,sl12Fp,SDS--cell,Spray Boom,Local Hardware,2025-10-13 14:42:19.588856,High,0.52,,Kudzu,,t
+VMU-457CB6DB,VEG-F6370B2F,Mulch,27.89,Kg,13.39,298.83,,SDS--others,Pour,Local Hardware,2025-09-12 11:28:38.264692,Medium,0.41,,,,t
+VMU-218AF9FC,VEG-6F282790,Replacement Trimmer Line,16.04,Kg,14.82,391.56,uz84io,SDS--thank,Pour,AgSupply Co,2025-04-15 13:12:31.746908,Medium,0.58,,Thistle,,t
+VMU-2DE27DC8,VEG-3DC1672A,Diesel Fuel,19.87,Gallons,15.99,264.05,Ae49fq,SDS--start,Pour,AgSupply Co,2025-05-18 13:34:32.742158,Low,0.31,bL58Og,Thistle,1:100,t
+VMU-E0D3967A,VEG-FDD54172,Mulch,23.56,Rolls,8.76,130.13,,SDS--pattern,Pour,ChemDirect,2025-11-02 01:46:01.136459,Medium,0.72,ke53mX,,,t
+VMU-DA5F578E,VEG-F7988F0D,Mulch,21.31,Kg,17.36,244.45,Ws48sR,SDS--responsibility,Backpack,ChemDirect,2025-02-25 03:12:03.93366,Medium,0.43,VW75eK,Kudzu,,t
+VMU-507FDF03,VEG-9A8C8D0B,Diesel Fuel,19.27,Liters,17.47,415.2,,SDS--worry,Pour,AgSupply Co,2025-07-26 14:14:01.42348,Low,0.53,,,,t
+VMU-4987BB0A,VEG-39C6F9AA,Diesel Fuel,26.78,Gallons,10.91,455.08,,SDS--spring,Pour,AgSupply Co,2025-06-01 03:38:17.364851,Low,0.54,,Thistle,,t
+VMU-B781D3F1,VEG-355A6639,Roundup Pro,20.98,Rolls,3.82,450.54,,SDS--industry,,ChemDirect,2025-12-13 04:06:35.619977,Low,0.44,,Thistle,Pre-mixed,t
+VMU-274810B0,VEG-EC93F0FA,Mulch,14.69,Kg,22.55,400.26,Pw40RA,SDS--really,Install,ChemDirect,2025-04-07 04:27:09.876358,Medium,0.57,,,,t
+VMU-76C62C90,VEG-B2A2AC46,Mulch,18.96,Liters,11.17,37.33,YO10UN,SDS--be,Install,ChemDirect,2025-08-03 17:38:44.346871,High,0.51,,Kudzu,,t
+VMU-85C3FF05,VEG-A93D94C9,Roundup Pro,16.66,Gallons,15.96,360.35,Uk27sz,SDS--example,Install,Local Hardware,2025-11-08 07:42:16.359081,High,0.49,,,,t
+VMU-52DF4CEB,VEG-87E0859F,Replacement Trimmer Line,16.24,Rolls,27.93,138.31,wG66cW,SDS--simple,,AgSupply Co,2025-03-13 21:22:20.155608,High,0.66,,Thistle,,t
+VMU-750C2196,VEG-9F457135,Mulch,23.7,Liters,18.82,156.53,xo94JC,SDS--realize,Spray Boom,ChemDirect,2025-04-15 17:22:58.191139,Low,0.44,,General Grass,,t
+VMU-805F69AA,VEG-061E7220,Replacement Trimmer Line,19.23,Gallons,23.35,347.5,MQ55fk,SDS--certain,Spray Boom,ChemDirect,2025-12-21 20:31:27.975771,Low,0.48,iN91vT,,Pre-mixed,t
+VMU-1E3299D3,VEG-79DE1EFA,Diesel Fuel,21.69,Kg,16.71,308.75,YP67Ij,SDS--image,Pour,ChemDirect,2025-05-11 23:11:39.663366,Medium,0.52,Uo60Pr,Thistle,Pre-mixed,t
+VMU-ECD09869,VEG-8DC1EB57,Replacement Trimmer Line,21.3,Kg,14.63,188.64,,SDS--support,Spray Boom,Local Hardware,2025-08-30 12:38:53.119717,Low,0.32,,Kudzu,,t
+VMU-AA0C2C0D,VEG-F8389A31,Replacement Trimmer Line,21.82,Rolls,10.16,430.57,SQ43mP,SDS--guess,Backpack,ChemDirect,2025-01-29 16:24:24.332129,High,0.49,,General Grass,,t
+VMU-4CACD450,VEG-5EB1F257,Roundup Pro,24.18,Liters,14.03,224.63,fs59pI,SDS--not,Spray Boom,ChemDirect,2025-12-16 23:59:54.359251,Medium,0.55,sy69yJ,Thistle,,t
+VMU-684A1ACB,VEG-0675B337,Mulch,16.62,Gallons,15.53,385.08,cH18GT,SDS--despite,,AgSupply Co,2025-02-01 15:49:20.551548,Low,0.59,,,1:100,t
+VMU-1830026C,VEG-91894400,Replacement Trimmer Line,11.75,Gallons,17.01,301.6,,SDS--claim,Pour,Local Hardware,2025-11-10 01:41:03.063633,Low,0.48,,,1:50,t
+VMU-CC8C7A49,VEG-06A089BD,Diesel Fuel,19.03,Liters,22.71,371.62,,SDS--southern,Install,ChemDirect,2025-01-11 07:04:18.565477,High,0.58,,,Pre-mixed,t
+VMU-725E3D4E,VEG-E89D2FDD,Roundup Pro,22.61,Gallons,10.54,233.8,rA94Uj,SDS--pass,,ChemDirect,2025-10-31 02:02:04.201342,High,0.53,qq51Ms,,,t
+VMU-9C8CA849,VEG-FC9C25B8,Diesel Fuel,13.29,Liters,10.39,249.23,,SDS--study,,ChemDirect,2025-03-03 09:56:07.21867,High,0.6,,,1:50,t
+VMU-92F4645D,VEG-B93A4F74,Roundup Pro,11.83,Liters,22.57,288.89,,SDS--attention,Backpack,Local Hardware,2025-04-26 01:01:57.879087,High,0.52,FC97hj,,1:50,t
+VMU-294C3A8E,VEG-91894400,Roundup Pro,14.59,Liters,19.8,511.24,,SDS--adult,Backpack,AgSupply Co,2025-07-27 00:50:56.090635,Medium,0.56,,General Grass,,t
+VMU-272B4038,VEG-B4ACC97A,Roundup Pro,22.42,Rolls,10.15,200.97,uB73hu,SDS--accept,,Local Hardware,2025-01-20 19:53:03.53618,Medium,0.51,,General Grass,,t
+VMU-5C9BE981,VEG-E341D57D,Roundup Pro,21.16,Kg,15.71,275.7,nb34mQ,SDS--black,Spray Boom,Local Hardware,2025-02-21 15:34:31.701885,Medium,0.55,fn26yZ,Thistle,,t
+VMU-3064E36C,VEG-8AC9914E,Replacement Trimmer Line,25.01,Rolls,19.18,502.55,Qv39MQ,SDS--assume,Pour,ChemDirect,2025-08-28 20:14:08.815774,High,0.42,,Thistle,,t
+VMU-C5A00851,VEG-5AAA9FEB,Mulch,14.16,Kg,14.85,481.3,,SDS--scientist,Spray Boom,ChemDirect,2025-10-09 14:35:56.087162,Medium,0.56,,,,t
+VMU-846AF4D4,VEG-8E241062,Roundup Pro,17.75,Rolls,28.33,487.52,Sn72Ex,SDS--policy,,AgSupply Co,2025-05-29 17:41:35.451023,High,0.48,,,,t
+VMU-01D07D6E,VEG-9267803E,Replacement Trimmer Line,17,Kg,26.02,409.45,,SDS--become,Install,Local Hardware,2025-04-12 07:33:59.050652,High,0.43,,,,t
+VMU-B96ACD0D,VEG-8E837468,Roundup Pro,26.31,Rolls,14.61,113.96,Vi77cV,SDS--stage,Install,AgSupply Co,2025-05-16 14:59:02.174356,Medium,0.52,,General Grass,,t
+VMU-4E215105,VEG-3F85E61D,Roundup Pro,28.44,Rolls,8.53,265.83,,SDS--loss,Pour,Local Hardware,2025-03-31 05:36:55.997311,High,0.54,,,,t
+VMU-28B14952,VEG-973690D5,Replacement Trimmer Line,16.23,Rolls,10.45,408.88,SR64eD,SDS--quickly,,Local Hardware,2025-06-29 07:34:33.251848,Medium,0.5,,Thistle,,t
+VMU-36349D2A,VEG-F868364B,Replacement Trimmer Line,21.99,Liters,20.21,212.24,DA76tc,SDS--some,Spray Boom,Local Hardware,2025-10-28 01:28:47.756188,High,0.66,,Thistle,1:50,t
+VMU-FF1DFA51,VEG-F27591CB,Mulch,21.74,Gallons,12.23,366.43,,SDS--half,,Local Hardware,2025-04-22 14:09:05.323606,Medium,0.38,ll12eH,,,t
+VMU-F9F050C5,VEG-18C1BAF0,Replacement Trimmer Line,18.84,Kg,13.27,400.28,,SDS--by,Spray Boom,Local Hardware,2025-11-18 03:52:48.759484,Low,0.4,,Kudzu,1:100,t
+VMU-57AFA442,VEG-F39FB590,Mulch,26.25,Kg,7.15,217.09,,SDS--story,,Local Hardware,2025-07-18 13:56:51.887461,High,0.34,tl67Uv,Kudzu,,t
+VMU-72723026,VEG-DF06A58E,Replacement Trimmer Line,25.17,Kg,20.86,347.24,xJ09xH,SDS--traditional,Install,Local Hardware,2025-08-03 00:17:44.677516,High,0.54,,Kudzu,,t
+VMU-33A564AB,VEG-F441DB0E,Replacement Trimmer Line,26.02,Rolls,19.48,344.32,jR37Vh,SDS--seven,,AgSupply Co,2025-04-05 19:41:47.151498,Medium,0.7,,,,t
+VMU-19803184,VEG-14B4E6D1,Roundup Pro,18.78,Rolls,11.58,410.32,dO91ot,SDS--word,Spray Boom,Local Hardware,2025-09-03 10:07:36.910192,High,0.58,,,1:100,t
+VMU-2D5E1980,VEG-24B6B063,Mulch,21.65,Kg,21.43,267.01,nb92Rp,SDS--manage,Install,ChemDirect,2025-09-04 15:15:36.164857,Low,0.64,,,1:50,t
+VMU-F8701018,VEG-14E3C7E3,Replacement Trimmer Line,12.25,Rolls,19.07,225.75,cr95dj,SDS--none,Pour,Local Hardware,2025-06-21 02:38:58.026348,High,0.42,,Thistle,Pre-mixed,t
+VMU-66E8C2CC,VEG-7B80A235,Roundup Pro,4.05,Rolls,21.98,266.4,hT02uA,SDS--develop,Backpack,ChemDirect,2025-10-21 22:11:55.326239,Low,0.59,Qj43cD,General Grass,,t
+VMU-CDA7B02A,VEG-20E90235,Roundup Pro,20.42,Kg,9.78,121.03,,SDS--sit,Spray Boom,ChemDirect,2025-01-08 07:20:15.330941,Low,0.54,,Thistle,1:100,t
+VMU-BFFC0932,VEG-83415256,Roundup Pro,11.34,Rolls,18.41,493.1,Ad18SW,SDS--themselves,Install,Local Hardware,2025-12-07 02:00:26.103402,Medium,0.35,,Thistle,Pre-mixed,t
+VMU-7FE1BEC0,VEG-629F8823,Replacement Trimmer Line,22.64,Gallons,16.72,290.72,qk25yw,SDS--lead,,AgSupply Co,2025-02-28 16:50:20.569272,Medium,0.49,,Kudzu,,t
+VMU-B4BFBFFD,VEG-5B2ADE6A,Mulch,19.38,Rolls,7.64,365.85,,SDS--child,Backpack,Local Hardware,2025-09-17 00:00:45.614376,Medium,0.5,,,1:100,t
+VMU-9BC613B4,VEG-46EA0290,Replacement Trimmer Line,18.37,Rolls,18.63,277.86,Xz20dh,SDS--one,Install,AgSupply Co,2025-06-18 08:21:49.430393,High,0.48,kS55Vi,Kudzu,,t
+VMU-BB5E9518,VEG-9A8C8D0B,Replacement Trimmer Line,25.19,Rolls,7.73,365.74,,SDS--cell,Install,ChemDirect,2026-01-03 19:05:28.226864,Medium,0.53,gM75jD,,,t
+VMU-AC16C3E3,VEG-9139FB1E,Replacement Trimmer Line,24.54,Rolls,5.82,325.61,Ih23yh,SDS--collection,Backpack,ChemDirect,2025-08-26 07:13:07.345051,Medium,0.5,RN78lg,General Grass,,t
+VMU-29F39FA0,VEG-CC39FA15,Roundup Pro,17.4,Gallons,15.44,259.11,,SDS--onto,Install,AgSupply Co,2025-03-11 23:08:14.017978,Medium,0.4,,Kudzu,,t
+VMU-DB08818E,VEG-CB250BEB,Replacement Trimmer Line,17.72,Liters,14.07,153.5,,SDS--any,Spray Boom,ChemDirect,2025-09-24 03:44:56.662127,Medium,0.64,Gr42CZ,,1:50,t
+VMU-B67C5CC1,VEG-5D0F1FC4,Diesel Fuel,20.71,Rolls,7.78,144.17,my92XE,SDS--next,Spray Boom,Local Hardware,2025-05-01 23:35:37.069176,Medium,0.47,Bm46UV,Kudzu,,t
+VMU-57A4A27A,VEG-18892B55,Replacement Trimmer Line,20.61,Rolls,5.83,437.07,xV14Hl,SDS--imagine,Backpack,Local Hardware,2025-03-06 04:46:31.966124,High,0.43,,Kudzu,1:50,t
+VMU-721F2A78,VEG-98710DC2,Diesel Fuel,34.15,Liters,19.04,366.95,,SDS--national,Install,AgSupply Co,2025-12-21 06:34:52.829499,High,0.46,,,,t
+VMU-83F6F42E,VEG-07D068E0,Diesel Fuel,14.14,Kg,21.51,384.8,Ad70bQ,SDS--room,Spray Boom,AgSupply Co,2025-12-27 17:53:01.05922,High,0.63,,,Pre-mixed,t
+VMU-0A8C8EFB,VEG-FDD54172,Replacement Trimmer Line,23.24,Gallons,21.54,459.96,,SDS--morning,,ChemDirect,2025-03-29 12:04:04.509219,Low,0.55,vj84Sz,Thistle,,t
+VMU-B483BF79,VEG-3EF00282,Roundup Pro,14.18,Liters,11.04,428,vq33iI,SDS--recently,Spray Boom,Local Hardware,2025-06-22 11:44:45.152266,Medium,0.55,EL30Mq,General Grass,,t
+VMU-10E9A6BC,VEG-49A5CD0C,Mulch,19.79,Rolls,16.61,303.75,xM48Bu,SDS--skill,,AgSupply Co,2025-06-26 12:12:09.376659,Medium,0.67,,Thistle,,t
+VMU-AA923914,VEG-83759797,Mulch,17.81,Gallons,8.55,447.98,,SDS--tax,,Local Hardware,2025-12-16 07:11:45.615373,Low,0.61,,,1:100,t
+VMU-256A0127,VEG-FD63EF67,Replacement Trimmer Line,19.79,Kg,14.04,276.33,HH94Gn,SDS--police,Pour,Local Hardware,2025-08-01 03:09:23.96628,Low,0.53,,,,t
+VMU-0F8448C5,VEG-CFD740EE,Mulch,15.42,Kg,10,169.51,,SDS--back,,AgSupply Co,2025-10-18 07:20:40.041692,Low,0.4,,,,t
+VMU-AF603DA6,VEG-157DC1BD,Roundup Pro,21.67,Kg,25.02,423.28,,SDS--soon,Spray Boom,Local Hardware,2025-09-07 18:58:18.18232,Medium,0.45,sF75rp,Thistle,,t
+VMU-79090724,VEG-CC993A5F,Mulch,21.4,Rolls,7.98,320.51,mk99Hm,SDS--born,Spray Boom,ChemDirect,2025-02-10 16:02:22.483373,Low,0.74,pU95Kw,General Grass,,t
+VMU-48F1656A,VEG-ADAA3A51,Replacement Trimmer Line,20.45,Gallons,17.96,194.16,,SDS--small,,Local Hardware,2025-07-24 18:29:44.419126,High,0.47,,,,t
+VMU-EB9CEA71,VEG-0F861282,Replacement Trimmer Line,17.23,Kg,14.03,371.84,Rg77wv,SDS--office,Pour,ChemDirect,2025-01-08 22:38:49.577051,Low,0.6,,,,t
+VMU-79C882DB,VEG-0150139F,Diesel Fuel,24.37,Liters,20.38,392.08,gW43ws,SDS--rate,,Local Hardware,2025-08-27 02:44:55.592178,High,0.54,,Kudzu,,t
+VMU-A652A3F1,VEG-E3785F7A,Mulch,14.39,Gallons,14.97,124.13,ZU56qN,SDS--from,Backpack,ChemDirect,2025-01-31 05:06:13.090403,Low,0.37,,,,t
+VMU-7C038213,VEG-83C3A218,Mulch,19.28,Gallons,24.86,191.43,,SDS--road,Backpack,AgSupply Co,2025-09-23 09:06:59.598276,High,0.67,,General Grass,,t
+VMU-8EED073E,VEG-5070F557,Replacement Trimmer Line,18.46,Rolls,19.16,213.97,,SDS--within,,AgSupply Co,2025-08-27 16:33:58.329216,Low,0.24,,Thistle,,t
+VMU-97038B16,VEG-DEFAD03C,Mulch,23.86,Rolls,17.77,368.78,CQ91aB,SDS--ever,,ChemDirect,2025-09-15 13:03:53.673149,Medium,0.71,,Thistle,,t
+VMU-368615CA,VEG-0F43FEA8,Mulch,21.39,Liters,11.51,194.9,Ls36bO,SDS--image,Install,AgSupply Co,2025-06-28 09:05:38.75295,Low,0.53,,,,t
+VMU-8A9FAE3A,VEG-937899E0,Diesel Fuel,25.4,Liters,3.79,353.16,YS74Fc,SDS--sort,Backpack,ChemDirect,2025-02-18 07:12:58.78494,Low,0.38,,General Grass,1:100,t
+VMU-75B18AF1,VEG-3BB66FCB,Roundup Pro,17.98,Liters,11.49,329.12,,SDS--believe,Backpack,ChemDirect,2025-06-27 07:45:38.880627,Low,0.47,,,,t
+VMU-6C4BC08A,VEG-D4A0C3F3,Diesel Fuel,18.55,Liters,17.99,456.36,,SDS--not,Install,Local Hardware,2025-08-18 10:35:22.170105,Medium,0.37,,,,t
+VMU-0345CB49,VEG-0E94CF05,Replacement Trimmer Line,19.92,Kg,14.51,341.88,,SDS--light,Install,Local Hardware,2025-03-30 00:01:58.635485,Low,0.34,,,,t
+VMU-1A73078B,VEG-592B8F60,Mulch,10.29,Rolls,11.54,194.85,XV23yW,SDS--future,Backpack,AgSupply Co,2025-06-22 12:53:28.799961,High,0.6,,Kudzu,,t
+VMU-59C37D43,VEG-B246FA22,Replacement Trimmer Line,18.6,Gallons,15.79,332.17,EP70Xu,SDS--career,Install,Local Hardware,2025-05-31 22:47:52.238953,Low,0.54,Ct55hj,,,t
+VMU-55AF2AF5,VEG-F5445480,Replacement Trimmer Line,10.66,Kg,18.45,384.61,Tc79Tn,SDS--end,,ChemDirect,2025-12-30 10:20:41.024712,Low,0.46,sf66fx,,,t
+VMU-37A46AAE,VEG-22DFF2DC,Mulch,24.24,Gallons,15.28,191.75,iK41mj,SDS--air,Install,ChemDirect,2025-10-02 09:08:12.004251,Medium,0.42,,,1:100,t
+VMU-541E6985,VEG-B9F2F0E3,Diesel Fuel,18.93,Rolls,5.31,376.54,,SDS--stuff,Pour,AgSupply Co,2025-05-26 01:43:36.766551,Low,0.46,,General Grass,,t
+VMU-6ECB01D0,VEG-6FDAC70D,Replacement Trimmer Line,21.19,Liters,14.08,496.9,Nm35sC,SDS--fact,Spray Boom,Local Hardware,2025-04-29 23:20:44.34328,Medium,0.43,qx30Eg,,,t
+VMU-3FE81D32,VEG-2E1CAAC7,Roundup Pro,29.89,Liters,17.35,243.33,xi99px,SDS--anything,Install,Local Hardware,2025-11-21 06:42:27.276554,Low,0.54,dy66zy,Kudzu,,t
+VMU-8CFAA5A7,VEG-0F64B153,Replacement Trimmer Line,19.95,Rolls,15.38,216.99,PS56PB,SDS--close,Backpack,AgSupply Co,2025-04-21 21:59:37.681728,Medium,0.4,,Thistle,Pre-mixed,t
+VMU-5CFBF7D8,VEG-592B8F60,Diesel Fuel,24.71,Kg,8.65,156.72,xZ59UR,SDS--peace,Spray Boom,ChemDirect,2025-12-18 00:03:45.205975,Low,0.53,Xw22mi,Thistle,,t
+VMU-6D007B8F,VEG-17B15ACF,Mulch,15.94,Rolls,9.23,212.62,aN90QU,SDS--national,Backpack,ChemDirect,2025-03-26 03:44:47.297586,Low,0.38,,Kudzu,1:100,t
+VMU-49B5A726,VEG-67FA12BB,Replacement Trimmer Line,23.26,Kg,8.36,332.06,,SDS--officer,Pour,Local Hardware,2025-01-22 04:49:10.715199,Medium,0.42,,,,t
+VMU-4E723E8A,VEG-8BDA638D,Roundup Pro,18.04,Liters,16.37,469.87,DG35vv,SDS--choice,Backpack,AgSupply Co,2025-03-05 15:24:01.912524,High,0.46,,,1:50,t
+VMU-A04E8F37,VEG-9F3B574B,Mulch,17.79,Rolls,4.07,247.94,bL11rW,SDS--you,Install,Local Hardware,2025-07-19 14:45:43.286016,High,0.35,,General Grass,,t
+VMU-14218F4F,VEG-731B0F00,Mulch,25.01,Kg,4.84,367.24,xj85sO,SDS--realize,,AgSupply Co,2025-05-27 03:33:17.826319,Low,0.72,,,,t
+VMU-630E2D0C,VEG-8DC1EB57,Diesel Fuel,6.97,Liters,14.62,291.78,,SDS--trade,Backpack,ChemDirect,2025-06-18 06:56:43.245132,Medium,0.55,,,,t
+VMU-8E7C5B5A,VEG-F06F1522,Replacement Trimmer Line,23.09,Kg,16.24,470.11,,SDS--method,,Local Hardware,2025-09-27 18:51:18.93788,Medium,0.41,,Kudzu,,t
+VMU-DCD3DF2E,VEG-266CD8D5,Roundup Pro,21.07,Gallons,13.72,260.68,,SDS--above,Pour,ChemDirect,2025-10-17 01:43:14.661222,Low,0.59,,,,t
+VMU-53FFE8D4,VEG-53F1A069,Replacement Trimmer Line,15.87,Liters,6.96,425.51,sq33ZB,SDS--herself,Spray Boom,ChemDirect,2025-10-07 00:37:49.289243,High,0.6,bh73ou,,,t
+VMU-BD3252E6,VEG-23A73966,Mulch,29.35,Liters,10.99,232.85,,SDS--hospital,Backpack,AgSupply Co,2025-06-04 18:01:18.491564,High,0.58,,Kudzu,,t
+VMU-14572992,VEG-F26F401A,Roundup Pro,6.51,Kg,8.97,264.98,Fk67tv,SDS--true,Pour,Local Hardware,2025-02-07 13:00:22.192039,Low,0.45,zm40mq,General Grass,,t
+VMU-3C6C393C,VEG-FFB73D7B,Replacement Trimmer Line,16.07,Kg,23.32,420.03,,SDS--top,Pour,Local Hardware,2025-03-04 19:39:04.031508,Medium,0.49,WE16Lq,,,t
+VMU-BB7F5380,VEG-FDA7A880,Mulch,13.22,Liters,26.01,278.72,,SDS--behind,Pour,AgSupply Co,2025-04-27 00:52:46.005207,Medium,0.6,GW07sA,Kudzu,,t
+VMU-9EE16035,VEG-4BC88388,Roundup Pro,16.99,Rolls,13.88,202.87,,SDS--value,Spray Boom,ChemDirect,2026-01-05 11:52:55.474424,High,0.42,,,,t
+VMU-CA952727,VEG-DA1D619A,Replacement Trimmer Line,18.25,Kg,17.54,224.33,Ed47Nq,SDS--everything,Spray Boom,AgSupply Co,2025-05-29 18:29:46.562873,High,0.46,,,,t
+VMU-117682DE,VEG-B91B8342,Replacement Trimmer Line,26.8,Gallons,19.42,254.62,,SDS--care,,Local Hardware,2025-05-07 04:18:47.750559,High,0.52,Zo24Dd,Kudzu,,t
+VMU-9E8EBFA7,VEG-EBCE295F,Roundup Pro,24.51,Kg,9.29,335.6,OL09xC,SDS--we,Pour,AgSupply Co,2025-11-13 05:54:58.028546,Low,0.53,,,,t
+VMU-FE93369D,VEG-BFAEB5EC,Replacement Trimmer Line,14.41,Liters,17,326.08,hB87xO,SDS--high,,AgSupply Co,2025-12-26 09:32:28.879644,Medium,0.62,JA65mg,,,t
+VMU-50C73E10,VEG-9743A654,Replacement Trimmer Line,25.81,Rolls,16.37,258.4,,SDS--best,Install,ChemDirect,2025-08-31 07:50:46.430533,High,0.55,,General Grass,,t
+VMU-9D2E4719,VEG-FD7BBF8D,Mulch,20.76,Gallons,15.2,313.39,se53Yx,SDS--media,Pour,ChemDirect,2025-04-21 02:20:33.250031,Medium,0.49,cm38kr,,,t
+VMU-B314F25F,VEG-25D64DAD,Roundup Pro,22.22,Kg,16.77,273.04,Nq13pg,SDS--color,,Local Hardware,2025-12-11 10:12:46.399751,Low,0.57,,,,t
+VMU-BCFC0623,VEG-40445C5E,Roundup Pro,12.21,Rolls,16.15,235.89,km27bK,SDS--central,,AgSupply Co,2025-11-29 21:12:07.930244,Medium,0.52,Ep33Xn,Thistle,,t
+VMU-C8949EE3,VEG-BBFFF92E,Replacement Trimmer Line,15.81,Rolls,22.34,310.76,XX00Pu,SDS--maybe,Pour,AgSupply Co,2025-12-02 04:49:37.893005,Low,0.54,,,,t
+VMU-AA68AFAD,VEG-1227F8E2,Mulch,22.7,Kg,13.73,268.9,Rq98XG,SDS--indeed,Backpack,ChemDirect,2025-05-31 18:19:40.816169,Low,0.43,EO03pG,General Grass,,t
+VMU-3C5DB2C1,VEG-DA1D619A,Diesel Fuel,22.32,Gallons,18.33,382.15,,SDS--present,Backpack,ChemDirect,2025-10-23 02:52:13.448213,Low,0.54,RF27rg,General Grass,,t
+VMU-0B0386A0,VEG-4DC53591,Mulch,15.73,Kg,11.73,148.16,,SDS--turn,Backpack,ChemDirect,2025-02-13 16:23:53.988183,High,0.6,,Kudzu,,t
+VMU-4F16E626,VEG-016D4842,Roundup Pro,21.46,Rolls,12.92,379.33,mi06Lo,SDS--history,Pour,AgSupply Co,2025-04-17 05:28:41.53016,Medium,0.5,Sz63RC,,,t
+VMU-B5CDEFDB,VEG-1916FC57,Mulch,15.37,Liters,10.81,307.14,tq79EE,SDS--the,,AgSupply Co,2025-06-28 11:56:40.998852,Low,0.59,,,,t
+VMU-C6E71518,VEG-18892B55,Roundup Pro,27.31,Kg,5.85,247.54,,SDS--stuff,Install,Local Hardware,2025-05-07 14:46:45.596279,High,0.56,Xg73RL,Kudzu,,t
+VMU-16A8FE9A,VEG-CB216F57,Roundup Pro,10.85,Gallons,11,243.21,,SDS--produce,Spray Boom,Local Hardware,2025-04-13 07:27:55.972078,High,0.52,,,,t
+VMU-76E28C55,VEG-F38317A4,Roundup Pro,8.89,Liters,23.25,413.84,,SDS--floor,Install,ChemDirect,2025-01-08 07:34:00.886243,Medium,0.39,,,,t
+VMU-78473E71,VEG-11E32288,Roundup Pro,20.13,Kg,17.36,498.57,MP90IM,SDS--health,,Local Hardware,2025-07-08 23:07:18.526331,Medium,0.51,,Thistle,,t
+VMU-A4617C90,VEG-52909342,Diesel Fuel,15.79,Rolls,14.58,372.14,iY04Tl,SDS--whom,Backpack,ChemDirect,2025-08-15 12:00:51.569781,High,0.5,,Thistle,1:50,t
+VMU-B2A4F1AB,VEG-9E1CE874,Mulch,18.19,Rolls,27.41,389.15,aT73Ip,SDS--room,,ChemDirect,2025-05-30 23:15:26.800403,Low,0.49,Iu66Cx,Thistle,,t
+VMU-90D029DA,VEG-9F457135,Diesel Fuel,24.25,Rolls,11.39,425.96,,SDS--pretty,Pour,AgSupply Co,2025-07-04 16:21:16.837112,Low,0.53,CD99ml,,,t
+VMU-3D8296E4,VEG-E29A4E17,Roundup Pro,19.51,Kg,19.78,219.8,GV58ct,SDS--year,Install,Local Hardware,2025-11-21 02:08:12.475318,High,0.61,GK18FF,General Grass,1:100,t
+VMU-0A7578ED,VEG-3BB66FCB,Mulch,18.59,Liters,21.37,546.89,,SDS--deep,Install,AgSupply Co,2025-07-30 06:02:20.459875,High,0.59,kW77rk,,,t
+VMU-D70E2C29,VEG-489AC27B,Mulch,15.74,Liters,18.33,353.24,jh15bJ,SDS--far,Pour,Local Hardware,2025-08-07 20:44:33.331573,High,0.66,,,,t
+VMU-3216C0A7,VEG-EF590B99,Mulch,28.07,Gallons,7.32,362.78,Cy46qX,SDS--stay,Spray Boom,Local Hardware,2025-12-03 23:02:43.571302,Low,0.67,Zr42UU,,1:100,t
+VMU-4455D2F4,VEG-0A26D0FE,Diesel Fuel,26.59,Kg,10.43,176.21,,SDS--off,Install,AgSupply Co,2025-08-27 15:07:00.813026,High,0.63,yG38gU,Kudzu,,t
+VMU-092CB73D,VEG-E238FF21,Roundup Pro,22.2,Liters,17.21,373.77,,SDS--house,Pour,Local Hardware,2025-10-01 03:18:01.184494,Low,0.49,Pv26KI,Kudzu,1:100,t
+VMU-CC37AB65,VEG-DA1333C0,Diesel Fuel,22.27,Gallons,19.95,450.54,wd70El,SDS--real,,ChemDirect,2025-10-17 22:43:45.882885,High,0.46,,Kudzu,,t
+VMU-F2E51C77,VEG-2C4A11F1,Diesel Fuel,24,Kg,5.9,247.59,,SDS--perhaps,Install,ChemDirect,2025-12-10 08:48:29.018248,Medium,0.46,,General Grass,,t
+VMU-737D5384,VEG-081A980F,Replacement Trimmer Line,14.89,Liters,20.28,404.23,dX65JD,SDS--minute,Install,Local Hardware,2025-03-09 18:13:25.98568,Medium,0.64,,,,t
+VMU-2C71B4D0,VEG-7EC31A96,Replacement Trimmer Line,20,Kg,17.36,335.7,,SDS--rule,Spray Boom,ChemDirect,2025-03-29 19:02:52.763018,High,0.51,IP63dH,,,t
+VMU-FADBB58E,VEG-F6419D83,Diesel Fuel,27.42,Kg,18.5,299.71,,SDS--join,Spray Boom,AgSupply Co,2025-09-13 10:22:07.506448,Low,0.34,,,Pre-mixed,t
+VMU-A52CDE05,VEG-91894400,Mulch,19.23,Gallons,19,198.35,yc92Qg,SDS--few,Spray Boom,ChemDirect,2025-10-17 03:23:26.600266,High,0.56,vl12iC,,1:100,t
+VMU-3AD9891D,VEG-14B4E6D1,Diesel Fuel,20.67,Gallons,17.3,448.45,BY39Od,SDS--learn,Spray Boom,AgSupply Co,2025-05-05 06:47:30.661638,High,0.65,Xm85oK,Thistle,1:50,t
+VMU-FE76AF7F,VEG-CC74B67B,Mulch,19.07,Rolls,11.52,415.46,,SDS--stop,Pour,Local Hardware,2025-08-20 12:50:39.943885,Medium,0.53,,Kudzu,,t
+VMU-6894118A,VEG-B7ACC7A4,Roundup Pro,18.15,Gallons,13.26,181.98,,SDS--all,Spray Boom,AgSupply Co,2025-04-25 07:41:54.983717,Medium,0.55,,,,t
+VMU-EE5C5B3E,VEG-9D5017D1,Replacement Trimmer Line,29.2,Rolls,18.81,67.21,CP87gZ,SDS--easy,Backpack,AgSupply Co,2025-03-14 02:09:25.925262,Low,0.39,,Kudzu,,t
+VMU-C9AEACAF,VEG-98CBD771,Roundup Pro,20.83,Liters,20.82,260.98,,SDS--machine,,ChemDirect,2025-08-02 16:48:17.469498,Low,0.41,,,1:100,t
+VMU-343E661F,VEG-0221E4CA,Replacement Trimmer Line,10.48,Rolls,20.1,230.02,ug40gS,SDS--fill,Spray Boom,ChemDirect,2025-02-28 22:33:12.489412,High,0.5,,Thistle,,t
+VMU-7CA7ADFC,VEG-E368B1C6,Mulch,20.89,Kg,15.08,292.19,lM97yT,SDS--from,,AgSupply Co,2025-01-16 05:38:54.016437,High,0.49,CY39au,,,t
+VMU-583173E1,VEG-792103DD,Mulch,9.22,Gallons,14.3,290.05,Ol71gZ,SDS--on,Pour,ChemDirect,2025-06-08 16:32:11.201758,High,0.59,MS30bI,Kudzu,,t
+VMU-573591C8,VEG-1FFE73E3,Diesel Fuel,26.45,Liters,12.76,282.87,,SDS--clearly,Install,AgSupply Co,2025-03-01 11:01:55.92863,Low,0.64,Pu29fJ,General Grass,,t
+VMU-D6186ABF,VEG-265FE9CD,Replacement Trimmer Line,20.15,Rolls,15.52,280.98,SP74LE,SDS--prevent,,AgSupply Co,2025-05-12 07:32:21.247694,High,0.52,Qg99to,Kudzu,,t
+VMU-495164CC,VEG-499B4C19,Replacement Trimmer Line,16.71,Rolls,21.17,311.23,mf04No,SDS--by,Backpack,AgSupply Co,2025-05-12 09:02:27.988307,Low,0.35,,Thistle,1:100,t
+VMU-92A372D4,VEG-266CD8D5,Roundup Pro,25.51,Liters,13.61,496.25,,SDS--skill,Pour,ChemDirect,2025-12-22 23:35:51.577595,Low,0.57,CW00HY,,,t
+VMU-7762A93B,VEG-93DB1C83,Mulch,22.68,Liters,22.16,232.18,Bv17Vb,SDS--choice,,ChemDirect,2025-09-02 20:07:39.042938,Low,0.43,QF41Dg,,,t
+VMU-19900EB2,VEG-AB508C70,Mulch,15.81,Gallons,6.91,361.26,bJ32OU,SDS--current,,AgSupply Co,2025-11-25 14:00:55.895747,Medium,0.56,,Kudzu,1:100,t
+VMU-1B3C0A9B,VEG-F7A601D0,Mulch,17.52,Gallons,12.87,188.39,VY65Im,SDS--message,Install,ChemDirect,2025-01-07 22:48:43.706445,Low,0.39,vc83Bj,,,t
+VMU-5C3135DD,VEG-C75E1D6B,Diesel Fuel,21.54,Gallons,18.73,301.22,KO14uR,SDS--center,Install,AgSupply Co,2025-03-21 06:08:28.417043,Low,0.37,TO14HV,Kudzu,Pre-mixed,t
+VMU-7C1AC807,VEG-BD433AB1,Mulch,23.1,Liters,13.79,342.07,,SDS--civil,Pour,AgSupply Co,2025-08-21 07:18:59.607788,Low,0.52,,,1:50,t
+VMU-59742359,VEG-4BF4BFA8,Diesel Fuel,21.31,Rolls,22.4,311.04,Au93xJ,SDS--later,,Local Hardware,2025-11-03 22:25:23.411921,Medium,0.38,,,,t
+VMU-5D03D38C,VEG-B192DB5B,Mulch,29.29,Liters,20.65,164.73,DO97fP,SDS--meeting,Spray Boom,ChemDirect,2025-07-06 10:49:15.295868,High,0.51,qX10au,,,t
+VMU-3A546AE1,VEG-84D2CF95,Mulch,19.59,Gallons,16.02,352.48,wl13Az,SDS--ok,Pour,ChemDirect,2025-12-17 12:31:51.396198,Medium,0.52,AF11Oi,Kudzu,,t
+VMU-77EC1D19,VEG-A088610C,Diesel Fuel,17.04,Rolls,14.51,363.14,dx73YS,SDS--building,Install,ChemDirect,2025-11-15 01:54:35.97117,Medium,0.55,RD14vH,,Pre-mixed,t
+VMU-9130C6DD,VEG-BAE4E9E4,Replacement Trimmer Line,23.74,Liters,19.83,346.35,,SDS--civil,Spray Boom,AgSupply Co,2025-01-17 14:14:11.586713,High,0.48,Yu63re,,,t
+VMU-F96282CD,VEG-505D1ED2,Diesel Fuel,18.62,Rolls,18.55,361.45,MT03CJ,SDS--century,Backpack,ChemDirect,2025-01-19 03:03:27.897523,High,0.4,Ud29Ay,Thistle,,t
+VMU-7027356C,VEG-F6370B2F,Replacement Trimmer Line,22.69,Kg,15.03,281.03,lN58bz,SDS--for,,AgSupply Co,2025-06-18 19:45:58.904573,Medium,0.61,,,1:100,t
+VMU-A8F68164,VEG-396ADCE3,Roundup Pro,17.37,Rolls,13.51,157.93,VF46Mq,SDS--east,Install,ChemDirect,2025-01-23 23:58:03.203535,Low,0.46,qZ35Ft,Thistle,,t
+VMU-D9537630,VEG-DDFA1B3C,Roundup Pro,24.43,Rolls,8.56,375.37,,SDS--military,Backpack,ChemDirect,2025-06-25 15:21:33.081911,High,0.34,,Kudzu,1:50,t
+VMU-DF69AAD5,VEG-2E6848BC,Diesel Fuel,21.29,Liters,14.74,73.04,rV66en,SDS--age,Pour,Local Hardware,2025-06-23 02:00:57.509613,High,0.42,,,,t
+VMU-FA137B97,VEG-789AE6D6,Replacement Trimmer Line,13.57,Rolls,17.32,320.17,eE15Ra,SDS--out,Install,AgSupply Co,2025-09-10 14:44:11.684475,High,0.39,Sx54Sk,,,t
+VMU-E734F2FD,VEG-5D7E1EBE,Mulch,25.85,Liters,21.38,316.03,eB83Oj,SDS--not,,ChemDirect,2025-08-21 11:54:11.633102,Medium,0.54,ye41xv,General Grass,,t
+VMU-7C101A00,VEG-ECB0F362,Roundup Pro,26.34,Rolls,18.4,299.96,,SDS--trouble,Backpack,AgSupply Co,2025-12-23 05:10:17.895406,Medium,0.62,XR39xW,,1:100,t
+VMU-D72D990B,VEG-FB276B1A,Replacement Trimmer Line,25.89,Gallons,9.38,307.31,,SDS--lose,Install,Local Hardware,2025-09-04 00:28:41.191611,High,0.58,RD40WK,,,t
+VMU-56B23768,VEG-E90F8153,Mulch,18.59,Kg,12.63,268.89,zu89nq,SDS--from,Spray Boom,ChemDirect,2025-11-26 08:56:39.296447,High,0.45,,,Pre-mixed,t
+VMU-5434B248,VEG-CC1B6584,Roundup Pro,20.98,Gallons,7.6,386.41,gR45SB,SDS--who,Spray Boom,Local Hardware,2025-12-15 09:06:33.907191,High,0.63,,General Grass,,t
+VMU-97D3C5B7,VEG-869D2E34,Mulch,10.11,Liters,12.8,304,UV75CS,SDS--clear,Spray Boom,ChemDirect,2025-08-10 09:39:27.536161,Low,0.51,,Kudzu,,t
+VMU-9B0D0066,VEG-20B087BD,Diesel Fuel,22.33,Kg,8.6,281.87,mO21aS,SDS--bad,Backpack,Local Hardware,2025-01-29 10:38:38.396142,Low,0.66,Qh99oF,Thistle,,t
+VMU-D71DB568,VEG-ABF21532,Replacement Trimmer Line,8.3,Liters,6.88,288.97,kA11bt,SDS--throw,Pour,Local Hardware,2025-10-02 05:24:12.600725,Medium,0.53,,Thistle,1:100,t
+VMU-B785276D,VEG-A14F0EF4,Diesel Fuel,19.36,Kg,19.42,287.5,tR21eH,SDS--information,,ChemDirect,2025-07-28 21:06:41.735743,Medium,0.33,Jg09Nl,General Grass,Pre-mixed,t
+VMU-65824EB5,VEG-3D90AC06,Diesel Fuel,25.59,Liters,14.64,300.25,aQ70YP,SDS--month,Backpack,ChemDirect,2025-04-18 17:55:45.870507,Low,0.42,jU96eW,General Grass,,t
+VMU-E591857D,VEG-1EB26AEC,Roundup Pro,21.62,Liters,17.52,102.37,,SDS--step,Spray Boom,AgSupply Co,2025-08-05 10:20:54.670676,Medium,0.61,,,Pre-mixed,t
+VMU-BC582C29,VEG-84D2CF95,Roundup Pro,25.39,Rolls,28.4,447.96,Sp71bX,SDS--cut,Backpack,AgSupply Co,2025-11-14 18:40:43.931476,Low,0.44,WE29VZ,,,t
+VMU-4C57C46B,VEG-BA107395,Replacement Trimmer Line,24.86,Rolls,4.83,195.65,Bg19xH,SDS--cold,Spray Boom,ChemDirect,2025-03-10 04:29:36.830475,Medium,0.56,dn05Kv,Kudzu,1:100,t
+VMU-C5588069,VEG-73D0B1D8,Replacement Trimmer Line,23.54,Liters,14.69,322.14,VG50iO,SDS--ball,Spray Boom,Local Hardware,2025-01-16 06:27:45.955655,Low,0.56,mX93xp,General Grass,,t
+VMU-152EDC78,VEG-CE014ABE,Roundup Pro,25.25,Gallons,9.89,314.24,oh57wm,SDS--several,Pour,Local Hardware,2025-02-10 06:57:55.980144,Low,0.53,GM82AG,,,t
+VMU-AB6D69F2,VEG-E20B47A0,Diesel Fuel,26.35,Rolls,13.73,165.51,eB88En,SDS--economy,Spray Boom,AgSupply Co,2025-05-24 12:36:22.361107,Low,0.6,,,,t
+VMU-16E23B72,VEG-C6386444,Replacement Trimmer Line,21.96,Liters,17.06,249.77,It03uc,SDS--prove,Backpack,AgSupply Co,2025-03-27 09:59:12.335919,Medium,0.65,nU05ik,Thistle,,t
+VMU-F46BBB21,VEG-E1F3CC90,Mulch,19.16,Gallons,7.29,309.74,Lm24wO,SDS--try,Install,AgSupply Co,2025-02-18 11:28:38.357306,Medium,0.57,Uz17te,Thistle,,t
+VMU-0573E2A5,VEG-650DF363,Diesel Fuel,27.44,Liters,16.76,359.29,Lr65ha,SDS--morning,Backpack,ChemDirect,2025-06-26 08:25:05.315943,High,0.5,,Thistle,,t
+VMU-53F144D1,VEG-1E79C75A,Mulch,19.48,Gallons,4.34,185.74,Mu88Gp,SDS--tend,Spray Boom,AgSupply Co,2025-01-12 07:20:03.396745,High,0.52,gh71DX,Kudzu,Pre-mixed,t
+VMU-EDF337AD,VEG-BE511E91,Roundup Pro,22,Rolls,10.2,320.83,,SDS--fast,Spray Boom,Local Hardware,2025-08-02 23:01:44.593625,High,0.57,,Thistle,,t
+VMU-05E8B97D,VEG-71B341A9,Roundup Pro,24.64,Kg,11.1,427.52,dw18iB,SDS--big,,AgSupply Co,2026-01-05 19:34:49.900113,Medium,0.45,kF39KF,Thistle,,t
+VMU-D14DC3DF,VEG-07802E83,Diesel Fuel,21.38,Gallons,3.87,426.39,PZ36bo,SDS--trouble,Spray Boom,Local Hardware,2025-12-17 06:02:11.118585,Low,0.33,,,1:50,t
+VMU-CB6A7EDC,VEG-371B0682,Roundup Pro,18.47,Liters,11.36,267.62,ve69Kf,SDS--first,,ChemDirect,2025-04-27 14:43:58.271567,Low,0.45,,General Grass,,t
+VMU-93B22208,VEG-BC4ADC18,Replacement Trimmer Line,24.95,Gallons,22.05,253.2,Sp64FC,SDS--during,Install,AgSupply Co,2025-03-23 13:25:45.737816,Medium,0.46,WW99zN,,,t
+VMU-59EAB738,VEG-EC2B08F9,Mulch,23.61,Kg,4.02,268.98,,SDS--current,Spray Boom,AgSupply Co,2025-01-09 21:47:03.701497,Low,0.68,Hg07VW,Thistle,,t
+VMU-69A57E15,VEG-0E616327,Roundup Pro,23.51,Kg,18.13,332.75,Aq16ZL,SDS--wall,Backpack,Local Hardware,2025-08-04 06:37:28.01793,High,0.58,,General Grass,Pre-mixed,t
+VMU-61AC47AD,VEG-F40DD673,Diesel Fuel,24.3,Gallons,10.16,338.92,,SDS--relate,Pour,Local Hardware,2025-07-23 12:43:24.43943,Low,0.47,,,1:100,t
+VMU-DFB39F65,VEG-DC7F502F,Replacement Trimmer Line,28.4,Rolls,17.06,324.88,PU54HY,SDS--today,Install,AgSupply Co,2025-01-11 00:07:04.487544,Low,0.3,kD63ih,,,t
+VMU-9327BE37,VEG-5A28D412,Replacement Trimmer Line,29.37,Gallons,18,320.72,aN48vd,SDS--operation,Install,ChemDirect,2025-04-22 13:08:49.63411,Low,0.45,,,,t
+VMU-7C7CCE6D,VEG-EE1F88AC,Diesel Fuel,15.65,Gallons,19.25,316.62,zo73sz,SDS--character,Install,ChemDirect,2025-05-03 14:47:02.10721,Low,0.48,wl09uu,General Grass,,t
+VMU-9D6CFF99,VEG-DA907334,Mulch,16.42,Gallons,20.06,311.74,ZQ41ZX,SDS--entire,Install,ChemDirect,2025-11-27 09:59:52.018566,Low,0.47,,,1:100,t
+VMU-E868DF76,VEG-338BD383,Roundup Pro,19.4,Kg,13.05,325.99,Bs87QO,SDS--next,,Local Hardware,2025-09-14 16:05:05.519375,Medium,0.42,zq60wJ,Thistle,Pre-mixed,t
+VMU-C748661A,VEG-2A648BD3,Mulch,22.27,Kg,11.85,297.11,,SDS--keep,Install,AgSupply Co,2025-03-11 03:54:37.446208,Medium,0.59,rb83wb,,,t
+VMU-40908054,VEG-68137917,Replacement Trimmer Line,19.78,Gallons,19.18,312.98,lP33FI,SDS--threat,Spray Boom,Local Hardware,2025-05-30 22:25:43.119814,High,0.57,,Thistle,,t
+VMU-3EB6981C,VEG-F6419D83,Replacement Trimmer Line,21.95,Liters,19.46,206.36,,SDS--model,,AgSupply Co,2025-12-06 18:53:08.555722,Medium,0.39,YB14ZB,General Grass,,t
+VMU-4276EA54,VEG-231C8BF8,Roundup Pro,14.73,Gallons,12.62,185.27,,SDS--card,Backpack,Local Hardware,2025-02-14 13:09:00.867651,High,0.53,,,,t
+VMU-B2F004E9,VEG-FE36604E,Roundup Pro,15.05,Gallons,18.58,226.87,AF39xE,SDS--hotel,Install,AgSupply Co,2025-07-13 01:02:55.084484,Low,0.52,LX39Qd,,1:100,t
+VMU-3FF203FE,VEG-470296F2,Diesel Fuel,14.64,Liters,8.93,444.08,ic57rM,SDS--herself,,AgSupply Co,2025-09-20 21:48:23.802553,Low,0.43,,,,t
+VMU-3AAD73F2,VEG-D9FAD5F8,Diesel Fuel,13.19,Rolls,17.48,280.9,ah40lt,SDS--guess,Install,AgSupply Co,2025-07-16 03:52:24.922343,Medium,0.6,Yw31qv,Thistle,,t
+VMU-A006F5ED,VEG-E69BCE16,Diesel Fuel,7.74,Rolls,11.31,188.06,,SDS--glass,Backpack,ChemDirect,2025-11-04 02:46:16.6648,High,0.53,Tl66sR,,,t
+VMU-64872AD9,VEG-B971691D,Diesel Fuel,20.38,Liters,14.72,359.06,GC03IO,SDS--write,Backpack,ChemDirect,2025-06-08 09:01:06.029789,High,0.55,dX21Hy,Thistle,1:50,t
+VMU-5D4B1FE8,VEG-FAFA109A,Replacement Trimmer Line,23.37,Rolls,17.13,321.17,ry99ha,SDS--cost,,AgSupply Co,2025-01-26 05:16:41.051984,Medium,0.22,,,,t
+VMU-59EB56B4,VEG-F5445480,Mulch,21.22,Rolls,20.93,343.92,sy95sf,SDS--he,Backpack,ChemDirect,2025-05-31 19:06:24.209983,Low,0.59,,,Pre-mixed,t
+VMU-103CE1DD,VEG-FF5BFA88,Diesel Fuel,19.54,Liters,16.04,244.18,,SDS--believe,Spray Boom,ChemDirect,2025-10-11 04:09:29.547316,Low,0.56,,General Grass,,t
+VMU-6CC3DD85,VEG-1FFE73E3,Diesel Fuel,18.22,Kg,18.79,380.89,Ih24Kk,SDS--sign,Pour,Local Hardware,2025-04-02 13:36:31.248955,Low,0.55,,Kudzu,1:50,t
+VMU-434D0A82,VEG-6D31097D,Replacement Trimmer Line,18.74,Kg,13.36,296.8,ji19pg,SDS--hair,Spray Boom,Local Hardware,2025-02-06 21:46:29.891438,Low,0.47,,,,t
+VMU-EBB03F19,VEG-455A5C7E,Roundup Pro,20.45,Liters,16.57,596.6,Qu64zy,SDS--accept,Install,AgSupply Co,2025-07-14 01:35:35.719203,Medium,0.53,,General Grass,,t
+VMU-AB3B65B7,VEG-3003387D,Replacement Trimmer Line,18.35,Gallons,16.87,242.22,rc21IF,SDS--off,Pour,Local Hardware,2025-06-17 19:41:50.031184,Medium,0.34,,,,t
+VMU-7EF7FB05,VEG-E0347091,Diesel Fuel,19.39,Rolls,11.56,278.57,zK99IU,SDS--enough,Backpack,AgSupply Co,2025-12-06 14:33:22.126818,Low,0.72,kf06Ht,,,t
+VMU-31559E2C,VEG-D2AA1EF3,Roundup Pro,27.27,Liters,15.84,363.67,Pw77OY,SDS--idea,Install,AgSupply Co,2025-08-19 00:23:08.023201,High,0.59,tc17cg,Kudzu,1:50,t
+VMU-751BA094,VEG-224B7DBD,Diesel Fuel,21.62,Liters,5.01,358.64,SA66vc,SDS--today,Install,Local Hardware,2025-12-30 06:45:04.13394,Low,0.54,RG82aT,,,t
+VMU-759B9449,VEG-016D4842,Mulch,22.88,Rolls,11.2,324.6,,SDS--nothing,Backpack,ChemDirect,2025-11-06 03:12:48.51807,High,0.38,LY07EW,Thistle,1:100,t
+VMU-FD5685F8,VEG-B7ACC7A4,Diesel Fuel,21.93,Rolls,16.07,450.98,,SDS--attorney,Backpack,AgSupply Co,2025-10-25 19:03:47.028347,High,0.45,RS33XG,Kudzu,,t
+VMU-A0C9A7D6,VEG-B87F0D9F,Roundup Pro,19.13,Liters,9.82,283.59,dU16id,SDS--red,Spray Boom,AgSupply Co,2025-12-20 23:58:00.246086,Low,0.52,Vp48Yu,General Grass,,t
+VMU-2DBF5382,VEG-FC9A9665,Replacement Trimmer Line,21.94,Rolls,17.71,307.63,TX70EU,SDS--many,Install,ChemDirect,2025-11-28 08:47:30.76114,Low,0.47,lk45KS,,,t
+VMU-5FAE7B74,VEG-49216969,Diesel Fuel,28.21,Kg,11.48,144.35,aN53ql,SDS--form,,ChemDirect,2025-03-11 04:13:28.967575,Low,0.5,UO75sY,Thistle,,t
+VMU-70DEAC30,VEG-DEA03F35,Mulch,22.7,Rolls,10.16,327.02,lT51fp,SDS--after,Spray Boom,Local Hardware,2025-04-07 03:50:20.28564,High,0.58,,Kudzu,,t
+VMU-A19B353C,VEG-3DC6C928,Mulch,12.67,Gallons,25,315.75,tX11HT,SDS--admit,Pour,AgSupply Co,2025-12-22 04:29:29.262285,Medium,0.41,dF90FZ,,,t
+VMU-C125B321,VEG-A1E6E560,Diesel Fuel,24.43,Gallons,10.67,198.7,,SDS--if,,AgSupply Co,2025-03-10 22:09:31.446711,Low,0.5,,Thistle,,t
+VMU-015D5008,VEG-39EB0BDA,Mulch,17.45,Gallons,20.72,333.05,,SDS--most,Spray Boom,Local Hardware,2025-03-19 15:19:36.433663,Low,0.63,,Kudzu,,t
+VMU-4A69F275,VEG-2105A366,Mulch,24.29,Gallons,16.19,449.6,,SDS--he,Backpack,ChemDirect,2025-09-21 04:57:30.253594,High,0.49,,Kudzu,1:100,t
+VMU-8660C474,VEG-E4037F43,Replacement Trimmer Line,14.71,Gallons,16.55,189.41,,SDS--assume,Spray Boom,AgSupply Co,2025-11-08 21:50:20.956028,Medium,0.62,io93UI,Thistle,,t
+VMU-D9103E88,VEG-36E735FF,Diesel Fuel,21.26,Kg,6.54,315.34,Cj78Wf,SDS--activity,Pour,Local Hardware,2025-02-11 15:00:37.868918,Medium,0.33,kM10Lp,Thistle,,t
+VMU-9F305C24,VEG-599C681B,Diesel Fuel,24.52,Liters,19.72,389,go32Di,SDS--know,Backpack,AgSupply Co,2025-03-30 10:12:43.154144,Low,0.53,,General Grass,,t
+VMU-D0515B70,VEG-30920F2C,Replacement Trimmer Line,22.96,Rolls,11.04,274.69,KH20Ra,SDS--radio,,AgSupply Co,2025-08-22 02:41:27.281531,High,0.49,,,,t
+VMU-9C24C028,VEG-A46E8A37,Replacement Trimmer Line,19.78,Gallons,17.97,199.68,,SDS--my,Backpack,ChemDirect,2025-10-20 07:24:36.881731,High,0.41,qp10yE,,,t
+VMU-09C0350A,VEG-50A43A96,Replacement Trimmer Line,12.53,Gallons,14.04,379.45,sE16cP,SDS--country,Pour,AgSupply Co,2025-02-12 06:27:38.52771,Low,0.47,,Kudzu,,t
+VMU-94E226B6,VEG-9CEF9497,Diesel Fuel,17.36,Kg,10.45,226.83,Qz22mA,SDS--huge,Backpack,Local Hardware,2025-10-05 00:21:19.917819,High,0.44,JJ08QL,,1:50,t
+VMU-EF050E79,VEG-E646DD86,Replacement Trimmer Line,20.92,Gallons,21.82,290.79,,SDS--example,,AgSupply Co,2025-02-20 02:29:57.042472,Low,0.6,,Kudzu,,t
+VMU-C1F44F17,VEG-93A8360E,Roundup Pro,25.13,Rolls,21.47,275.73,Wi57VS,SDS--finish,Install,ChemDirect,2025-11-15 21:26:24.409473,Low,0.45,Al12Qb,Kudzu,,t
+VMU-DBC1BA8C,VEG-E74C1BA7,Diesel Fuel,27.56,Kg,14.3,293.38,,SDS--if,,Local Hardware,2025-11-08 04:07:57.95222,Medium,0.41,,General Grass,,t
+VMU-28374DD0,VEG-7B6452C8,Mulch,15.33,Rolls,9.5,278.24,,SDS--employee,Spray Boom,AgSupply Co,2025-09-28 04:38:42.78583,Medium,0.44,,,1:100,t
+VMU-780AC9CA,VEG-E0347091,Diesel Fuel,15.59,Liters,12.36,206.56,qd75Ir,SDS--officer,Install,ChemDirect,2025-04-06 19:47:53.171184,High,0.44,vq35Me,,,t
+VMU-40B45B4C,VEG-1EE3443E,Roundup Pro,18.99,Kg,12.94,246.29,aq97Or,SDS--daughter,Pour,Local Hardware,2025-12-22 10:11:16.521033,Low,0.62,,Kudzu,1:100,t
+VMU-0AEED06C,VEG-FBED2EA1,Replacement Trimmer Line,16.26,Liters,9.29,294.53,,SDS--skill,Backpack,Local Hardware,2025-01-10 09:14:55.206299,Medium,0.53,ji40OR,,,t
+VMU-7AEC4C93,VEG-015CD4A9,Replacement Trimmer Line,14.71,Liters,12.53,298.26,nB88Pw,SDS--too,Backpack,Local Hardware,2025-09-28 17:38:09.850424,Medium,0.46,Tw89Zp,Thistle,,t
+VMU-4223A15F,VEG-662D3239,Mulch,24.25,Kg,16.9,302.79,mg85Wo,SDS--sell,Install,AgSupply Co,2025-12-25 15:38:16.832371,High,0.46,,,,t
+VMU-5D6B4C6D,VEG-76E3AA12,Replacement Trimmer Line,25.72,Gallons,12.61,243.78,,SDS--easy,Backpack,ChemDirect,2025-10-31 18:12:09.138204,Medium,0.59,wa48mC,Kudzu,Pre-mixed,t
+VMU-AD90B744,VEG-E86D122B,Roundup Pro,20.1,Kg,10.48,269.63,,SDS--artist,Spray Boom,AgSupply Co,2025-07-26 06:17:40.57149,High,0.58,ls40wh,Kudzu,,t
+VMU-096751BD,VEG-5F869C44,Roundup Pro,16.9,Gallons,7.06,474.56,eR24Di,SDS--administration,,AgSupply Co,2025-02-18 01:32:58.542944,Low,0.61,bj03Jz,Kudzu,1:100,t
+VMU-ADBF3BFF,VEG-B213013F,Mulch,21.25,Gallons,13.31,334.43,,SDS--either,,Local Hardware,2025-04-12 20:48:04.54106,Low,0.53,UZ17sI,,,t
+VMU-E41E3922,VEG-FE36604E,Roundup Pro,24.65,Rolls,14.23,334.17,SY08DX,SDS--yard,,AgSupply Co,2025-12-14 18:49:58.434134,High,0.5,,Thistle,,t
+VMU-59047EF2,VEG-FD89B719,Roundup Pro,17.24,Liters,10.98,424.21,Va32de,SDS--than,Backpack,Local Hardware,2025-06-27 20:11:39.439023,Low,0.68,,Thistle,,t
+VMU-A9FB6235,VEG-6EC950C6,Roundup Pro,11.77,Kg,12.58,380.5,,SDS--court,,Local Hardware,2025-08-09 23:45:50.703234,Low,0.56,Hk63IP,Kudzu,1:100,t
+VMU-9A3ADA9D,VEG-0F861282,Roundup Pro,26.86,Liters,17.67,389.76,ew89mo,SDS--many,Spray Boom,ChemDirect,2025-03-23 00:00:38.102878,High,0.48,,Kudzu,,t
+VMU-C6573B4D,VEG-62F7D426,Replacement Trimmer Line,15.42,Rolls,7.11,313.44,,SDS--half,Backpack,ChemDirect,2025-07-18 17:26:19.780612,Low,0.39,VL31Za,General Grass,1:100,t
+VMU-56FC09CF,VEG-6F282790,Replacement Trimmer Line,26.24,Gallons,11.84,350.03,dy66Ex,SDS--my,Spray Boom,Local Hardware,2025-12-16 03:28:46.788911,High,0.62,uD88zz,General Grass,1:50,t
+VMU-490E80A8,VEG-683C0317,Replacement Trimmer Line,13.15,Liters,13.32,350.64,Uv47uC,SDS--bit,Backpack,ChemDirect,2025-02-18 02:34:29.402605,High,0.49,,,,t
+VMU-1CF1799C,VEG-44B73984,Diesel Fuel,30.52,Gallons,23.43,442.82,,SDS--sister,Spray Boom,ChemDirect,2025-02-08 23:30:19.704063,High,0.64,,,,t
+VMU-DC8BD19A,VEG-D15F8768,Diesel Fuel,21.01,Gallons,20.09,303.31,iS87jW,SDS--similar,Pour,ChemDirect,2025-07-25 23:55:12.225775,Medium,0.35,FN68Jb,,Pre-mixed,t
+VMU-35A8A702,VEG-E31AFA98,Roundup Pro,24.5,Liters,13.6,407,FS80JK,SDS--break,Spray Boom,ChemDirect,2025-09-26 01:17:26.635455,Medium,0.85,hN00Ks,,,t
+VMU-8AEBAA0D,VEG-E86D122B,Replacement Trimmer Line,23.65,Liters,15.91,224.83,NB61hS,SDS--out,Pour,ChemDirect,2025-05-02 20:47:38.955102,Low,0.49,Cy66qM,General Grass,,t
+VMU-0DAA9811,VEG-EAF82878,Mulch,19.12,Gallons,16.61,430.16,Ki49Yl,SDS--night,Install,AgSupply Co,2025-11-01 10:46:06.104134,Medium,0.52,iM92Ou,,Pre-mixed,t
+VMU-3426687D,VEG-A6C2B7CE,Replacement Trimmer Line,18.5,Liters,9.62,216.84,GG00zI,SDS--easy,,AgSupply Co,2025-04-22 17:01:36.937572,Low,0.6,,Thistle,,t
+VMU-BBB6316F,VEG-215A4BDF,Roundup Pro,14,Kg,6.08,250.21,YV98Bf,SDS--group,,ChemDirect,2025-06-08 04:49:41.892659,Medium,0.51,,Kudzu,Pre-mixed,t
+VMU-332FD7EC,VEG-25D34D56,Roundup Pro,15.59,Gallons,13.73,248.51,Oc20RO,SDS--face,Spray Boom,AgSupply Co,2025-02-08 02:15:23.957623,Medium,0.47,,,1:100,t
+VMU-158C856A,VEG-890AB663,Replacement Trimmer Line,24.8,Gallons,15.23,451.55,,SDS--music,Spray Boom,Local Hardware,2025-08-22 18:31:54.511811,High,0.57,,,Pre-mixed,t
+VMU-D59A0211,VEG-599C681B,Mulch,25.72,Rolls,29.03,412.86,uA70KD,SDS--management,,Local Hardware,2025-09-25 15:06:18.439636,Low,0.45,Ai36sx,,,t
+VMU-206B4FF9,VEG-3D259A47,Mulch,15.68,Gallons,17.45,341.43,gv41Ot,SDS--full,Install,Local Hardware,2025-04-03 00:48:24.722496,Low,0.45,,Kudzu,,t
+VMU-EC16F44D,VEG-7C359AC7,Diesel Fuel,21.35,Liters,17.94,232.12,,SDS--food,Backpack,ChemDirect,2025-07-05 02:27:40.239641,Medium,0.5,,,,t
+VMU-CF5B589D,VEG-581FFBBE,Diesel Fuel,19.83,Rolls,14.57,219.71,,SDS--dog,Install,ChemDirect,2025-09-06 11:44:53.631263,High,0.57,HZ63aY,,,t
+VMU-5D5C3B02,VEG-67497B14,Mulch,22.95,Kg,11.13,163.58,bY57KL,SDS--rock,Spray Boom,Local Hardware,2025-03-13 10:50:52.019436,Low,0.42,,,,t
+VMU-847ECAD2,VEG-A3F150B8,Replacement Trimmer Line,16.02,Gallons,15.4,457.16,Cp63Uc,SDS--culture,Pour,ChemDirect,2025-07-28 00:51:07.802035,Low,0.58,dU98qH,Thistle,,t
+VMU-33FD324E,VEG-C154D21A,Diesel Fuel,18.9,Rolls,18.36,203.83,,SDS--wind,,ChemDirect,2025-05-31 16:42:53.88892,Low,0.49,,Thistle,,t
+VMU-F72F3B0B,VEG-0F596952,Diesel Fuel,17.98,Liters,20.08,206.97,ht45Ks,SDS--listen,Install,ChemDirect,2025-08-11 17:33:27.451325,Medium,0.53,,,,t
+VMU-C2E3F248,VEG-E847E9E0,Mulch,16.23,Liters,15.33,224.72,Qm91Es,SDS--off,Spray Boom,Local Hardware,2025-04-07 20:15:14.861878,Low,0.6,,,,t
+VMU-84EBD425,VEG-5E5140BC,Replacement Trimmer Line,21.71,Kg,13.99,393.48,bj24Hc,SDS--town,Install,ChemDirect,2025-10-06 13:58:30.172323,Low,0.46,,,,t
+VMU-1C2CD028,VEG-3EF00282,Diesel Fuel,17.55,Gallons,18.17,289.8,Tt84sN,SDS--western,,ChemDirect,2025-06-06 12:33:01.194735,Medium,0.6,Ym93jd,,1:100,t
+VMU-14DDB51C,VEG-FAFF2F76,Diesel Fuel,27.27,Gallons,11.63,297.79,,SDS--return,,Local Hardware,2025-03-15 19:12:01.474586,Low,0.62,,General Grass,,t
+VMU-A70B9F23,VEG-4DC53591,Replacement Trimmer Line,24.57,Gallons,13.62,325.78,cU93Gm,SDS--particularly,,Local Hardware,2025-04-14 02:01:11.29871,High,0.55,,,,t
+VMU-9A9C0ECE,VEG-897CC946,Roundup Pro,17.09,Liters,9.24,243.71,LL37ih,SDS--population,,ChemDirect,2025-07-24 14:44:27.476373,High,0.52,uK60RY,Thistle,,t
+VMU-C6D13582,VEG-48CF0C4E,Replacement Trimmer Line,8.8,Gallons,13.39,152.39,,SDS--central,Pour,ChemDirect,2025-12-28 18:53:11.326508,High,0.66,Vj22jg,General Grass,,t
+VMU-446E5BF8,VEG-4C998638,Diesel Fuel,17.86,Kg,12.52,322.79,ME11JF,SDS--anyone,Install,ChemDirect,2025-01-08 07:21:12.128016,Medium,0.64,FQ75wT,,,t
+VMU-5C0F3203,VEG-856A0452,Replacement Trimmer Line,21.84,Kg,18.51,376.58,,SDS--government,,AgSupply Co,2025-07-20 04:14:28.996664,Low,0.58,,,Pre-mixed,t
+VMU-F699C6E1,VEG-E1F3CC90,Replacement Trimmer Line,21.87,Rolls,9.78,296.29,Wn91gX,SDS--everything,Backpack,Local Hardware,2025-02-11 05:56:42.477394,Medium,0.33,,General Grass,1:50,t
+VMU-CD2FBB6C,VEG-CD45CE7C,Mulch,24.94,Kg,14.46,330.52,tt18OP,SDS--floor,Spray Boom,Local Hardware,2025-10-19 03:34:24.961757,High,0.62,,General Grass,,t
+VMU-F906C367,VEG-0A74BC43,Mulch,19.14,Liters,26.24,306.61,Um10Qg,SDS--fly,Install,ChemDirect,2025-07-06 01:49:12.524806,High,0.35,NM06ud,,1:50,t
+VMU-D849B524,VEG-9CEF9497,Diesel Fuel,17.63,Rolls,0.79,349.41,,SDS--real,Pour,ChemDirect,2025-06-20 01:51:04.064084,Medium,0.44,,Kudzu,,t
+VMU-10A40557,VEG-5DBB74F9,Diesel Fuel,17.15,Kg,12.27,444.51,,SDS--right,Spray Boom,Local Hardware,2025-04-18 12:19:09.748109,Medium,0.4,,Thistle,,t
+VMU-DDECCEAC,VEG-FA3F54D8,Replacement Trimmer Line,26.01,Liters,10.92,242.08,qg59Hw,SDS--week,,Local Hardware,2025-04-09 22:54:53.546994,High,0.51,,,,t
+VMU-0A5D5CC2,VEG-0F64B153,Roundup Pro,25.6,Rolls,21.42,251.26,jd25hI,SDS--fund,Spray Boom,Local Hardware,2025-09-16 16:20:55.123064,Medium,0.5,,,,t
+VMU-59338D4F,VEG-A20737D3,Roundup Pro,17.68,Gallons,15.92,444.34,Et21Jp,SDS--per,Install,AgSupply Co,2025-11-02 18:03:12.858628,High,0.6,,Kudzu,1:50,t
+VMU-B669B61A,VEG-49836239,Mulch,16.81,Rolls,10.94,485.89,Pm94Fb,SDS--rest,Pour,AgSupply Co,2025-08-15 02:56:28.945998,Low,0.44,YG58gB,,,t
+VMU-449995AA,VEG-E36CE5FC,Mulch,13.89,Kg,12.38,169.6,bk24Fw,SDS--adult,,ChemDirect,2026-01-07 10:39:35.874985,Low,0.61,,,,t
+VMU-058BAD35,VEG-5CFEA7C6,Diesel Fuel,16.8,Liters,4.38,351.91,uL12kU,SDS--contain,,AgSupply Co,2025-11-25 05:45:55.157254,Low,0.52,,,,t
+VMU-1AC3DD74,VEG-780626C4,Diesel Fuel,18.47,Kg,8.75,441.61,CA81gK,SDS--treat,Pour,ChemDirect,2025-02-07 23:12:25.954776,High,0.51,,Thistle,1:50,t
+VMU-17E31131,VEG-258E291A,Replacement Trimmer Line,19,Rolls,18.35,222.78,,SDS--say,Install,ChemDirect,2025-03-10 12:31:35.203097,Medium,0.6,,,Pre-mixed,t
+VMU-9A4F9D83,VEG-70CC6C42,Mulch,18.77,Rolls,16.52,284.25,,SDS--story,Backpack,AgSupply Co,2025-07-16 06:44:35.9742,Low,0.63,,,,t
+VMU-3A28C67B,VEG-31BE3775,Replacement Trimmer Line,27,Rolls,16.98,144.97,jh56so,SDS--computer,Install,ChemDirect,2025-04-08 22:12:06.346659,Low,0.59,XX27gM,,Pre-mixed,t
+VMU-41FF97C4,VEG-53910355,Replacement Trimmer Line,16.19,Liters,20.78,400.51,he55KL,SDS--decision,Install,Local Hardware,2025-05-03 11:35:02.140252,Low,0.34,SL64GG,,1:50,t
+VMU-4FF12BD2,VEG-87E0859F,Mulch,16.56,Liters,18.94,487.41,hv20Tu,SDS--treatment,,ChemDirect,2025-05-26 21:46:29.80796,High,0.44,VP53IB,,,t
+VMU-F48651F6,VEG-9DD0E910,Roundup Pro,22.73,Liters,17.66,361.78,nD99qZ,SDS--recognize,Install,Local Hardware,2025-07-15 03:10:32.078242,High,0.34,,Kudzu,,t
+VMU-646FD1A9,VEG-157DC1BD,Mulch,17.65,Gallons,18.01,152.88,La85dY,SDS--thousand,,Local Hardware,2025-12-10 03:16:57.025831,Medium,0.55,xY45VP,,Pre-mixed,t
+VMU-109932AF,VEG-9FCE4778,Diesel Fuel,23.1,Rolls,25.24,324.23,We67JA,SDS--member,Pour,Local Hardware,2025-09-28 04:56:38.730556,High,0.44,,,1:50,t
+VMU-A8D3D8D0,VEG-90F6669B,Roundup Pro,25.77,Rolls,17.99,166.09,Br02uL,SDS--window,Spray Boom,ChemDirect,2025-06-20 00:49:04.593021,High,0.56,,,,t
+VMU-8B2A72B9,VEG-4DC53591,Replacement Trimmer Line,23.91,Kg,26.47,338.83,AJ76wa,SDS--brother,Backpack,Local Hardware,2025-10-04 19:16:39.022195,High,0.63,,,1:50,t
+VMU-C2E4CDE6,VEG-DA5A576A,Mulch,18.08,Rolls,30.96,183.59,,SDS--fill,,AgSupply Co,2026-01-01 10:51:03.0913,Medium,0.63,,,1:100,t
+VMU-0C3EF7B4,VEG-CAC16712,Mulch,14.29,Liters,13.14,428.8,Sn15OH,SDS--meet,Backpack,AgSupply Co,2025-06-14 10:08:16.409516,Medium,0.46,uu29nn,Thistle,1:50,t
+VMU-F5C8B165,VEG-E29A4E17,Diesel Fuel,29.06,Liters,17.75,309.55,,SDS--yes,Install,AgSupply Co,2025-12-31 07:35:28.483566,High,0.57,JE22Uz,,,t
+VMU-78D08361,VEG-FA3F54D8,Mulch,13.95,Gallons,12.87,376.74,,SDS--thus,Install,ChemDirect,2025-01-31 08:55:14.236912,Medium,0.65,,Thistle,,t
+VMU-AAEDE722,VEG-6111FA0D,Mulch,20.5,Liters,19.87,290.49,ct02gl,SDS--notice,Pour,Local Hardware,2025-02-01 22:35:29.210831,Low,0.58,uo64EI,,,t
+VMU-1A9E82C9,VEG-7D094566,Roundup Pro,12.31,Rolls,8.96,135.05,,SDS--collection,Spray Boom,Local Hardware,2025-01-15 14:34:39.164847,Medium,0.51,PX17Yh,General Grass,,t
+VMU-D49FD5D0,VEG-CB537E3E,Mulch,19.07,Liters,22.19,410.31,,SDS--evidence,Install,AgSupply Co,2025-11-26 05:58:26.201044,High,0.47,,,,t
+VMU-DC68B8C2,VEG-11EF8975,Roundup Pro,28.15,Gallons,19.13,328.08,,SDS--generation,Backpack,ChemDirect,2025-08-10 15:20:49.31154,Low,0.47,gs65pE,General Grass,,t
+VMU-4019DD23,VEG-A1AAFF41,Mulch,25.88,Liters,19.14,239.96,wU87xi,SDS--sign,Backpack,ChemDirect,2025-08-29 12:00:15.937118,Medium,0.34,Pr13sq,Kudzu,,t
+VMU-014DE3F7,VEG-84D2CF95,Diesel Fuel,21.47,Gallons,15.78,271.82,,SDS--sometimes,Spray Boom,ChemDirect,2025-11-27 04:58:29.077121,Low,0.43,,,,t
+VMU-63479606,VEG-5951D86B,Replacement Trimmer Line,25.65,Rolls,10.99,244.99,,SDS--manager,Install,ChemDirect,2025-11-25 03:06:06.125097,High,0.6,,,,t
+VMU-83163F07,VEG-EBACF68B,Replacement Trimmer Line,16.48,Liters,13.85,242,sy14hx,SDS--station,,AgSupply Co,2025-08-31 16:28:57.422153,Low,0.32,LU37BW,Thistle,,t
+VMU-6C56D20D,VEG-031A4714,Diesel Fuel,19.51,Liters,12.35,259.43,,SDS--available,Install,Local Hardware,2025-08-12 04:14:51.683009,Low,0.26,HX62EA,,1:100,t
+VMU-38B19D67,VEG-224B7DBD,Replacement Trimmer Line,19.15,Gallons,18.64,307.47,,SDS--situation,Spray Boom,ChemDirect,2025-07-15 04:00:17.844749,High,0.52,,General Grass,,t
+VMU-D4A1F51D,VEG-EC2B08F9,Diesel Fuel,24.27,Gallons,11.93,199.8,,SDS--issue,Pour,ChemDirect,2025-12-04 07:27:28.15574,High,0.48,,,1:50,t
+VMU-21CC9E66,VEG-591C8320,Replacement Trimmer Line,32.67,Kg,9.02,214.91,yn94xX,SDS--third,Install,Local Hardware,2025-04-28 00:48:26.658198,Medium,0.39,,General Grass,1:100,t
+VMU-824144C3,VEG-7B80A235,Mulch,21.63,Liters,27.78,196.2,KH67Xy,SDS--certainly,,Local Hardware,2025-03-10 10:33:33.459193,Low,0.6,,Kudzu,,t
+VMU-84ED8529,VEG-B34D61A5,Replacement Trimmer Line,17.1,Liters,12.04,198.63,iJ37HJ,SDS--last,,Local Hardware,2025-11-23 18:25:43.111512,Medium,0.58,,,1:50,t
+VMU-E1401253,VEG-081A980F,Diesel Fuel,20.29,Rolls,13.83,376.24,ME38WC,SDS--work,Pour,Local Hardware,2025-07-03 14:22:43.533881,High,0.61,,General Grass,,t
+VMU-F143DDA6,VEG-DC3527DB,Diesel Fuel,20,Rolls,8.28,362.04,xg50tA,SDS--environment,Pour,Local Hardware,2025-07-12 20:49:06.118638,Low,0.46,,,,t
+VMU-277D80EF,VEG-FC9C25B8,Roundup Pro,21.67,Kg,17.27,291.94,,SDS--lawyer,Spray Boom,Local Hardware,2025-06-21 21:34:03.810517,High,0.35,,General Grass,1:50,t
+VMU-6285B383,VEG-0CE4E3B9,Diesel Fuel,26.46,Liters,12.74,226.91,,SDS--audience,Pour,ChemDirect,2025-10-15 08:13:55.476566,High,0.51,jA69Wf,,,t
+VMU-F2804A8E,VEG-E3C917F5,Replacement Trimmer Line,23.49,Rolls,19.21,209.17,vi96jk,SDS--experience,Backpack,ChemDirect,2025-06-04 17:51:05.331782,High,0.42,,Kudzu,,t
+VMU-796EB63B,VEG-764BF774,Diesel Fuel,34.66,Kg,30.4,173.73,vw23ZW,SDS--institution,,ChemDirect,2025-09-10 13:29:32.709109,High,0.45,wz39hs,,,t
+VMU-59CF51B2,VEG-A4A7FAF3,Replacement Trimmer Line,23.3,Gallons,12.93,351.55,,SDS--since,,Local Hardware,2025-08-09 05:01:10.366153,Low,0.35,pU31tk,,,t
+VMU-5F9A9BF6,VEG-FD213891,Mulch,17,Liters,14.38,463.98,II94xz,SDS--watch,Install,AgSupply Co,2025-11-11 17:59:35.516725,High,0.47,,,Pre-mixed,t
+VMU-3DEB9B8E,VEG-CCDF0B8B,Mulch,17.3,Liters,15.85,339.99,ha45Cc,SDS--recent,Pour,Local Hardware,2025-11-04 16:45:27.307967,High,0.44,,,Pre-mixed,t
+VMU-6F7B2E84,VEG-E8136426,Roundup Pro,21.08,Rolls,10.4,341.95,,SDS--their,Pour,Local Hardware,2025-11-24 04:04:01.098372,High,0.44,,,,t
+VMU-C63FFA87,VEG-7B1C8B8C,Replacement Trimmer Line,23.68,Rolls,18.68,132.28,DC45iM,SDS--board,Install,Local Hardware,2025-01-29 01:08:15.592476,Low,0.41,ir88qA,,,t
+VMU-48FF925D,VEG-B1B02490,Replacement Trimmer Line,13.37,Gallons,22.37,171.04,Sw19nC,SDS--career,Spray Boom,Local Hardware,2025-08-03 18:01:06.213485,Low,0.41,sJ32vk,,,t
+VMU-57AA206F,VEG-EC2B08F9,Roundup Pro,13.61,Rolls,10.27,150.07,,SDS--prevent,Spray Boom,Local Hardware,2025-03-01 11:12:49.276936,High,0.5,,,Pre-mixed,t
+VMU-1E542FE5,VEG-F5445480,Mulch,20.64,Liters,17.78,259.18,uB00Sr,SDS--term,Install,ChemDirect,2025-11-18 07:04:26.117878,Medium,0.41,,,Pre-mixed,t
+VMU-BF574B73,VEG-A93D94C9,Mulch,27.76,Liters,20.94,223.14,bI41zG,SDS--hard,Backpack,ChemDirect,2025-12-19 19:05:43.798315,Medium,0.51,,,Pre-mixed,t
+VMU-796B9197,VEG-37171957,Diesel Fuel,11.06,Liters,17.46,258.29,,SDS--director,Pour,AgSupply Co,2025-11-28 20:26:21.470029,Low,0.54,Dn88wL,General Grass,Pre-mixed,t
+VMU-866A995B,VEG-9E1CE874,Mulch,17.86,Rolls,5.67,273.74,,SDS--record,Pour,ChemDirect,2025-06-03 09:29:56.617892,High,0.45,,,,t
+VMU-A62324E5,VEG-2E6848BC,Mulch,26.97,Rolls,11.3,276.54,OM30AH,SDS--that,Backpack,ChemDirect,2025-08-27 08:16:25.028922,Medium,0.45,,Kudzu,1:100,t
+VMU-44C29EC1,VEG-0F861282,Replacement Trimmer Line,12.48,Liters,23.5,346.63,cT05gb,SDS--reason,Backpack,Local Hardware,2025-07-05 23:40:09.653163,Medium,0.47,aU68bE,,1:100,t
+VMU-6336074A,VEG-D5DA65E8,Roundup Pro,24.81,Kg,14.34,196.6,,SDS--century,Backpack,ChemDirect,2025-08-20 13:28:59.277432,High,0.57,,,,t
+VMU-035C7344,VEG-A8B3BAF7,Mulch,18.64,Liters,19.05,274.11,sA37hJ,SDS--up,Install,ChemDirect,2025-03-03 18:18:15.438384,High,0.45,,Kudzu,1:100,t
+VMU-AA1A4D46,VEG-EA14F805,Mulch,13.88,Liters,9.16,286.79,,SDS--hold,,ChemDirect,2025-09-01 10:43:57.480254,Low,0.44,qn21OR,,,t
+VMU-3854214F,VEG-BDEC3985,Diesel Fuel,24.47,Liters,8.33,405.56,Dw21jo,SDS--position,Spray Boom,Local Hardware,2026-01-05 04:39:35.583944,High,0.51,,Kudzu,,t
+VMU-B064000A,VEG-15687682,Roundup Pro,24.41,Liters,11.14,343.9,Tz56vB,SDS--heavy,,ChemDirect,2025-10-08 13:22:18.841222,High,0.58,qw69oB,Thistle,1:100,t
+VMU-B368745A,VEG-F5A779FD,Diesel Fuel,17.62,Rolls,19.67,374.33,wy16ZJ,SDS--enough,Backpack,AgSupply Co,2025-11-23 17:32:08.530632,Medium,0.55,,Kudzu,,t
+VMU-BA9F741D,VEG-C48ABBB5,Diesel Fuel,19,Kg,23.21,386.16,Uv07Et,SDS--enter,Spray Boom,AgSupply Co,2025-03-21 07:07:47.185556,High,0.47,WP13SB,,1:50,t
+VMU-E5F2DC09,VEG-38B4957E,Roundup Pro,19.59,Rolls,16.44,337.68,Qf34qV,SDS--serious,Backpack,ChemDirect,2025-11-20 22:54:56.07975,Medium,0.61,,Kudzu,,t
+VMU-254C3CCA,VEG-EA14F805,Mulch,27.06,Liters,6.07,228.13,,SDS--plan,Install,AgSupply Co,2025-03-24 06:08:26.789522,Medium,0.52,,Kudzu,,t
+VMU-3C908400,VEG-2CAB457D,Replacement Trimmer Line,23.84,Rolls,21.39,281.21,Ua94OZ,SDS--coach,,ChemDirect,2025-03-09 03:25:38.649436,Medium,0.28,xv35Ch,,Pre-mixed,t
+VMU-F3030C45,VEG-42B71D8F,Replacement Trimmer Line,13.16,Gallons,7.45,229.07,,SDS--total,Install,Local Hardware,2025-05-23 00:16:37.220143,Low,0.5,,,1:50,t
+VMU-88CF6944,VEG-41D7AB70,Replacement Trimmer Line,26.05,Rolls,14.96,381.58,Lb74im,SDS--tax,,ChemDirect,2025-03-14 04:40:32.042529,High,0.64,cq55Fg,Thistle,,t
+VMU-78A1A21F,VEG-3B1791F7,Replacement Trimmer Line,13.43,Liters,12.8,289.97,Dx21IS,SDS--upon,Backpack,AgSupply Co,2025-09-06 01:31:14.868071,High,0.68,zL09Oo,,,t
+VMU-A9C5F407,VEG-79DE1EFA,Mulch,22.98,Liters,14.72,407.04,Ma54BD,SDS--body,,Local Hardware,2025-08-17 08:22:50.51886,High,0.37,,Thistle,,t
+VMU-FF455004,VEG-93DB1C83,Diesel Fuel,20.33,Gallons,14.84,208.67,,SDS--future,Install,Local Hardware,2025-06-05 08:58:53.324455,Medium,0.51,,,,t
+VMU-C4E538B5,VEG-43CFF51F,Replacement Trimmer Line,25.48,Gallons,12.98,244.17,Su73UT,SDS--safe,,Local Hardware,2025-10-24 18:57:17.766911,Low,0.53,,,,t
+VMU-17BA0C75,VEG-EE1F88AC,Replacement Trimmer Line,27.2,Rolls,10.1,289.43,Vp71Ik,SDS--service,Backpack,ChemDirect,2025-03-06 21:40:20.890882,Medium,0.55,oq74so,,1:100,t
+VMU-ABB29347,VEG-856A0452,Roundup Pro,7.76,Liters,10.13,216.33,,SDS--house,Install,ChemDirect,2025-04-20 19:10:46.016913,Low,0.4,,,1:50,t
+VMU-42E2FCC5,VEG-B5161D5A,Diesel Fuel,22.01,Gallons,12.07,526.89,,SDS--source,Backpack,AgSupply Co,2025-05-08 14:02:26.015484,Medium,0.61,Mk80DT,,1:50,t
+VMU-ECBDDD5A,VEG-A84E3B4C,Roundup Pro,15.19,Liters,12.09,266.14,,SDS--office,Backpack,AgSupply Co,2025-12-13 06:24:07.107199,Low,0.44,,,,t
+VMU-C4CE18A4,VEG-943A604D,Roundup Pro,18.78,Liters,24.1,298.83,cs90Yn,SDS--military,,Local Hardware,2025-12-07 01:14:41.115154,Medium,0.5,,,1:100,t
+VMU-CDEF192A,VEG-2F7EAF9B,Replacement Trimmer Line,12.65,Rolls,9.54,386.59,,SDS--section,Spray Boom,AgSupply Co,2025-05-26 07:30:14.767941,Medium,0.36,,,1:100,t
+VMU-CE49D6F1,VEG-37171957,Mulch,15.97,Gallons,13.73,177.43,,SDS--might,Install,Local Hardware,2025-07-05 00:57:57.983806,Low,0.53,,Kudzu,Pre-mixed,t
+VMU-E6834921,VEG-FD89B719,Mulch,21.51,Kg,14.86,339.69,FJ36Eb,SDS--security,Pour,ChemDirect,2025-03-24 11:19:47.892882,Medium,0.59,Wu23TK,,1:100,t
+VMU-79FF4FB6,VEG-79878E6A,Roundup Pro,24.48,Gallons,5,157.81,rC22kK,SDS--style,,Local Hardware,2025-03-16 00:14:51.721668,Medium,0.49,,,,t
+VMU-BA68CAEA,VEG-EFE6159C,Roundup Pro,14.23,Liters,19.64,352.77,de45Nt,SDS--authority,,Local Hardware,2025-04-28 14:53:25.386851,High,0.28,,General Grass,1:100,t
+VMU-97D2BFA5,VEG-E122BB05,Diesel Fuel,21.18,Liters,16.7,247.38,Yc06DE,SDS--everybody,Backpack,AgSupply Co,2025-04-16 22:31:58.709924,Medium,0.71,Vo82Pt,,1:50,t
+VMU-733DD09E,VEG-7969A630,Roundup Pro,31.75,Gallons,21.82,283.27,,SDS--trip,Pour,AgSupply Co,2025-04-04 23:45:51.235939,High,0.56,,,1:50,t
+VMU-D2962F2A,VEG-22032270,Diesel Fuel,7.53,Gallons,17,277.52,KE89Aj,SDS--water,Backpack,AgSupply Co,2025-12-05 09:00:23.622145,Low,0.37,,Thistle,,t
+VMU-7E9515BC,VEG-E7C84C37,Mulch,19.85,Rolls,18.88,275.93,,SDS--peace,,Local Hardware,2025-02-12 00:58:09.229154,Low,0.51,,,,t
+VMU-958CA819,VEG-6E2059B5,Mulch,21.28,Liters,15.22,326.18,sZ00qU,SDS--high,Spray Boom,Local Hardware,2025-07-04 14:43:52.166671,Medium,0.31,,,,t
+VMU-24DDFB7F,VEG-3296E29C,Mulch,13.9,Rolls,16.32,493.09,qa86Bb,SDS--rather,Pour,Local Hardware,2025-01-09 10:12:14.036644,Medium,0.48,,Kudzu,Pre-mixed,t
+VMU-281DBE99,VEG-7A5BE844,Roundup Pro,22.95,Kg,16.04,437.77,,SDS--where,Pour,Local Hardware,2025-03-27 09:06:34.387223,High,0.47,Ev48IH,,Pre-mixed,t
+VMU-3F115C49,VEG-7C6A8B6C,Mulch,14.37,Gallons,13.35,414.93,iA09rD,SDS--skin,Install,ChemDirect,2025-02-11 12:34:24.872762,High,0.43,,,Pre-mixed,t
+VMU-5393971E,VEG-D50F2C5B,Mulch,15.26,Rolls,25.36,437.68,Df42rj,SDS--business,Spray Boom,Local Hardware,2025-02-02 11:10:27.779408,Medium,0.39,,Thistle,1:100,t
+VMU-FEC3DCC8,VEG-629F8823,Replacement Trimmer Line,25.68,Gallons,22.46,251.61,lE61Tg,SDS--stand,,AgSupply Co,2025-04-18 17:57:32.908703,Medium,0.53,,General Grass,,t
+VMU-BB853027,VEG-C3D0A389,Replacement Trimmer Line,25.08,Gallons,12.52,228.96,,SDS--politics,Backpack,AgSupply Co,2025-07-02 16:52:47.758954,Low,0.51,,,,t
+VMU-C84E8506,VEG-7FEC78A9,Diesel Fuel,14.6,Gallons,15.1,380.66,rs86GX,SDS--evidence,Spray Boom,AgSupply Co,2025-06-07 09:01:40.129534,Medium,0.5,Fp01Kn,General Grass,,t
+VMU-9D532645,VEG-4C998638,Mulch,15.46,Gallons,19.29,201.14,lq43ym,SDS--best,Pour,ChemDirect,2025-05-20 01:26:12.995453,Low,0.61,,General Grass,,t
+VMU-DD06181F,VEG-BA77B3FB,Replacement Trimmer Line,17.55,Gallons,9.32,285.33,ih01vr,SDS--wrong,Spray Boom,AgSupply Co,2025-03-03 11:03:29.863003,High,0.53,,Thistle,1:100,t
+VMU-2D68C528,VEG-FE409E64,Diesel Fuel,15.8,Gallons,14.94,157.77,DC20lf,SDS--feeling,Backpack,ChemDirect,2025-12-06 16:12:27.303803,High,0.57,,Kudzu,,t
+VMU-48482117,VEG-DE4D01AB,Roundup Pro,22.26,Rolls,12.56,229.47,,SDS--capital,Backpack,ChemDirect,2025-10-16 04:20:40.981093,Medium,0.5,,,,t
+VMU-FBCDEB15,VEG-9A8C8D0B,Roundup Pro,15.58,Rolls,14.8,358.86,,SDS--season,Install,ChemDirect,2025-10-07 07:24:00.303309,Low,0.59,,,Pre-mixed,t
+VMU-AA4B1580,VEG-38B4957E,Roundup Pro,16.59,Kg,14.9,325.04,PP42Wa,SDS--big,Install,AgSupply Co,2025-10-31 04:35:16.410227,High,0.5,hs93uG,,,t
+VMU-64D07C4D,VEG-2D07533E,Diesel Fuel,13.21,Kg,3.48,234.47,,SDS--TV,Pour,Local Hardware,2025-08-06 11:12:25.147787,High,0.58,em27tw,Kudzu,Pre-mixed,t
+VMU-3865B646,VEG-A879D7FD,Roundup Pro,12.34,Kg,9.59,312.73,,SDS--hit,Spray Boom,ChemDirect,2025-01-26 02:26:40.06129,High,0.51,,Thistle,,t
+VMU-D60B39C1,VEG-680E8A7D,Mulch,11.11,Rolls,7.68,422.14,,SDS--Mrs,Pour,ChemDirect,2025-04-18 17:40:45.54015,High,0.47,,,,t
+VMU-8BEF6FFE,VEG-C6D1E037,Diesel Fuel,22.35,Liters,8.77,243,,SDS--expert,Backpack,AgSupply Co,2025-05-01 01:15:30.671705,Low,0.49,,,,t
+VMU-89A5E0B5,VEG-88D1D600,Diesel Fuel,21.59,Rolls,16.32,162.67,xI76DY,SDS--color,Spray Boom,AgSupply Co,2025-04-28 05:17:49.349473,Low,0.44,Qe64WZ,Kudzu,,t
+VMU-6413EB7C,VEG-5EC02ED7,Mulch,17.21,Rolls,3.28,219.32,BH54nq,SDS--across,Pour,AgSupply Co,2025-02-22 19:11:22.789848,High,0.55,,,1:100,t
+VMU-25AAED0F,VEG-98CBD771,Roundup Pro,23.56,Rolls,13.53,283.09,,SDS--again,Install,AgSupply Co,2025-07-04 14:13:37.634158,Low,0.56,tR81TR,,Pre-mixed,t
+VMU-037E4EC7,VEG-14E3C7E3,Mulch,17.81,Rolls,12.81,400.71,Jg25or,SDS--adult,Install,ChemDirect,2025-04-03 09:27:02.556167,High,0.52,,,,t
+VMU-8D862B02,VEG-E36CE5FC,Roundup Pro,22.24,Gallons,13.03,275.43,,SDS--here,Install,Local Hardware,2025-03-27 19:20:40.217675,Low,0.55,,Thistle,,t
+VMU-8C65F19B,VEG-98CEFCFE,Diesel Fuel,23.95,Kg,11.82,387.14,,SDS--law,,Local Hardware,2025-04-19 05:40:04.840036,Medium,0.5,,,1:100,t
+VMU-CC3F02BC,VEG-9FCE4778,Replacement Trimmer Line,18.45,Gallons,1.44,229.39,,SDS--argue,Backpack,Local Hardware,2025-12-18 21:32:28.089858,Medium,0.55,AI05Hd,General Grass,1:50,t
+VMU-778192E9,VEG-80A717C0,Roundup Pro,18.27,Rolls,11.58,204.4,nl27xt,SDS--listen,Pour,Local Hardware,2025-01-23 08:06:28.920919,High,0.51,ou32xr,Thistle,1:50,t
+VMU-B67639AD,VEG-3D90AC06,Replacement Trimmer Line,25.65,Kg,18.04,540.97,wL43qw,SDS--bad,Install,AgSupply Co,2025-09-18 09:40:44.861962,High,0.42,,,,t
+VMU-8DE18AFD,VEG-E3266599,Mulch,16.58,Kg,18.93,394.82,LS38HC,SDS--follow,Install,AgSupply Co,2025-03-23 07:46:06.443453,High,0.36,,Thistle,,t
+VMU-92580439,VEG-FC87F242,Replacement Trimmer Line,15.55,Rolls,11.15,471.28,,SDS--add,Pour,ChemDirect,2025-07-15 08:20:27.072904,Medium,0.6,rQ64hf,,,t
+VMU-DDA0CA7C,VEG-C45D7E2A,Diesel Fuel,24.83,Rolls,15.06,274.78,LW51Yp,SDS--fast,Spray Boom,Local Hardware,2025-05-21 22:41:53.011594,Medium,0.3,,,Pre-mixed,t
+VMU-852A5048,VEG-40445C5E,Replacement Trimmer Line,15.79,Liters,8.45,355.04,Iw03rU,SDS--cultural,Install,AgSupply Co,2025-01-22 18:55:37.64471,High,0.57,,,Pre-mixed,t
+VMU-3FB89135,VEG-9FCE4778,Replacement Trimmer Line,24.11,Kg,14.31,262.05,Zx91id,SDS--animal,Install,Local Hardware,2025-05-28 23:32:03.713223,Low,0.55,,,1:100,t
+VMU-70F36B02,VEG-7051C30C,Mulch,20.99,Rolls,10.48,221.47,,SDS--mother,Pour,Local Hardware,2025-08-27 04:10:14.811952,High,0.5,ZI94eW,General Grass,,t
+VMU-429C4A5B,VEG-94564135,Roundup Pro,18.76,Liters,16,321.4,pu99XQ,SDS--future,Install,Local Hardware,2025-08-23 19:42:47.755369,Low,0.68,hb87EL,Thistle,,t
+VMU-74B71255,VEG-0F596952,Roundup Pro,24.99,Gallons,16.32,247.47,,SDS--do,Spray Boom,ChemDirect,2025-11-24 04:16:18.096498,Medium,0.49,,General Grass,,t
+VMU-883FA21D,VEG-9222F0C7,Roundup Pro,17.79,Liters,18.54,493.04,DI38pJ,SDS--customer,Spray Boom,AgSupply Co,2025-05-07 13:28:11.199991,High,0.31,,,,t
+VMU-E1E99E3A,VEG-2BB5704E,Mulch,19.34,Gallons,11.72,417.9,,SDS--recent,,Local Hardware,2025-09-13 18:18:57.36381,High,0.25,cd97Qo,,,t
+VMU-1DFF2916,VEG-18A13658,Replacement Trimmer Line,16.69,Kg,12.85,233.85,iJ11Sj,SDS--these,Backpack,ChemDirect,2025-01-11 23:12:49.66333,Medium,0.59,,Thistle,1:50,t
+VMU-F5FAFC24,VEG-C268459E,Replacement Trimmer Line,20.23,Rolls,19.38,233.64,QD32xL,SDS--term,,AgSupply Co,2025-08-27 18:24:04.458619,Medium,0.42,pD65Xt,General Grass,,t
+VMU-90504670,VEG-598B587A,Roundup Pro,25.34,Liters,12.06,269.03,Tq90xU,SDS--to,,AgSupply Co,2025-06-11 18:30:54.932927,Low,0.52,,General Grass,,t
+VMU-30E5B8FA,VEG-39C6F9AA,Roundup Pro,21.76,Rolls,15.16,173.82,Bf72xr,SDS--clearly,Spray Boom,AgSupply Co,2025-06-24 14:24:54.045245,Low,0.44,,Thistle,Pre-mixed,t
+VMU-F0E17D7C,VEG-5DEEE1B3,Diesel Fuel,13.03,Gallons,8.17,461.6,zG07jn,SDS--TV,Backpack,AgSupply Co,2025-12-23 11:21:29.010988,Medium,0.48,,,1:50,t
+VMU-A91BA06B,VEG-CFDB5D68,Mulch,14.28,Rolls,9.73,321.27,bM96Ns,SDS--can,Backpack,AgSupply Co,2025-03-07 18:11:52.564839,High,0.47,,,Pre-mixed,t
+VMU-24486960,VEG-CA385308,Mulch,12.15,Rolls,15.29,400.11,Dw49NN,SDS--provide,Backpack,ChemDirect,2025-08-01 10:13:58.215218,Medium,0.66,,,,t
+VMU-B2F19EF9,VEG-2103E886,Replacement Trimmer Line,21.54,Rolls,18.84,280.89,Tm67oS,SDS--ball,Pour,ChemDirect,2025-07-28 02:08:35.409261,High,0.53,,,Pre-mixed,t
+VMU-7C7F7A06,VEG-8CBFB062,Diesel Fuel,30.88,Gallons,15.21,255.47,,SDS--understand,Install,ChemDirect,2025-02-04 20:08:25.363288,Medium,0.57,II76ng,General Grass,Pre-mixed,t
+VMU-BBC0DA2F,VEG-EE2DF254,Diesel Fuel,15.93,Gallons,10.8,192.46,RY83VD,SDS--board,Spray Boom,AgSupply Co,2025-08-05 11:30:56.861112,High,0.45,aU46OI,General Grass,,t
+VMU-892F0B64,VEG-DFDCC49E,Roundup Pro,17.28,Rolls,18.12,263.23,xL52QC,SDS--happy,Pour,AgSupply Co,2025-02-20 02:36:00.589038,Medium,0.44,,,,t
+VMU-F7697287,VEG-60ACFF50,Diesel Fuel,16.55,Kg,12.55,282,kv29pn,SDS--base,,Local Hardware,2025-06-22 21:38:38.511644,Low,0.4,Yl28WE,General Grass,1:100,t
+VMU-8240BE79,VEG-D6693AD6,Replacement Trimmer Line,21.37,Gallons,6.11,193.4,Eq19qK,SDS--school,,AgSupply Co,2025-02-08 17:26:33.619499,Medium,0.28,,Kudzu,,t
+VMU-7FB785B9,VEG-F9D22E4C,Diesel Fuel,18.35,Rolls,8.62,217.66,,SDS--course,Install,ChemDirect,2025-01-11 16:19:14.926078,Low,0.31,,,,t
+VMU-EB9A4EBD,VEG-54D70461,Replacement Trimmer Line,26.77,Gallons,-1.69,457.77,,SDS--phone,Install,AgSupply Co,2025-07-27 20:41:13.733325,High,0.64,dV66fV,,,t
+VMU-D967C00D,VEG-72772558,Roundup Pro,24.27,Gallons,15.79,372,aw25JB,SDS--measure,Spray Boom,AgSupply Co,2025-07-23 03:13:19.717515,High,0.59,,,,t
+VMU-C0C5FF00,VEG-890AB663,Mulch,21.57,Liters,22.12,531.21,,SDS--serious,,AgSupply Co,2025-10-03 05:43:16.433378,Low,0.56,CD97kP,General Grass,,t
+VMU-C4FC7C71,VEG-BDEC1674,Roundup Pro,20.21,Kg,14.79,110.01,Wp94wi,SDS--care,Spray Boom,ChemDirect,2025-09-15 08:01:52.066014,High,0.41,,Kudzu,1:50,t
+VMU-AA7C71A8,VEG-B93A4F74,Diesel Fuel,18.26,Kg,24.99,573.08,,SDS--time,Install,Local Hardware,2025-09-21 09:06:22.889129,High,0.56,uG41Cf,General Grass,1:100,t
+VMU-D7CF564F,VEG-0B94AB1E,Roundup Pro,22.01,Kg,21.99,312.62,dE97tU,SDS--stay,,AgSupply Co,2025-06-21 22:02:16.009104,Medium,0.57,yS31EJ,,,t
+VMU-E1C3B2F2,VEG-5E611CE7,Mulch,16.86,Gallons,15.65,226.22,,SDS--final,Pour,ChemDirect,2025-03-13 11:54:50.682974,Low,0.6,NE20jA,,1:50,t
+VMU-167A5689,VEG-C7B20A0F,Diesel Fuel,19.15,Kg,15.65,191.67,MI16Yj,SDS--knowledge,Install,Local Hardware,2025-08-19 04:32:51.190595,High,0.4,,Kudzu,,t
+VMU-E32ACAF2,VEG-DCEAA90A,Roundup Pro,21.45,Liters,20.02,354.69,Wm03TM,SDS--girl,Spray Boom,ChemDirect,2025-03-08 03:00:13.008035,High,0.5,,,,t
+VMU-8B3BD70D,VEG-BD8A2B7E,Roundup Pro,13.9,Rolls,7.17,290.79,rZ98SE,SDS--lawyer,Pour,AgSupply Co,2025-12-12 02:05:13.923173,Low,0.43,HA31Ph,Kudzu,,t
+VMU-0FCF0BED,VEG-3FC4B2F3,Mulch,20.27,Kg,16.67,508.13,cH67qd,SDS--successful,,ChemDirect,2025-09-17 07:27:06.841871,Low,0.48,,Thistle,1:100,t
+VMU-AB40519C,VEG-5B2E0B88,Roundup Pro,5.02,Rolls,19.26,292.07,,SDS--key,Spray Boom,ChemDirect,2025-02-13 22:42:07.016804,Medium,0.73,,Thistle,,t
+VMU-E680F0E9,VEG-5F556DC6,Roundup Pro,24.44,Gallons,15.76,190.09,VR79rm,SDS--perhaps,Spray Boom,Local Hardware,2026-01-02 00:52:40.067339,Medium,0.48,Yt05ez,Kudzu,,t
+VMU-C5E76970,VEG-D8C0E58D,Replacement Trimmer Line,12.18,Kg,9.14,301.18,ll18Tw,SDS--purpose,Spray Boom,AgSupply Co,2025-07-17 02:59:24.484917,Medium,0.33,Jt08Qz,,,t
+VMU-E5F7D1F7,VEG-D310A4AD,Diesel Fuel,20.29,Kg,11.41,207.49,Kw40Ft,SDS--community,Install,AgSupply Co,2025-07-26 00:38:15.505271,Low,0.63,YG05dj,,,t
+VMU-C742E95C,VEG-17CD299D,Roundup Pro,19.03,Kg,17.18,-34.37,UY77TZ,SDS--sister,Pour,Local Hardware,2025-10-29 12:47:03.557059,Medium,0.61,hx16xq,General Grass,,t
+VMU-003838CB,VEG-75CB6D76,Mulch,30.19,Rolls,11.81,214.01,Wa52YX,SDS--need,,Local Hardware,2025-01-31 07:31:54.791038,Medium,0.53,,,,t
+VMU-1D20972B,VEG-8E7A7CC1,Roundup Pro,19.56,Liters,18.27,224.41,vD44Tk,SDS--billion,Backpack,ChemDirect,2025-05-11 14:24:49.566378,Medium,0.42,eU56ti,,Pre-mixed,t
+VMU-E8ECD4C3,VEG-6FDAC70D,Mulch,23.21,Rolls,13.39,261.59,Pl15kh,SDS--option,Spray Boom,ChemDirect,2025-12-08 18:27:00.779551,Low,0.55,,Kudzu,1:50,t
+VMU-9C2BB7C8,VEG-9015FA79,Diesel Fuel,19.17,Kg,22.26,338.82,Hu93KE,SDS--sing,Spray Boom,Local Hardware,2025-08-20 09:23:28.482097,High,0.44,uq43gR,,,t
+VMU-F1203B17,VEG-F8389A31,Mulch,19,Kg,10.12,222.16,MN57sQ,SDS--after,,ChemDirect,2025-06-18 11:31:16.295534,High,0.43,,,,t
+VMU-9E80219E,VEG-1CC05C1E,Diesel Fuel,19.8,Liters,13.9,245.83,rh95iq,SDS--public,Pour,AgSupply Co,2025-02-03 04:21:57.158393,Medium,0.54,,,,t
+VMU-70B12B9E,VEG-15290DFF,Mulch,15.52,Rolls,20.5,403.53,,SDS--seek,Pour,AgSupply Co,2025-10-25 05:56:47.833247,Low,0.56,,Kudzu,,t
+VMU-07EC9ECB,VEG-0FC07C4C,Replacement Trimmer Line,20.78,Liters,2.95,330.59,,SDS--behavior,Install,ChemDirect,2025-03-20 00:02:47.49052,Medium,0.61,,,,t
+VMU-23539BA3,VEG-D9E26FF9,Roundup Pro,18.81,Liters,17.33,261.49,Cl32Df,SDS--public,Backpack,ChemDirect,2025-10-29 08:59:29.009093,Medium,0.56,,Thistle,,t
+VMU-BB710951,VEG-E3C917F5,Replacement Trimmer Line,14.14,Gallons,12.49,243.23,XH58UL,SDS--begin,Pour,Local Hardware,2025-02-15 07:46:36.547014,Medium,0.73,,General Grass,,t
+VMU-75E7E615,VEG-F981F6ED,Replacement Trimmer Line,25.97,Kg,15.97,223,,SDS--represent,Pour,Local Hardware,2025-09-18 04:22:03.903696,Medium,0.61,,Kudzu,,t
+VMU-8D18CD3B,VEG-EFBC485A,Replacement Trimmer Line,25.54,Gallons,10.3,180.77,iV82mW,SDS--scientist,Spray Boom,AgSupply Co,2025-03-20 03:36:14.14424,Low,0.44,,,1:100,t
+VMU-88759C1C,VEG-F8E26A67,Replacement Trimmer Line,19.25,Gallons,5.19,439.65,KG34qr,SDS--chair,Pour,ChemDirect,2025-05-22 04:44:06.141889,High,0.63,,Thistle,,t
+VMU-36A87665,VEG-B8991D15,Replacement Trimmer Line,14.75,Gallons,11.14,333.09,mA50BH,SDS--its,Spray Boom,ChemDirect,2025-05-05 01:03:40.358746,Low,0.67,jV30IM,General Grass,Pre-mixed,t
+VMU-A9B0F2C7,VEG-9D132C8B,Replacement Trimmer Line,27.92,Gallons,10.97,270.53,,SDS--above,Spray Boom,ChemDirect,2025-06-04 08:54:00.949268,Low,0.52,,,,t
+VMU-AE9F969C,VEG-F02B34F7,Replacement Trimmer Line,11.17,Kg,16.28,100.78,,SDS--field,Pour,Local Hardware,2025-04-24 04:20:07.762757,Medium,0.63,,,,t
+VMU-9EDBDACF,VEG-EAD6EB66,Diesel Fuel,24.84,Kg,10.96,514.87,mT38Qg,SDS--each,Backpack,AgSupply Co,2025-01-15 13:58:57.104671,Low,0.41,sr57bq,Kudzu,1:50,t
+VMU-3783B49D,VEG-1CC05C1E,Roundup Pro,19.07,Kg,15.88,407.99,iT00Qn,SDS--case,,Local Hardware,2025-02-10 09:57:47.221287,Medium,0.47,tq88Xw,Thistle,,t
+VMU-2952F27C,VEG-22DFF2DC,Replacement Trimmer Line,21.31,Rolls,19.92,365.07,,SDS--lay,Install,ChemDirect,2025-05-07 04:39:15.418795,Low,0.31,,Kudzu,,t
+VMU-D19BB8D9,VEG-4258D990,Replacement Trimmer Line,33.39,Rolls,9.82,356.58,wY53Dh,SDS--role,Spray Boom,ChemDirect,2025-03-15 07:43:56.550768,Low,0.18,pn33CX,,,t
+VMU-41B7274B,VEG-764D67C9,Replacement Trimmer Line,22.79,Rolls,8.93,268.28,Ey64yG,SDS--outside,Backpack,Local Hardware,2025-04-15 18:19:07.877643,High,0.64,,,1:50,t
+VMU-D2474BA2,VEG-7DEE6AF2,Diesel Fuel,19.3,Liters,16.6,368.48,zE82Yn,SDS--might,,ChemDirect,2025-01-30 02:11:21.316691,High,0.44,,Thistle,,t
+VMU-70E7E59A,VEG-DF06A58E,Diesel Fuel,26.64,Liters,11.15,460.85,hu48oi,SDS--score,Pour,ChemDirect,2025-11-09 17:47:11.239815,High,0.38,zF55gW,,,t
+VMU-CBA0FFE1,VEG-731B0F00,Mulch,16.25,Rolls,15.62,193.58,mw39wf,SDS--listen,,Local Hardware,2025-01-19 12:58:20.798985,High,0.55,,,1:50,t
+VMU-E966DDD6,VEG-6D31097D,Diesel Fuel,9,Gallons,14.45,380.98,fD71vW,SDS--walk,Backpack,ChemDirect,2025-04-19 04:42:02.501038,High,0.36,,Kudzu,,t
+VMU-10379F57,VEG-B9E3527C,Diesel Fuel,17.99,Gallons,12.78,394.72,tG17Ko,SDS--baby,Backpack,ChemDirect,2025-08-30 16:50:01.01429,Medium,0.73,ah96Tc,Kudzu,,t
+VMU-77F91072,VEG-505B6E99,Mulch,26.57,Kg,16.39,300.46,ms18EF,SDS--leg,Pour,AgSupply Co,2025-06-25 19:34:08.05747,High,0.71,HE06Yn,,,t
+VMU-B9DB7BA5,VEG-72B41828,Replacement Trimmer Line,18.53,Kg,23.18,325.17,zM45iV,SDS--consumer,Backpack,Local Hardware,2025-07-03 12:36:58.081219,Low,0.54,Mh69yu,,1:50,t
+VMU-116B46F1,VEG-21253D3E,Mulch,19.81,Rolls,15.9,358.4,,SDS--prepare,Pour,AgSupply Co,2025-01-09 14:09:55.21908,Low,0.44,,,,t
+VMU-3824592F,VEG-897CC946,Replacement Trimmer Line,19.27,Gallons,14.25,322.92,Tu37Yw,SDS--she,,AgSupply Co,2025-10-28 22:56:21.436003,High,0.42,,General Grass,,t
+VMU-C44DE413,VEG-0150139F,Diesel Fuel,27.61,Kg,18.37,301.91,,SDS--knowledge,,AgSupply Co,2025-11-24 07:52:29.058315,Medium,0.61,,Kudzu,1:50,t
+VMU-41EB8F6A,VEG-79DE1EFA,Replacement Trimmer Line,18.29,Kg,13.82,19.47,,SDS--memory,Spray Boom,AgSupply Co,2025-04-26 22:32:30.107603,Medium,0.62,XJ29OG,Kudzu,1:100,t
+VMU-83277911,VEG-C57201A6,Mulch,20.58,Kg,21.75,357.02,Wk83ln,SDS--doctor,Install,ChemDirect,2025-11-28 11:42:48.884872,High,0.45,,Kudzu,,t
+VMU-8E5AA71E,VEG-5E68B677,Diesel Fuel,17.72,Rolls,16.64,187.58,,SDS--part,Pour,AgSupply Co,2025-06-09 09:42:04.054027,Low,0.48,ai82Sb,,,t
+VMU-7407B4EA,VEG-A03DDD68,Roundup Pro,17.57,Kg,6.57,399.12,,SDS--drive,Backpack,Local Hardware,2025-12-20 22:14:21.312915,High,0.41,,,,t
+VMU-C58BF14D,VEG-85A6C623,Diesel Fuel,27.77,Liters,17.85,212.34,Hg14vV,SDS--stuff,Backpack,AgSupply Co,2025-11-15 14:22:03.821372,Low,0.38,lD42tT,Thistle,,t
+VMU-1A574E24,VEG-7A97C53D,Replacement Trimmer Line,15.61,Gallons,11.22,116.26,iP35bS,SDS--provide,Pour,Local Hardware,2025-06-23 05:46:57.519944,Medium,0.45,,,,t
+VMU-C606F1AC,VEG-22032270,Diesel Fuel,19.92,Liters,22.51,373.69,,SDS--about,Spray Boom,AgSupply Co,2025-11-13 10:57:14.858489,High,0.43,CB74vo,,,t
+VMU-D2B714B5,VEG-B246FA22,Diesel Fuel,18.81,Kg,14.54,267.96,UV93Xw,SDS--big,Spray Boom,AgSupply Co,2025-12-11 17:51:36.766996,Medium,0.41,kz32fI,,,t
+VMU-F98540A6,VEG-49E667A1,Replacement Trimmer Line,15.42,Liters,11.51,415.77,,SDS--let,Pour,ChemDirect,2025-03-30 02:07:48.134175,High,0.49,,,,t
+VMU-44539DA8,VEG-E646DD86,Replacement Trimmer Line,16.04,Rolls,24.33,444.76,,SDS--quickly,Spray Boom,ChemDirect,2025-03-23 00:45:26.735395,High,0.6,AM53XB,,,t
+VMU-97ECFC23,VEG-837599C6,Mulch,18.46,Gallons,11.17,247.96,,SDS--civil,Spray Boom,ChemDirect,2025-09-11 04:44:52.461006,Low,0.62,,,1:100,t
+VMU-3773078B,VEG-80A76433,Diesel Fuel,20.29,Gallons,18.19,290.41,cv98nX,SDS--election,Spray Boom,AgSupply Co,2025-08-16 08:06:15.153049,Low,0.42,dL28nl,,,t
+VMU-67518CFC,VEG-2BB688C7,Mulch,19.54,Rolls,16.91,433.06,,SDS--individual,Install,ChemDirect,2025-04-29 23:20:41.585989,Low,0.43,,Kudzu,,t
+VMU-5A98F5D3,VEG-5973F0FB,Roundup Pro,28.94,Kg,13.03,348.5,,SDS--action,Install,ChemDirect,2025-03-01 09:13:16.289463,Low,0.44,AS35Mw,,,t
+VMU-DD44F83F,VEG-1E79C75A,Replacement Trimmer Line,27.05,Liters,18.62,337.64,,SDS--Republican,,Local Hardware,2025-11-07 11:59:45.289033,Low,0.46,rh11UO,General Grass,Pre-mixed,t
+VMU-A58F8961,VEG-E0037D25,Roundup Pro,20.36,Rolls,16.57,426.19,CP55DF,SDS--enjoy,Backpack,ChemDirect,2025-11-17 03:39:06.572779,Medium,0.64,,Kudzu,Pre-mixed,t
+VMU-4A1967F4,VEG-3DE33290,Diesel Fuel,24.44,Kg,5.5,330.76,lt45Rr,SDS--manager,Backpack,ChemDirect,2025-02-23 23:47:04.696101,Medium,0.44,Ei99Ek,,,t
+VMU-A3E43C2C,VEG-2ED9F4CC,Replacement Trimmer Line,22.09,Kg,13.36,335.28,TO78Ie,SDS--bank,Backpack,AgSupply Co,2025-07-25 21:18:58.255105,High,0.5,GR15JQ,,1:50,t
+VMU-0F9EFC1C,VEG-7FEC78A9,Replacement Trimmer Line,18.5,Gallons,8.91,113.54,,SDS--offer,Install,AgSupply Co,2025-11-25 03:17:48.803141,Medium,0.57,,,,t
+VMU-9F033CA8,VEG-470839CA,Mulch,19.43,Kg,17.62,404.48,,SDS--life,Backpack,ChemDirect,2025-06-19 10:30:48.463344,Medium,0.62,lq66cY,General Grass,,t
+VMU-4CF87D57,VEG-50A5C6C9,Diesel Fuel,19.12,Rolls,11.5,189.76,NI36EW,SDS--voice,Backpack,Local Hardware,2025-12-03 14:53:34.183669,Medium,0.51,,Kudzu,,t
+VMU-EC6092A1,VEG-AD82A69A,Mulch,19.54,Rolls,13.37,247.38,,SDS--foot,Spray Boom,ChemDirect,2025-11-23 07:06:35.493688,Medium,0.76,,,,t
+VMU-F6C9E45E,VEG-62648956,Diesel Fuel,17.76,Rolls,15.07,305.92,KS00ny,SDS--usually,Spray Boom,AgSupply Co,2025-12-28 06:14:49.541016,High,0.57,,Kudzu,1:100,t
+VMU-4BC109CE,VEG-A9F215A0,Diesel Fuel,31.14,Gallons,22.09,97.04,Tg01Oc,SDS--grow,Spray Boom,AgSupply Co,2025-09-10 01:39:44.748332,Medium,0.49,dY66oE,,,t
+VMU-AA2245F4,VEG-865FB1B7,Roundup Pro,24.02,Rolls,22.25,232.79,Fz83Px,SDS--speech,Backpack,AgSupply Co,2025-07-02 19:32:34.041602,High,0.48,,Kudzu,1:50,t
+VMU-A5CF699D,VEG-132929D6,Roundup Pro,21.67,Rolls,19.28,347.16,,SDS--scientist,Spray Boom,ChemDirect,2025-06-18 14:41:18.878927,High,0.5,,,,t
+VMU-FF0AA8C3,VEG-14EE55F9,Replacement Trimmer Line,19.77,Liters,20.73,381.44,,SDS--resource,Spray Boom,AgSupply Co,2025-06-08 06:40:03.00452,High,0.41,,,,t
+VMU-E6F17757,VEG-39C928E2,Replacement Trimmer Line,20.8,Liters,17.13,218.3,,SDS--note,Install,AgSupply Co,2025-09-30 09:15:28.286721,High,0.5,,,,t
+VMU-19F1E60E,VEG-EAD6EB66,Mulch,20.75,Liters,8.73,229.56,Ww99NO,SDS--try,Backpack,ChemDirect,2025-11-05 15:54:41.458483,Low,0.62,Ie41zI,,,t
+VMU-83945AEF,VEG-3F6718B3,Mulch,13.04,Liters,9.39,243.94,wx49ss,SDS--name,Pour,Local Hardware,2025-09-13 11:36:05.025475,Low,0.37,,Thistle,,t
+VMU-51F0335A,VEG-2AB4CECD,Diesel Fuel,15.04,Gallons,10.03,409.27,SE77kS,SDS--admit,Pour,AgSupply Co,2025-06-05 09:24:41.568228,High,0.49,Nb37oP,Kudzu,1:50,t
+VMU-7C10E0D4,VEG-CDC41BBB,Roundup Pro,21.66,Gallons,25.45,297.11,lg29Qe,SDS--fine,Backpack,AgSupply Co,2025-02-19 01:43:50.597898,High,0.38,Vl10Fv,General Grass,1:50,t
+VMU-DD518C51,VEG-DAFB748D,Mulch,18.48,Kg,14.39,375.6,Bx37oK,SDS--job,Pour,ChemDirect,2025-10-12 23:59:34.940669,Low,0.36,,,,t
+VMU-02B10C1F,VEG-BD8E9EB1,Mulch,23.78,Rolls,15.08,595.02,,SDS--chair,Pour,ChemDirect,2025-04-13 22:26:14.168183,Low,0.57,,Thistle,,t
+VMU-8EC186B1,VEG-973690D5,Diesel Fuel,15.21,Kg,15.11,197.86,,SDS--west,Pour,AgSupply Co,2025-02-26 19:24:41.416854,High,0.53,,,1:50,t
+VMU-92374FF9,VEG-72772558,Replacement Trimmer Line,24.64,Gallons,23.35,315.96,,SDS--building,,ChemDirect,2025-04-12 04:07:36.292643,Medium,0.56,,,,t
+VMU-F8AC3810,VEG-4B7F7F2C,Mulch,12.49,Liters,15.02,332.49,oZ32qW,SDS--avoid,,ChemDirect,2025-09-11 03:59:02.339903,Medium,0.48,Zy46bH,Thistle,,t
+VMU-CB121241,VEG-A14D7BC5,Replacement Trimmer Line,17.09,Liters,18.59,165.67,zN07vM,SDS--audience,Spray Boom,AgSupply Co,2025-02-12 13:14:08.558085,Medium,0.67,,,1:50,t
+VMU-41E74940,VEG-0675B337,Diesel Fuel,17.17,Gallons,19.96,294.22,,SDS--half,Backpack,Local Hardware,2025-05-20 16:43:02.062035,Low,0.73,,General Grass,,t
+VMU-940DB949,VEG-B8563D20,Roundup Pro,30.88,Rolls,11.35,357.23,,SDS--herself,Backpack,Local Hardware,2025-06-04 23:48:01.672945,Low,0.42,GJ18ZB,Kudzu,,t
+VMU-C54CD48F,VEG-081A980F,Mulch,13.84,Rolls,20.65,261.41,,SDS--certain,Pour,ChemDirect,2025-02-27 02:50:12.325873,Medium,0.48,,,,t
+VMU-0BAE34D1,VEG-8D3EF38F,Mulch,25.49,Kg,14.31,305.49,EC23RR,SDS--training,Backpack,AgSupply Co,2025-12-28 15:42:28.822529,Low,0.57,DH21BH,,,t
+VMU-B8BBA594,VEG-B1D0D431,Mulch,18.39,Liters,16.69,248.68,QX69KM,SDS--especially,Spray Boom,Local Hardware,2025-07-10 14:44:48.411895,Low,0.48,Yy60Ct,Kudzu,1:50,t
+VMU-1A294DFB,VEG-82820E21,Replacement Trimmer Line,10.17,Kg,12.72,228.86,bJ51nP,SDS--college,,AgSupply Co,2025-12-31 00:43:09.873111,High,0.66,eV85MS,,,t
+VMU-75E0D45C,VEG-98E3D442,Mulch,23.03,Kg,19.36,309.68,RD68ZM,SDS--kitchen,Backpack,AgSupply Co,2025-12-03 00:55:22.782153,Low,0.53,,Kudzu,,t
+VMU-E70AFD0F,VEG-683C0317,Replacement Trimmer Line,13.79,Liters,6.51,200.53,IK40zC,SDS--shoulder,Backpack,AgSupply Co,2025-08-21 02:20:53.322681,High,0.26,my71tP,Thistle,Pre-mixed,t
+VMU-22DB8A9C,VEG-811B7CCC,Diesel Fuel,31.14,Liters,11.05,364.05,Wi52rP,SDS--thousand,Spray Boom,Local Hardware,2025-07-15 15:05:56.093431,High,0.56,,,Pre-mixed,t
+VMU-6F35EE35,VEG-0FC07C4C,Mulch,21.88,Liters,16.87,325.79,VY00PK,SDS--past,Spray Boom,Local Hardware,2025-07-29 01:36:44.246243,High,0.41,zN10en,,1:50,t
+VMU-2E513BF9,VEG-6FA778AC,Roundup Pro,23.26,Gallons,12.19,257.43,,SDS--almost,Backpack,ChemDirect,2025-09-08 10:24:15.524651,Medium,0.47,,General Grass,,t
+VMU-FCDAE35B,VEG-9780BA12,Roundup Pro,15.41,Rolls,6.74,239.08,gM30jV,SDS--enough,Pour,ChemDirect,2025-06-12 10:52:39.415256,High,0.5,Dm40DB,General Grass,,t
+VMU-73E0E859,VEG-5DA2A71E,Roundup Pro,20.46,Kg,16.68,374.06,,SDS--trip,Install,AgSupply Co,2025-11-06 23:17:14.426042,Low,0.65,,,1:100,t
+VMU-9B8F3F63,VEG-4B7F7F2C,Roundup Pro,21.41,Gallons,11.27,381.28,Ef34nZ,SDS--oil,Spray Boom,Local Hardware,2025-07-30 18:21:07.238868,Medium,0.38,,Thistle,,t
+VMU-8F5F666F,VEG-BA2BC184,Replacement Trimmer Line,17.31,Kg,16.4,213.13,Nk21Ik,SDS--spring,Install,ChemDirect,2025-11-16 05:34:04.552542,Low,0.49,,Kudzu,,t
+VMU-5C705043,VEG-DDEADB2E,Replacement Trimmer Line,18.76,Kg,14.52,317.87,,SDS--state,Pour,Local Hardware,2025-03-06 13:19:39.889672,Low,0.58,FG50dg,Thistle,,t
+VMU-CEEA426D,VEG-AE33290A,Roundup Pro,26.35,Kg,22.91,341.71,,SDS--allow,Backpack,Local Hardware,2025-12-24 13:26:51.792527,Low,0.61,MR08Yu,Thistle,,t
+VMU-71B568FF,VEG-040BAF4B,Roundup Pro,27.24,Kg,15.26,155.49,ez14QY,SDS--plant,Spray Boom,Local Hardware,2025-07-06 10:55:58.454853,High,0.45,,,,t
+VMU-AED36FDB,VEG-4A17AAEE,Roundup Pro,27.42,Liters,19.06,374.01,Zj04aa,SDS--Democrat,,Local Hardware,2025-09-03 07:13:40.222766,Medium,0.5,zE69fu,,,t
+VMU-B77FF1A1,VEG-735F8F93,Roundup Pro,19.44,Liters,12.21,401.75,,SDS--yet,Install,Local Hardware,2025-05-06 23:30:49.974287,Medium,0.48,,Kudzu,,t
+VMU-0D4FBCF2,VEG-A3DDD0A1,Diesel Fuel,24.15,Liters,19.13,371.88,,SDS--once,,ChemDirect,2025-08-23 11:56:03.087533,High,0.62,LU24eY,General Grass,,t
+VMU-1C101BFB,VEG-EA14F805,Mulch,12.64,Kg,18.65,421.38,dC91cC,SDS--scientist,Pour,ChemDirect,2025-02-11 15:33:08.563814,Medium,0.75,Mq45Bg,Thistle,1:50,t
+VMU-5402BA6D,VEG-9D132C8B,Roundup Pro,32.13,Rolls,21.03,339.26,,SDS--health,Pour,Local Hardware,2025-04-18 14:21:39.000212,High,0.59,lh87GN,Thistle,1:50,t
+VMU-D9098F2D,VEG-8375D488,Roundup Pro,27.12,Kg,27.02,193.84,SC17Bg,SDS--daughter,Backpack,Local Hardware,2025-07-03 03:09:57.140238,Low,0.4,fO88tx,,,t
+VMU-B46FBF5B,VEG-A088610C,Replacement Trimmer Line,19,Kg,19.91,342.61,EO43qS,SDS--item,Backpack,AgSupply Co,2025-04-23 18:53:16.929071,High,0.57,pt45Ai,General Grass,,t
+VMU-4D19E865,VEG-70CC6C42,Replacement Trimmer Line,18.42,Liters,15.22,309.53,xg53re,SDS--style,Install,AgSupply Co,2025-03-22 08:11:30.841715,Low,0.41,,,,t
+VMU-9B723D0B,VEG-554166D2,Diesel Fuel,17.16,Rolls,16.44,463.51,vP36HK,SDS--human,Pour,ChemDirect,2025-02-07 14:54:17.145862,Low,0.5,nn50SY,,Pre-mixed,t
+VMU-4FA7FCA2,VEG-D2DE527E,Roundup Pro,16.46,Liters,24.46,381.37,,SDS--seem,Install,Local Hardware,2025-01-10 14:37:26.162796,High,0.48,qH83cl,Thistle,,t
+VMU-3AC433FE,VEG-B1B02490,Diesel Fuel,19.28,Liters,14.06,279.98,rD64ZB,SDS--better,Backpack,Local Hardware,2025-03-28 14:04:33.361706,Low,0.53,oO77VA,Thistle,Pre-mixed,t
+VMU-C2B150FB,VEG-7A965D43,Diesel Fuel,23.12,Kg,17.48,414.84,Ut21gd,SDS--answer,,Local Hardware,2025-03-16 10:59:21.850564,Low,0.67,sH34IU,Thistle,1:100,t
+VMU-F99E1284,VEG-EB9E9F1D,Diesel Fuel,13.05,Liters,17.92,279.02,,SDS--officer,,Local Hardware,2025-02-02 08:16:20.07212,Medium,0.52,,Thistle,1:100,t
+VMU-418347B6,VEG-37792D97,Roundup Pro,27.78,Rolls,6.94,261.64,vh54lf,SDS--soon,Backpack,Local Hardware,2025-06-05 18:31:24.068289,Low,0.48,Vg27EQ,,,t
+VMU-37B41910,VEG-869D2E34,Mulch,20.21,Liters,20.39,364.04,MS40QL,SDS--produce,,Local Hardware,2025-07-03 10:36:52.040155,High,0.6,,Kudzu,,t
+VMU-1D43349C,VEG-31B91D74,Diesel Fuel,17.48,Liters,20.35,243.8,lM43rv,SDS--small,Install,AgSupply Co,2025-09-24 16:41:15.983267,Medium,0.51,eH20bp,,,t
+VMU-BC390966,VEG-505B6E99,Replacement Trimmer Line,16.24,Liters,11.31,430.46,,SDS--statement,,Local Hardware,2025-06-16 22:26:46.636354,Low,0.65,Na86RL,General Grass,,t
+VMU-C976B0DD,VEG-5EA48972,Replacement Trimmer Line,13.26,Kg,16.34,209.85,eO05ly,SDS--fall,Backpack,Local Hardware,2025-07-07 06:09:01.96578,Medium,0.67,,,,t
+VMU-6206A556,VEG-38C7CD58,Replacement Trimmer Line,19.08,Kg,19.94,357.54,vo72ss,SDS--science,Backpack,AgSupply Co,2025-09-02 23:26:58.917038,High,0.38,,,1:50,t
+VMU-C66742A7,VEG-E21FD66E,Replacement Trimmer Line,23.75,Liters,14.68,344.29,rG96Nu,SDS--including,Backpack,ChemDirect,2025-07-11 23:43:58.651442,Low,0.64,sm85au,,,t
+VMU-504734D5,VEG-6627EFEF,Diesel Fuel,12.81,Rolls,13.23,149.35,,SDS--idea,Spray Boom,Local Hardware,2025-08-31 12:56:23.085162,Low,0.5,,Thistle,Pre-mixed,t
+VMU-B5EA27B5,VEG-953F7139,Replacement Trimmer Line,16.29,Gallons,18.22,388.9,QI93YH,SDS--green,Pour,Local Hardware,2025-11-08 23:25:03.539233,Medium,0.47,,General Grass,,t
+VMU-46983CB6,VEG-C5488173,Diesel Fuel,23.41,Gallons,14.5,340.56,,SDS--remember,Install,Local Hardware,2025-10-21 06:26:48.762045,High,0.43,,,,t
+VMU-55BF3A58,VEG-FDF1FF4C,Mulch,22.3,Gallons,-0.45,149.34,JN00tR,SDS--home,Backpack,AgSupply Co,2025-03-01 02:02:33.879513,Medium,0.56,,,1:50,t
+VMU-B5668F71,VEG-EF340991,Mulch,15.4,Gallons,21.62,450.71,,SDS--determine,Spray Boom,AgSupply Co,2025-09-05 10:50:36.611955,Low,0.5,,,Pre-mixed,t
+VMU-C4C08EA5,VEG-7F9B5D31,Roundup Pro,21.72,Gallons,7.58,388.38,,SDS--interest,,Local Hardware,2025-09-29 11:47:29.604946,High,0.59,gs33CP,General Grass,,t
+VMU-51C5864D,VEG-33CD647F,Diesel Fuel,18.38,Gallons,19.85,526.28,DE92QA,SDS--image,,Local Hardware,2025-02-04 23:12:04.823822,Low,0.54,,General Grass,1:100,t
+VMU-577E6FAC,VEG-B8D97778,Replacement Trimmer Line,21.38,Rolls,23.16,272.13,eh66dM,SDS--figure,Pour,AgSupply Co,2025-10-10 18:25:39.110336,Low,0.29,,,,t
+VMU-BFB03213,VEG-4B2B2DC5,Replacement Trimmer Line,23.97,Kg,20.05,168.63,oZ85Ze,SDS--young,Pour,AgSupply Co,2025-02-26 15:13:46.1779,Low,0.46,,,,t
+VMU-2E891B75,VEG-986F13CA,Diesel Fuel,17.92,Gallons,14.56,364.67,,SDS--of,Spray Boom,Local Hardware,2025-02-04 04:58:44.571073,Low,0.27,zh45eS,,,t
+VMU-9BD3D63D,VEG-29CD2539,Diesel Fuel,17.73,Liters,13.04,433.26,BI14lP,SDS--safe,Backpack,Local Hardware,2025-08-27 05:11:13.003349,Medium,0.5,bs35ot,Thistle,Pre-mixed,t
+VMU-2AC09F3D,VEG-11087DCF,Diesel Fuel,23.97,Gallons,22.08,215.11,oP06Qx,SDS--energy,Backpack,Local Hardware,2025-02-23 15:27:03.350487,High,0.43,,Thistle,1:100,t
+VMU-DFB86351,VEG-54B42661,Diesel Fuel,25.76,Liters,11.43,210.13,rt66CN,SDS--her,Backpack,Local Hardware,2025-04-01 00:48:32.391967,Low,0.5,,,,t
+VMU-46758F3B,VEG-6C103514,Replacement Trimmer Line,18.45,Kg,15.3,192.97,co02iF,SDS--standard,Pour,Local Hardware,2025-01-21 13:04:59.182178,Low,0.38,FV47Bq,Thistle,,t
+VMU-71F7F38C,VEG-89DD9587,Mulch,20.8,Liters,10.18,230.6,XP12ox,SDS--usually,Pour,Local Hardware,2025-08-02 02:05:23.564939,Medium,0.48,,Thistle,,t
+VMU-70853D0E,VEG-1215AC87,Mulch,19.89,Kg,16.2,380.49,ZK26pK,SDS--shoulder,Spray Boom,Local Hardware,2025-12-03 08:44:19.40822,High,0.67,,Thistle,,t
+VMU-F7B16D2E,VEG-E341D57D,Roundup Pro,16.28,Kg,11.14,352.02,hs93Cl,SDS--fear,Pour,ChemDirect,2025-07-13 18:33:44.139516,High,0.44,Rd89Wx,Kudzu,,t
+VMU-526DCB28,VEG-C48ABBB5,Roundup Pro,15.85,Gallons,15.94,306.81,bj05in,SDS--by,Spray Boom,Local Hardware,2025-08-03 18:11:17.102879,Low,0.45,,,,t
+VMU-CD6A0F84,VEG-D169B0A9,Roundup Pro,24.87,Kg,18.13,354.87,gh99JT,SDS--black,Backpack,AgSupply Co,2025-04-19 02:34:59.872337,Medium,0.47,,General Grass,,t
+VMU-23AB492D,VEG-183B9ECE,Roundup Pro,15.15,Liters,14.23,152.08,SY88Fj,SDS--however,Pour,ChemDirect,2025-12-16 06:56:18.948982,High,0.3,yM94VV,,,t
+VMU-85383D0E,VEG-1B909CE8,Replacement Trimmer Line,16.98,Gallons,15.62,375.43,qC63KX,SDS--learn,Backpack,AgSupply Co,2025-12-31 19:55:31.709499,Medium,0.4,yA39Wi,General Grass,,t
+VMU-72CEFBC4,VEG-67A1AA8C,Replacement Trimmer Line,20.6,Gallons,17.74,284.23,,SDS--defense,Pour,AgSupply Co,2025-06-02 23:34:36.216855,Low,0.61,nF49we,,,t
+VMU-94B1DE3A,VEG-B1672198,Replacement Trimmer Line,15.92,Rolls,10.34,541.25,XU38re,SDS--officer,Pour,Local Hardware,2025-05-14 00:25:27.030437,High,0.48,,,,t
+VMU-C140991F,VEG-1E785228,Diesel Fuel,17.81,Kg,20.41,231.82,fT49vp,SDS--research,Spray Boom,Local Hardware,2025-08-11 05:32:49.765567,High,0.54,,,1:50,t
+VMU-28488BE8,VEG-435A7254,Mulch,15.36,Kg,22.43,555.81,rd67JC,SDS--leg,Install,ChemDirect,2025-02-16 21:08:57.482975,Medium,0.45,TO81dv,,,t
+VMU-B4BCC691,VEG-4E34F6B9,Replacement Trimmer Line,21.54,Kg,16.86,249.55,td13Up,SDS--simply,Install,ChemDirect,2025-06-18 15:47:41.931756,Low,0.56,St65OA,,,t
+VMU-88257BBC,VEG-E394A1C4,Roundup Pro,11.62,Gallons,8.23,169.99,Tw40wd,SDS--although,Install,Local Hardware,2025-04-09 14:28:17.618906,Medium,0.56,,,,t
+VMU-344FA666,VEG-00A3AA6D,Diesel Fuel,24.32,Gallons,13.79,214.95,OS53Hy,SDS--official,,AgSupply Co,2025-08-02 05:45:52.362091,Medium,0.47,,General Grass,Pre-mixed,t
+VMU-4F06F244,VEG-8025DE09,Roundup Pro,21.55,Rolls,19.47,207.03,Vk19IV,SDS--hour,Pour,AgSupply Co,2025-09-22 22:21:35.283513,Low,0.35,eF65HY,,1:50,t
+VMU-C93AFCFC,VEG-6627EFEF,Roundup Pro,25.61,Gallons,18.12,234.77,,SDS--beyond,,AgSupply Co,2025-06-08 10:05:58.529474,Low,0.41,,Thistle,,t
+VMU-6AB732F8,VEG-6C34D124,Replacement Trimmer Line,19.38,Liters,16.65,464.94,,SDS--voice,Spray Boom,AgSupply Co,2025-10-13 23:28:29.11584,Medium,0.27,,Thistle,,t
+VMU-0EABD72A,VEG-2103E886,Diesel Fuel,20.21,Kg,5.62,31.74,,SDS--gun,Backpack,ChemDirect,2025-05-20 16:02:40.147505,Medium,0.43,,,,t
+VMU-BD53C9E4,VEG-2AB1B4F6,Replacement Trimmer Line,20.52,Kg,20.37,233.18,Vp81zm,SDS--offer,Install,AgSupply Co,2025-06-01 21:24:47.855062,High,0.41,,,,t
+VMU-8DB0AADD,VEG-FC9A9665,Diesel Fuel,14.5,Liters,11.66,420.85,JR34Eq,SDS--product,,ChemDirect,2025-10-18 07:06:03.182475,Low,0.44,HY94gL,Thistle,1:100,t
+VMU-3CDE28BC,VEG-D7F536D6,Diesel Fuel,19.5,Gallons,21.82,279.63,lP99AG,SDS--way,,ChemDirect,2025-01-18 09:34:22.031118,Low,0.49,XZ94cK,Kudzu,,t
+VMU-7564EF6E,VEG-A727D160,Mulch,17.94,Gallons,9.28,235.63,dm57Vv,SDS--prove,Backpack,ChemDirect,2025-09-11 01:23:23.829391,High,0.5,Ro21RT,,,t
+VMU-4F8AB8A2,VEG-F3ECC68F,Replacement Trimmer Line,30.31,Gallons,5.97,388.38,,SDS--owner,Install,ChemDirect,2025-03-12 10:58:57.165868,Low,0.58,,General Grass,,t
+VMU-C8FB4B5B,VEG-C12605CD,Roundup Pro,15.91,Kg,13.28,379.05,Hf96vE,SDS--behavior,Spray Boom,ChemDirect,2025-04-17 14:01:25.014166,High,0.51,EW62QE,Thistle,,t
+VMU-382D7E8B,VEG-EE333786,Roundup Pro,17.65,Liters,20.72,323.09,lj16yq,SDS--seem,Pour,Local Hardware,2025-08-25 09:56:34.956626,Low,0.43,,Kudzu,,t
+VMU-2AE3F6B2,VEG-767DB54D,Roundup Pro,15.56,Rolls,19.76,235.22,,SDS--peace,Spray Boom,Local Hardware,2025-05-24 09:24:00.739585,Medium,0.57,Yh20WM,,1:50,t
+VMU-F2955590,VEG-008DA5AF,Roundup Pro,18.53,Kg,20,222.08,,SDS--major,Pour,Local Hardware,2025-07-22 14:12:04.111682,Medium,0.38,,Thistle,1:50,t
+VMU-E4782DFF,VEG-632715FE,Roundup Pro,11.5,Kg,11.01,276.33,If37gO,SDS--suffer,Install,ChemDirect,2025-11-28 10:34:05.444041,Medium,0.38,,,,t
+VMU-D8F8FD9B,VEG-BA107395,Roundup Pro,18.23,Rolls,21.13,321.22,pl48Sz,SDS--today,Install,ChemDirect,2025-11-26 18:38:13.814601,High,0.55,HW94eD,,,t
+VMU-1F13AED1,VEG-EFE6159C,Replacement Trimmer Line,22.88,Rolls,8.95,400.65,RZ33SK,SDS--letter,Install,AgSupply Co,2025-01-30 22:59:43.164184,Medium,0.5,dw65sr,,,t
+VMU-8C31F67C,VEG-CDF1C4AC,Replacement Trimmer Line,24.6,Liters,17.49,334.02,Ef62TC,SDS--party,Pour,ChemDirect,2025-05-21 12:52:10.492893,Medium,0.47,WA72Ao,Thistle,,t
+VMU-0A2AFCEB,VEG-37792D97,Replacement Trimmer Line,33.07,Kg,12.19,431.39,mh96iD,SDS--decision,Install,ChemDirect,2025-10-05 08:14:58.857826,Medium,0.48,,,Pre-mixed,t
+VMU-09D3A3AC,VEG-DAC9A8F5,Mulch,21.57,Liters,9.86,204.44,,SDS--recent,,ChemDirect,2025-10-08 12:51:57.834936,Medium,0.47,ys15ru,,,t
+VMU-AF21E94D,VEG-03795FF0,Replacement Trimmer Line,24.55,Liters,5.38,311.58,,SDS--affect,Install,ChemDirect,2025-01-16 22:40:07.245665,Low,0.51,,Kudzu,,t
+VMU-754737A6,VEG-EE2DF254,Replacement Trimmer Line,30.36,Gallons,17.64,230.35,RX71Po,SDS--deal,,ChemDirect,2025-09-23 19:07:16.655215,Medium,0.45,,Thistle,,t
+VMU-DD2FDD5F,VEG-9B1A0D63,Diesel Fuel,18.51,Liters,9.69,247.33,,SDS--rich,,ChemDirect,2025-10-16 02:44:08.414165,High,0.77,,,,t
+VMU-B227D724,VEG-87E0859F,Roundup Pro,19.11,Liters,12.68,187.47,ZX59FZ,SDS--discussion,Pour,Local Hardware,2025-05-03 11:00:12.304547,High,0.44,Tp96hv,Kudzu,,t
+VMU-328E6AF6,VEG-3D90AC06,Diesel Fuel,21.27,Liters,13.7,285.15,aS21NR,SDS--use,,Local Hardware,2025-06-25 02:07:41.427279,Medium,0.42,,Kudzu,,t
+VMU-37E07584,VEG-06FD09EA,Diesel Fuel,18.56,Liters,10.03,335.32,jd29ux,SDS--push,Install,AgSupply Co,2025-05-03 16:29:32.473646,High,0.47,,,,t
+VMU-4CC6A09F,VEG-01D9C27A,Diesel Fuel,18.96,Rolls,9.91,256.86,,SDS--simple,,AgSupply Co,2025-07-02 10:43:34.774811,Low,0.44,,General Grass,1:100,t
+VMU-D1448B70,VEG-5951D86B,Diesel Fuel,22.4,Kg,17.31,258.67,,SDS--surface,,ChemDirect,2025-02-22 22:14:39.808693,Low,0.4,Rv88Ys,,,t
+VMU-9A89CAE0,VEG-9DD0E910,Roundup Pro,18.23,Rolls,19.45,288.27,,SDS--collection,Backpack,Local Hardware,2025-12-11 11:47:58.382195,Medium,0.52,,General Grass,,t
+VMU-8DB9FA9D,VEG-279F104D,Diesel Fuel,18.02,Rolls,9.03,373.96,TT03bK,SDS--page,Spray Boom,AgSupply Co,2025-05-06 05:36:13.613999,High,0.46,,,1:50,t
+VMU-B6C71F1A,VEG-15687682,Replacement Trimmer Line,12.79,Rolls,10.59,378.69,,SDS--husband,,Local Hardware,2025-10-11 21:59:05.945639,Medium,0.62,,,Pre-mixed,t
+VMU-FC9F709C,VEG-EBCE295F,Diesel Fuel,23.17,Kg,20.73,199.5,Fc99FK,SDS--who,Spray Boom,ChemDirect,2025-02-23 20:02:45.355309,Medium,0.65,,Thistle,Pre-mixed,t
+VMU-E9452325,VEG-D6693AD6,Roundup Pro,20.66,Rolls,8.11,34.07,uX61Xx,SDS--page,Backpack,Local Hardware,2025-04-22 16:26:13.814645,High,0.49,Ts82Qm,Thistle,,t
+VMU-3B316CC4,VEG-9DD0E910,Roundup Pro,12.03,Kg,9.95,360.67,,SDS--she,,Local Hardware,2025-01-23 01:43:16.735782,High,0.56,cp32TD,General Grass,,t
+VMU-189CFC02,VEG-ED38C96C,Diesel Fuel,20.96,Kg,15.56,258.99,,SDS--seek,Pour,Local Hardware,2025-10-25 13:20:48.028603,High,0.52,aW46St,Kudzu,Pre-mixed,t
+VMU-3C3C1B1C,VEG-8C9E53EE,Diesel Fuel,12.89,Rolls,12.47,286.18,Fz28bh,SDS--head,Spray Boom,AgSupply Co,2025-12-03 07:48:48.938904,High,0.45,,,1:50,t
+VMU-385B8D6A,VEG-1C3E2A2E,Replacement Trimmer Line,18.39,Kg,15.42,473.87,,SDS--leader,Spray Boom,ChemDirect,2025-09-28 19:42:04.136937,High,0.48,wa45oo,Kudzu,,t
+VMU-8EE69739,VEG-B36ABAB0,Replacement Trimmer Line,10.6,Gallons,17.45,406,GE42wZ,SDS--usually,Install,Local Hardware,2025-09-23 18:35:08.082936,Low,0.67,,General Grass,,t
+VMU-87A4120F,VEG-1215AC87,Roundup Pro,23.4,Liters,16.02,286.77,ew06bz,SDS--near,,AgSupply Co,2025-01-29 09:51:32.113884,High,0.65,Ad42DF,,1:100,t
+VMU-BAE84FA0,VEG-973690D5,Diesel Fuel,15.91,Rolls,16.89,178.89,pi47lH,SDS--majority,Backpack,Local Hardware,2025-10-25 00:01:19.935859,High,0.59,,Kudzu,,t
+VMU-CFD9220B,VEG-39793FAF,Roundup Pro,30.72,Liters,26.47,144.7,To07mL,SDS--gas,Backpack,Local Hardware,2025-11-16 00:12:00.024237,Medium,0.52,td63nb,Kudzu,,t
+VMU-C84844B9,VEG-8423D537,Replacement Trimmer Line,21.48,Kg,18.38,534.64,uc25QS,SDS--mean,Install,AgSupply Co,2025-09-16 22:52:14.524101,High,0.49,,,Pre-mixed,t
+VMU-C79AEA5E,VEG-F9F5D7C3,Replacement Trimmer Line,21.16,Gallons,12.94,124.43,fA10Js,SDS--she,Install,AgSupply Co,2025-03-07 01:51:32.703426,Low,0.69,Kk03hH,General Grass,,t
+VMU-46A76E41,VEG-06FD09EA,Replacement Trimmer Line,20.4,Kg,15.34,475.48,As74qR,SDS--understand,,ChemDirect,2025-06-22 19:34:28.539168,Low,0.64,RE65iF,,,t
+VMU-8398CCDD,VEG-4378B36A,Roundup Pro,18.1,Gallons,19.63,221.94,Gl10rG,SDS--door,Spray Boom,AgSupply Co,2025-09-14 05:47:51.571156,High,0.23,,,,t
+VMU-1ED561B5,VEG-3C515694,Roundup Pro,14.41,Gallons,16.21,143.62,,SDS--trade,,AgSupply Co,2025-11-16 16:02:26.380031,Low,0.54,jz22Yv,Kudzu,,t
+VMU-7AED171D,VEG-21C3F3CA,Roundup Pro,16.26,Liters,19.31,277.3,,SDS--gas,Install,ChemDirect,2025-12-22 08:55:30.420816,Medium,0.63,sQ23sS,Kudzu,,t
+VMU-3DE6DF96,VEG-F11B2749,Replacement Trimmer Line,25.59,Liters,15.57,413.69,Ud90RK,SDS--see,Backpack,ChemDirect,2025-08-15 16:36:45.382916,High,0.49,,,,t
+VMU-DAC88F4F,VEG-4FB2449D,Roundup Pro,19.15,Gallons,19.9,346.63,Ss69cz,SDS--quickly,Pour,AgSupply Co,2025-09-11 08:43:29.834192,Medium,0.54,,,,t
+VMU-6B3BF139,VEG-505B6E99,Diesel Fuel,23.84,Kg,18.4,204.5,RI41vw,SDS--hot,Spray Boom,AgSupply Co,2025-11-25 00:51:06.320371,High,0.75,,Thistle,,t
+VMU-AD2E2164,VEG-00A3AA6D,Mulch,12.95,Gallons,22.18,319.62,bp83LK,SDS--detail,Pour,Local Hardware,2025-08-01 09:15:52.139112,High,0.6,,Thistle,,t
+VMU-995F7AA5,VEG-3B010955,Diesel Fuel,18.9,Liters,17.93,386.64,,SDS--picture,Install,Local Hardware,2025-12-12 05:10:04.820327,Medium,0.72,,,,t
+VMU-37F555C9,VEG-B9F2F0E3,Diesel Fuel,13.6,Liters,7.23,191.39,uY47ZT,SDS--open,,AgSupply Co,2025-02-15 06:02:18.871027,Medium,0.57,Oe59DU,Kudzu,,t
+VMU-85FCCAC7,VEG-9F457135,Replacement Trimmer Line,11.73,Gallons,16,512.19,,SDS--authority,Backpack,AgSupply Co,2025-07-04 07:30:57.896301,Low,0.6,,General Grass,,t
+VMU-497A87EF,VEG-C45D7E2A,Replacement Trimmer Line,22.17,Rolls,20.18,362.17,,SDS--yes,Pour,AgSupply Co,2025-04-02 05:05:15.420175,High,0.42,,Thistle,Pre-mixed,t
+VMU-04204197,VEG-470839CA,Diesel Fuel,17.01,Liters,15.58,265.15,rs00cl,SDS--who,Install,ChemDirect,2025-04-30 13:02:02.465387,High,0.54,cH87xl,,,t
+VMU-71006A86,VEG-F8E79948,Roundup Pro,16.69,Rolls,12.48,331.19,wd32gS,SDS--gas,Backpack,AgSupply Co,2025-07-20 22:28:02.279763,High,0.72,,,1:50,t
+VMU-848D7851,VEG-FC87F242,Diesel Fuel,24.41,Gallons,17.35,221.82,gX80La,SDS--sit,Spray Boom,AgSupply Co,2025-11-11 00:11:42.246077,Low,0.58,,,,t
+VMU-5196D5C1,VEG-604AB9CA,Diesel Fuel,16.76,Kg,14.61,165.52,dz38zu,SDS--rule,Pour,ChemDirect,2025-11-18 12:32:23.242334,Low,0.22,,,1:50,t
+VMU-6D485C9F,VEG-EF590B99,Roundup Pro,20,Gallons,23.41,39.16,,SDS--moment,Pour,AgSupply Co,2025-12-01 12:00:12.232946,High,0.41,,,1:50,t
+VMU-F6AE9495,VEG-B6ACD9D3,Replacement Trimmer Line,26.69,Rolls,23.65,399.19,,SDS--film,Pour,ChemDirect,2025-08-10 15:35:26.579017,Low,0.3,,,,t
+VMU-969EE14A,VEG-83415256,Replacement Trimmer Line,17.67,Kg,11.79,335.97,,SDS--order,Pour,Local Hardware,2025-08-04 19:00:31.537214,Low,0.53,ux61sc,,1:50,t
+VMU-03A50722,VEG-69EE7AC7,Diesel Fuel,20.59,Kg,11.19,298.82,Ul85gW,SDS--turn,,Local Hardware,2025-06-27 23:25:12.679325,Low,0.55,,General Grass,,t
+VMU-CBEC3991,VEG-265FE9CD,Mulch,27.21,Liters,9.84,216.94,dy76yt,SDS--similar,Pour,ChemDirect,2025-04-14 21:08:43.610842,High,0.52,Su55ET,Kudzu,,t
+VMU-4FECAD3F,VEG-726E4EBA,Diesel Fuel,17.15,Liters,13.84,295.07,KF79tE,SDS--significant,Spray Boom,AgSupply Co,2025-05-31 06:58:47.758424,Low,0.53,,,,t
+VMU-F3BA4A99,VEG-128BAEF4,Roundup Pro,20.24,Gallons,15.71,183.95,,SDS--message,Spray Boom,AgSupply Co,2025-11-05 02:50:09.046096,Low,0.51,,,,t
+VMU-4F26953D,VEG-EE2DF254,Mulch,23.41,Liters,18.36,227.25,,SDS--relate,,AgSupply Co,2025-11-30 18:23:44.032332,Low,0.51,fU50fu,General Grass,,t
+VMU-DE04EE17,VEG-B224FAC5,Mulch,18.28,Rolls,12.8,148.95,rO77Jc,SDS--production,Spray Boom,AgSupply Co,2025-08-17 02:29:47.972794,High,0.4,,,,t
+VMU-758853A9,VEG-98CEFCFE,Diesel Fuel,19.79,Gallons,10.32,369.01,,SDS--half,Install,AgSupply Co,2025-05-11 18:52:20.971334,Medium,0.44,,,,t
+VMU-7F304AAF,VEG-F8E79948,Roundup Pro,15.57,Gallons,14.6,264.06,,SDS--daughter,Install,AgSupply Co,2025-12-05 20:02:33.174704,High,0.56,,Kudzu,,t
+VMU-EA522B56,VEG-215A4BDF,Diesel Fuel,26.09,Liters,11.54,250.77,bC64kC,SDS--I,Pour,Local Hardware,2025-05-30 05:36:06.819238,High,0.56,,,Pre-mixed,t
+VMU-E7E394DE,VEG-8D3EF38F,Roundup Pro,9.23,Rolls,19.39,481.4,qn06Mf,SDS--responsibility,Pour,ChemDirect,2025-02-04 19:30:19.352737,Medium,0.37,,,,t
+VMU-D84D0967,VEG-953F7139,Mulch,18.99,Liters,11.21,392.59,tQ11ss,SDS--away,Backpack,Local Hardware,2025-07-29 13:41:29.01659,Low,0.5,hp21fL,Kudzu,Pre-mixed,t
+VMU-FE52C974,VEG-C268459E,Mulch,26.17,Gallons,11.51,323.13,IZ75Uj,SDS--time,Backpack,ChemDirect,2025-09-17 10:40:46.544432,High,0.65,Xj45GI,Thistle,,t
+VMU-8F70A8CA,VEG-27B49A6C,Mulch,21.11,Rolls,15.47,342.98,oo05LU,SDS--camera,Spray Boom,Local Hardware,2025-02-20 07:49:40.502477,Low,0.4,,,,t
+VMU-9F4CF04F,VEG-69BFEADE,Roundup Pro,12.97,Gallons,11.66,355.41,jM39Lv,SDS--especially,Pour,Local Hardware,2025-04-19 19:40:38.26462,Low,0.45,,,,t
+VMU-3687FA36,VEG-62648956,Roundup Pro,16.9,Liters,15.13,125.02,Tf64HP,SDS--poor,Install,Local Hardware,2025-05-31 17:13:02.232797,Low,0.48,WA55OH,,,t
+VMU-D546E16F,VEG-890AB663,Replacement Trimmer Line,24.32,Kg,15.31,276.81,Tt69fj,SDS--look,Pour,ChemDirect,2025-05-04 03:49:24.977677,Low,0.53,ae27eO,Kudzu,,t
+VMU-02D57378,VEG-F4F52709,Roundup Pro,16.33,Rolls,10.55,206.43,lm41mk,SDS--single,,AgSupply Co,2025-12-10 02:12:33.924831,Low,0.52,,Thistle,,t
+VMU-3C3DA277,VEG-FA4AECF4,Replacement Trimmer Line,23.88,Rolls,19.21,303.6,,SDS--woman,Spray Boom,Local Hardware,2025-03-03 12:51:15.466591,High,0.43,,Thistle,1:100,t
+VMU-8848F164,VEG-0BE44736,Roundup Pro,18.92,Gallons,15.94,51.52,ez98Lm,SDS--onto,Backpack,ChemDirect,2025-05-09 09:09:00.11341,High,0.41,,,1:100,t
+VMU-48F60936,VEG-83415256,Replacement Trimmer Line,17.7,Liters,13.36,372.33,,SDS--treat,Pour,AgSupply Co,2025-09-23 13:06:20.044999,Low,0.44,,Kudzu,Pre-mixed,t
+VMU-63B2FA7E,VEG-52909342,Roundup Pro,15.93,Liters,18.29,392.94,Dq68ja,SDS--perhaps,Pour,ChemDirect,2025-08-14 07:11:12.797193,High,0.54,,Kudzu,,t
+VMU-30ABF7FA,VEG-DBC00FEE,Mulch,21.8,Liters,18.58,377,mw84QJ,SDS--join,Backpack,AgSupply Co,2025-07-23 23:28:22.3177,Low,0.55,,General Grass,,t
+VMU-59DB8C47,VEG-F441DB0E,Mulch,19.9,Kg,24.42,348.31,EK92cC,SDS--up,Pour,ChemDirect,2025-09-20 04:53:23.315819,Medium,0.37,,Thistle,,t
+VMU-24E46CFF,VEG-3BB66FCB,Mulch,24.17,Rolls,12.89,286,,SDS--key,Install,ChemDirect,2025-07-13 23:21:26.215982,Medium,0.54,Np63KR,General Grass,1:50,t
+VMU-9B1F9267,VEG-06FD09EA,Diesel Fuel,22.7,Kg,12.76,262.3,,SDS--campaign,Pour,Local Hardware,2025-05-03 12:13:23.277865,High,0.53,,,1:50,t
+VMU-9E8E5DAA,VEG-25D34D56,Mulch,23.05,Gallons,10.78,281.34,,SDS--set,Spray Boom,Local Hardware,2025-06-26 22:09:14.668185,Low,0.41,nN30qk,General Grass,,t
+VMU-53371B2C,VEG-62F7D426,Roundup Pro,17.4,Gallons,23.38,367.43,va65dn,SDS--discuss,,ChemDirect,2025-08-24 13:44:08.211396,Low,0.5,,Kudzu,,t
+VMU-DEA2ED3E,VEG-11FB615C,Roundup Pro,22.39,Kg,18.98,253.71,,SDS--likely,,ChemDirect,2025-09-09 16:55:41.097519,Low,0.37,,,,t
+VMU-1C13CBC7,VEG-48CF0C4E,Roundup Pro,13.03,Gallons,19.8,338.46,ep45cy,SDS--might,,Local Hardware,2025-07-10 23:21:32.215497,Medium,0.5,,,,t
+VMU-2DFD4467,VEG-57975D88,Roundup Pro,16,Kg,22,296.83,,SDS--second,Pour,ChemDirect,2025-08-04 20:25:53.166863,High,0.36,,Kudzu,,t
+VMU-B9E3882B,VEG-1D26AACF,Replacement Trimmer Line,26.35,Gallons,11.52,380,,SDS--carry,,AgSupply Co,2025-06-24 18:17:57.54544,Low,0.48,,,,t
+VMU-CAA16598,VEG-65163E05,Mulch,20.2,Kg,9.46,257.96,,SDS--report,Spray Boom,ChemDirect,2025-11-11 23:44:23.230203,Medium,0.36,,Thistle,Pre-mixed,t
+VMU-13EBA24B,VEG-C4F33F01,Mulch,18.36,Rolls,9.54,352.9,TL04br,SDS--teach,Backpack,Local Hardware,2025-05-22 06:07:41.093927,Medium,0.5,,,,t
+VMU-52E02E76,VEG-8C02B3B5,Diesel Fuel,20.11,Gallons,15.67,288.03,MM04UQ,SDS--source,Install,ChemDirect,2025-02-09 07:14:26.633299,Medium,0.41,,,1:100,t
+VMU-C43903AA,VEG-2B52C8F1,Roundup Pro,22.7,Rolls,16.11,157.2,,SDS--energy,Install,ChemDirect,2025-08-23 16:35:23.234932,Medium,0.51,,Kudzu,,t
+VMU-039AE1A3,VEG-8E3D242A,Diesel Fuel,15.23,Gallons,16.29,222.97,aT47iE,SDS--while,Install,ChemDirect,2025-01-11 03:37:21.595252,High,0.61,OC55ZR,Kudzu,,t
+VMU-5A64F1AA,VEG-386EBBA2,Replacement Trimmer Line,7.37,Rolls,19.69,203.58,jo60vX,SDS--animal,Pour,AgSupply Co,2025-02-03 12:06:03.691273,High,0.42,,,,t
+VMU-3A0765AB,VEG-A7B89EBE,Roundup Pro,18.81,Kg,14.64,286.59,Ni18YT,SDS--know,,ChemDirect,2025-02-28 15:03:25.447154,Medium,0.45,,,,t
+VMU-B729D98D,VEG-592B8F60,Mulch,15.68,Liters,12.48,222.23,,SDS--risk,Pour,Local Hardware,2025-10-12 15:14:54.459604,High,0.45,,General Grass,Pre-mixed,t
+VMU-B7F01CB2,VEG-D6693AD6,Mulch,17.29,Kg,13.91,201.6,ua16Kn,SDS--dream,Backpack,Local Hardware,2025-12-13 19:02:33.413028,Low,0.59,In78Vp,Thistle,1:50,t
+VMU-DA7BE60F,VEG-457A2ECD,Roundup Pro,19.97,Liters,18.13,218.3,ia09Zr,SDS--agency,,ChemDirect,2025-12-20 08:16:43.693589,High,0.55,,Thistle,,t
+VMU-B6C62551,VEG-F34C222D,Roundup Pro,15.95,Gallons,15.94,249.66,ZM47lv,SDS--responsibility,Spray Boom,ChemDirect,2025-07-11 10:29:56.560836,Low,0.31,,,1:50,t
+VMU-64F16C3D,VEG-133487D9,Replacement Trimmer Line,18.44,Gallons,11.09,364.94,fD49BR,SDS--either,,ChemDirect,2025-02-19 09:54:43.350391,Low,0.48,yV52fO,,1:50,t
+VMU-A43363A1,VEG-C7866B7D,Replacement Trimmer Line,22.4,Liters,13.11,350.57,wD84Mw,SDS--whose,Spray Boom,AgSupply Co,2025-02-28 16:37:42.047094,Medium,0.35,,,1:50,t
+VMU-756DE8CC,VEG-DEA03F35,Roundup Pro,17.97,Rolls,22.78,518.52,SH32ZH,SDS--fly,Pour,ChemDirect,2025-03-16 20:55:52.414706,Medium,0.58,HV78HO,,1:50,t
+VMU-E5E10A0C,VEG-31BE3775,Mulch,18.19,Rolls,13.37,407.42,xs12Rl,SDS--trade,Install,ChemDirect,2025-01-08 23:07:01.821546,Medium,0.38,KM28vN,Thistle,,t
+VMU-5B030331,VEG-5F556DC6,Mulch,20.39,Liters,16.49,410.41,,SDS--evening,Install,Local Hardware,2025-03-08 13:35:06.843705,Low,0.46,,General Grass,,t
+VMU-79661FE2,VEG-8755F5B3,Mulch,19.07,Liters,6.28,234.21,,SDS--work,Spray Boom,AgSupply Co,2025-09-17 17:34:40.06569,High,0.48,oe67yf,,,t
+VMU-0B85180C,VEG-AB508C70,Replacement Trimmer Line,15.01,Liters,9.68,283.46,,SDS--to,Backpack,Local Hardware,2025-06-23 00:07:48.401947,Low,0.4,AR57lA,,,t
+VMU-C2E17ED1,VEG-C24BCFEE,Replacement Trimmer Line,14.03,Rolls,11,325.25,ct43ZT,SDS--scene,Backpack,ChemDirect,2025-11-28 05:17:46.648686,Medium,0.59,,,,t
+VMU-CEBBAA64,VEG-2E6848BC,Mulch,12.31,Rolls,23.36,334.13,IW28wA,SDS--worker,,Local Hardware,2025-06-14 20:10:48.295919,Medium,0.63,,Thistle,,t
+VMU-2908DA04,VEG-439C65AB,Roundup Pro,17.54,Gallons,24.14,346.83,,SDS--discussion,Backpack,AgSupply Co,2025-02-12 00:49:51.989581,Medium,0.61,co07yY,,,t
+VMU-0C1AFC04,VEG-2090F568,Mulch,21.51,Gallons,15.38,190.54,ru11aQ,SDS--member,,ChemDirect,2025-02-09 07:39:52.754748,High,0.56,,,1:100,t
+VMU-49AD2962,VEG-B8D97778,Roundup Pro,21.9,Liters,3.25,351.08,PT24Tf,SDS--wear,,Local Hardware,2025-09-10 08:38:41.685767,High,0.53,,,1:50,t
+VMU-5E45F2CE,VEG-99A412C6,Mulch,9.58,Rolls,18.67,351.36,JE42pY,SDS--feeling,Backpack,Local Hardware,2025-03-26 07:28:33.535137,High,0.54,,,Pre-mixed,t
+VMU-204C1EC0,VEG-B0C72ADD,Roundup Pro,27.84,Rolls,16.01,350.42,,SDS--company,Spray Boom,ChemDirect,2025-07-02 03:45:59.925175,High,0.64,,,,t
+VMU-6963A589,VEG-67A1AA8C,Roundup Pro,17.52,Rolls,19.94,420.86,Sh40Ly,SDS--government,Install,Local Hardware,2025-08-06 02:45:41.12138,High,0.49,,Kudzu,,t
+VMU-D3FAA7DF,VEG-1C3E2A2E,Diesel Fuel,11.87,Rolls,12.53,398.51,,SDS--peace,,Local Hardware,2025-04-03 15:30:56.161774,High,0.45,,,,t
+VMU-D9BE1667,VEG-781E163B,Replacement Trimmer Line,16.02,Liters,11.91,392.09,AW57Nr,SDS--Republican,Pour,AgSupply Co,2025-12-22 22:14:17.908242,Medium,0.56,,Thistle,,t
+VMU-5C10A331,VEG-EF590B99,Replacement Trimmer Line,22.64,Liters,11.72,126.67,SX36WI,SDS--card,Spray Boom,Local Hardware,2025-12-23 07:38:24.365149,Low,0.57,,,,t
+VMU-8883C801,VEG-11FB615C,Mulch,30.35,Rolls,15.32,255.19,,SDS--mother,Spray Boom,ChemDirect,2025-06-11 10:24:30.609404,Low,0.56,,,,t
+VMU-C2C86DC7,VEG-5EBFDF34,Diesel Fuel,23.4,Rolls,19.01,275.89,,SDS--peace,Backpack,Local Hardware,2025-10-01 08:23:53.34845,High,0.5,,,,t
+VMU-B5483794,VEG-78DF1187,Replacement Trimmer Line,22.87,Liters,16.95,283.43,VR01Aa,SDS--food,Pour,Local Hardware,2025-11-08 15:21:28.259993,Low,0.42,CM23Ez,,,t
+VMU-050F1460,VEG-38857620,Replacement Trimmer Line,16.38,Kg,14.34,183.27,QP46Xq,SDS--appear,Spray Boom,Local Hardware,2025-11-21 02:19:35.350373,Low,0.43,,Thistle,,t
+VMU-D17B01DB,VEG-726E4EBA,Diesel Fuel,25.36,Gallons,14.23,228.36,uk48jR,SDS--suddenly,,Local Hardware,2025-06-21 00:01:10.921741,High,0.38,,Thistle,,t
+VMU-37452EE4,VEG-F8E79948,Replacement Trimmer Line,20.98,Kg,21.47,295.79,,SDS--eye,Spray Boom,AgSupply Co,2025-12-12 18:06:30.911416,Low,0.73,,Kudzu,,t
+VMU-1F67873F,VEG-02E63AFB,Mulch,23.82,Kg,12.14,269.16,,SDS--perhaps,Pour,ChemDirect,2025-09-01 14:42:41.984702,Medium,0.72,,Kudzu,1:50,t
+VMU-E71261A1,VEG-ABF21532,Diesel Fuel,16.76,Gallons,8.87,404.27,,SDS--choice,,ChemDirect,2025-05-04 08:38:21.138442,High,0.44,,,,t
+VMU-0370F694,VEG-780626C4,Diesel Fuel,15.99,Gallons,20.56,257.46,,SDS--son,,Local Hardware,2025-12-05 07:31:30.468371,High,0.54,Ku76RZ,General Grass,1:100,t
+VMU-A43661C2,VEG-CC1B6584,Mulch,22.53,Kg,16.88,116.16,YR12YW,SDS--painting,Install,AgSupply Co,2025-12-19 05:44:11.527461,Medium,0.57,ln60ZX,Kudzu,,t
+VMU-20CAF6B7,VEG-AED0ACE1,Diesel Fuel,15.9,Gallons,19.17,255.52,jd92UW,SDS--eye,Pour,AgSupply Co,2025-10-08 00:30:57.124722,High,0.54,,General Grass,Pre-mixed,t
+VMU-000BD4F9,VEG-08283F45,Diesel Fuel,23.76,Kg,17.49,453.75,fI66uQ,SDS--sea,Spray Boom,Local Hardware,2025-03-30 00:47:36.672857,Medium,0.4,PJ59zG,Kudzu,,t
+VMU-F073F884,VEG-9743A654,Roundup Pro,14.03,Rolls,17.41,405.59,,SDS--against,,AgSupply Co,2025-03-19 16:17:15.169477,Low,0.53,Kr15bT,,,t
+VMU-25D961BA,VEG-43DBE1AB,Replacement Trimmer Line,16.28,Kg,10.88,373.49,zC68kF,SDS--cut,Pour,Local Hardware,2025-01-17 19:54:16.094573,Low,0.46,,General Grass,,t
+VMU-CC19A6EF,VEG-2A7D2378,Replacement Trimmer Line,18.72,Gallons,5.17,131.01,IS87Ga,SDS--care,Backpack,AgSupply Co,2025-10-27 04:53:16.319798,High,0.57,,,1:100,t
+VMU-16FEACFE,VEG-AE33290A,Roundup Pro,25.38,Kg,18.21,306.91,,SDS--less,Spray Boom,ChemDirect,2025-01-30 17:24:54.502915,Low,0.42,,,Pre-mixed,t
+VMU-40C78265,VEG-5E611CE7,Diesel Fuel,24.22,Kg,7.51,315.79,,SDS--street,,ChemDirect,2025-09-26 12:45:52.698945,Medium,0.6,vP19uF,Kudzu,1:100,t
+VMU-F5F616FB,VEG-CD06518E,Roundup Pro,19.9,Liters,14.39,364.68,,SDS--nearly,,ChemDirect,2025-04-14 07:53:33.035118,Medium,0.32,,,,t
+VMU-E425FEE4,VEG-0FC07C4C,Replacement Trimmer Line,16.72,Kg,1.94,402.59,fj20lk,SDS--knowledge,Install,Local Hardware,2025-04-02 19:53:21.205565,Low,0.48,,General Grass,,t
+VMU-AB8F1A90,VEG-AE04A638,Replacement Trimmer Line,21.58,Kg,12.02,360.17,FS92iw,SDS--serious,Spray Boom,Local Hardware,2025-01-11 16:15:34.799735,Medium,0.49,Fy57vH,,1:100,t
+VMU-FE34F705,VEG-44CD48F0,Replacement Trimmer Line,25.13,Kg,13.75,151.88,iL42Th,SDS--dream,Pour,Local Hardware,2025-03-28 20:04:28.450891,Low,0.46,,,Pre-mixed,t
+VMU-953E50AD,VEG-962B15B6,Roundup Pro,19.33,Kg,16.77,423.12,nI92oq,SDS--own,Spray Boom,Local Hardware,2025-10-25 11:08:14.873574,High,0.5,,General Grass,1:50,t
+VMU-C59133FC,VEG-2D3AFA3B,Mulch,18.27,Kg,19.76,182.96,,SDS--present,Backpack,Local Hardware,2025-12-06 22:42:38.8708,Low,0.32,,Thistle,,t
+VMU-DCA1C784,VEG-5AAAF643,Replacement Trimmer Line,25.22,Rolls,14.07,283.53,kQ14dY,SDS--reality,Backpack,ChemDirect,2025-12-08 10:39:35.488717,Low,0.55,,Thistle,1:50,t
+VMU-D47AA14D,VEG-A088610C,Roundup Pro,22.85,Rolls,24.27,330.56,,SDS--marriage,Pour,Local Hardware,2025-04-26 15:08:51.845768,Medium,0.57,,,,t
+VMU-265AC850,VEG-678C2279,Roundup Pro,22.09,Rolls,7.85,217.28,xW11fr,SDS--side,Spray Boom,ChemDirect,2025-08-18 12:37:46.252125,Low,0.51,WZ57Ax,,,t
+VMU-DE4E1225,VEG-14680284,Replacement Trimmer Line,23.31,Rolls,14.75,237.77,nS59MU,SDS--here,,AgSupply Co,2025-08-27 05:14:54.739438,High,0.56,,,,t
+VMU-E9429F3C,VEG-FD7BBF8D,Replacement Trimmer Line,21.44,Rolls,18.1,287.88,Nv34EH,SDS--us,Backpack,AgSupply Co,2025-04-22 16:50:40.359879,High,0.41,yr02JB,,1:50,t
+VMU-A35E0602,VEG-84D2CF95,Replacement Trimmer Line,12.71,Rolls,18.79,207.15,,SDS--against,Backpack,ChemDirect,2025-12-09 21:14:12.561278,Low,0.56,,Kudzu,,t
+VMU-73C15A37,VEG-8E3D242A,Roundup Pro,19.77,Kg,12.55,430.47,,SDS--rise,Pour,AgSupply Co,2025-12-21 20:48:02.703323,High,0.55,,General Grass,,t
+VMU-3D71413A,VEG-999807E0,Replacement Trimmer Line,17.3,Gallons,13.67,284.34,,SDS--lead,Spray Boom,AgSupply Co,2025-07-22 22:52:06.859971,Low,0.49,nD97XU,Thistle,,t
+VMU-8B723635,VEG-F0C5D36E,Replacement Trimmer Line,19.54,Gallons,13.02,393.52,,SDS--involve,Spray Boom,AgSupply Co,2026-01-04 23:27:12.666378,Medium,0.59,Iu21qi,,,t
+VMU-18BBDF66,VEG-E539A16E,Roundup Pro,21.71,Gallons,11.11,394,WF29ge,SDS--tonight,,ChemDirect,2025-09-11 16:21:41.875293,Low,0.36,,,,t
+VMU-05C4AEE2,VEG-7C359AC7,Mulch,17.89,Gallons,12.64,117.98,Gh01Ci,SDS--trip,Spray Boom,ChemDirect,2025-01-20 07:42:40.164319,Medium,0.28,ek10fR,,1:50,t
+VMU-B6EEF727,VEG-726E4EBA,Diesel Fuel,18.45,Liters,12.37,278.07,Zk18Mr,SDS--music,Install,Local Hardware,2025-12-03 04:10:20.301926,Medium,0.59,nV10cq,Kudzu,,t
+VMU-A52AE5C2,VEG-E89D2FDD,Diesel Fuel,31.22,Kg,21.98,242.51,,SDS--they,,ChemDirect,2025-02-22 02:23:16.656829,High,0.51,,Thistle,,t
+VMU-6A2B0A8F,VEG-629F8823,Roundup Pro,24.11,Kg,14.84,336.05,tL66xx,SDS--long,Pour,Local Hardware,2025-07-14 23:11:22.531121,Medium,0.62,,Kudzu,1:50,t
+VMU-130DCD31,VEG-AD82A69A,Diesel Fuel,23.36,Gallons,6.8,194.02,,SDS--create,Pour,AgSupply Co,2025-08-15 08:48:47.164388,Low,0.58,WF12ZY,Thistle,,t
+VMU-738C66D2,VEG-554166D2,Replacement Trimmer Line,24.64,Rolls,11.8,313.12,Yk62gk,SDS--wonder,Install,Local Hardware,2025-12-25 15:11:21.692716,Low,0.41,kj63rh,Thistle,,t
+VMU-F57C379E,VEG-F868364B,Mulch,30.19,Gallons,10.59,275.09,uA23ht,SDS--international,Install,AgSupply Co,2025-08-26 13:13:00.97862,Medium,0.4,,Thistle,,t
+VMU-784548FD,VEG-BF079965,Replacement Trimmer Line,27.39,Kg,13.4,279.99,,SDS--mind,,Local Hardware,2025-08-26 07:34:45.351784,Medium,0.56,,,,t
+VMU-7CDA47FF,VEG-E74C1BA7,Mulch,13.62,Gallons,16.43,263.22,VP97sA,SDS--available,Install,AgSupply Co,2025-07-01 10:49:31.15059,Medium,0.55,,,,t
+VMU-6C12DFF5,VEG-836C7F0B,Diesel Fuel,23.04,Liters,15.34,324.45,,SDS--pattern,Backpack,AgSupply Co,2025-10-22 21:23:54.205098,Medium,0.71,,,1:100,t
+VMU-54F31DDD,VEG-CD04E5DB,Replacement Trimmer Line,12.81,Liters,16.78,375.54,iC41OG,SDS--we,,Local Hardware,2025-07-20 05:21:30.155189,Medium,0.39,iO80Dk,,1:50,t
+VMU-50F7EF12,VEG-CAC16712,Replacement Trimmer Line,13.48,Kg,12.49,352.76,,SDS--quality,Pour,AgSupply Co,2025-02-22 13:50:23.667903,Medium,0.64,Kb74sb,,,t
+VMU-655BC3B1,VEG-F34C222D,Replacement Trimmer Line,23.35,Kg,8.6,365.13,,SDS--rule,Spray Boom,ChemDirect,2025-05-22 05:13:50.553556,High,0.5,Sv98Vy,Thistle,1:100,t
+VMU-4921FA69,VEG-76E7C153,Mulch,19.47,Liters,11.14,267.8,,SDS--may,,ChemDirect,2025-05-20 20:25:22.644702,Medium,0.55,mu90QL,Thistle,,t
+VMU-B6FAF427,VEG-9BBF6B4A,Replacement Trimmer Line,29.84,Liters,16.74,272.22,,SDS--about,,ChemDirect,2025-09-27 21:26:57.508681,High,0.41,,Thistle,,t
+VMU-3CE1CF1A,VEG-9D5017D1,Replacement Trimmer Line,17.34,Liters,16.93,311.34,BA20Ed,SDS--create,,ChemDirect,2025-03-09 09:11:30.685028,Low,0.62,,Kudzu,,t
+VMU-3CC736E3,VEG-69BFEADE,Replacement Trimmer Line,23.59,Kg,10.16,236.01,tK03SL,SDS--boy,Install,Local Hardware,2025-07-27 23:44:11.705879,High,0.4,Pg04Ie,,,t
+VMU-D5258E0C,VEG-735809D5,Roundup Pro,9.4,Gallons,11.04,263.73,,SDS--enter,Spray Boom,AgSupply Co,2025-04-28 03:55:56.78712,Medium,0.58,,Thistle,1:50,t
+VMU-E5A426A1,VEG-D6619C3D,Diesel Fuel,20.4,Liters,12.62,382.06,sZ58oY,SDS--language,Pour,Local Hardware,2025-05-02 04:18:33.628466,High,0.38,Vh90GH,Kudzu,,t
+VMU-2EFC4081,VEG-E368B1C6,Roundup Pro,11.37,Kg,17.41,226.47,sH96uL,SDS--growth,Spray Boom,Local Hardware,2025-07-22 03:26:58.935336,Medium,0.54,,,,t
+VMU-6EF175E2,VEG-3D90AC06,Diesel Fuel,8.55,Kg,20.43,214.27,,SDS--rock,Spray Boom,ChemDirect,2025-12-05 07:19:25.574369,Low,0.36,fV50xX,Kudzu,Pre-mixed,t

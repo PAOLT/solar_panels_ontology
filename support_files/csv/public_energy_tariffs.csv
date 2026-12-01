@@ -1,0 +1,49 @@
+TariffCode,For_Contract_Num,rateType,PRICE_KWH,time_period,SEASON,is_active
+T-PPA001-S-PK,PPA-001,Time-of-Use,$0.155,Peak (2pm-7pm M-F),Summer,t
+T-PPA001-S-OP,PPA-001,Time-of-Use,$0.082,Off-Peak (All other),Summer,t
+T-PPA001-W-ALL,PPA-001,Fixed,$0.095,,,t
+T-PPA002-FX,PPA-002,Fixed,$0.110,,,t
+T-PPA003-FX,PPA-003,Fixed,$0.098,,,t
+T-PPA004-S-PK,PPA-004,Time-of-Use,$0.140,Peak (1pm-6pm M-F),Summer,t
+T-PPA004-S-OP,PPA-004,Time-of-Use,$0.075,Off-Peak (All other),Summer,t
+T-PPA004-W-ALL,PPA-004,Fixed,$0.088,,,t
+T-PPA005-FX,PPA-005,Fixed,$0.105,,,t
+T-PPA006-S-PK,PPA-006,Time-of-Use,$0.165,Peak (3pm-8pm M-F),Summer,t
+T-PPA006-S-OP,PPA-006,Time-of-Use,$0.090,Off-Peak (All other),Summer,t
+T-PPA006-W-ALL,PPA-006,Fixed,$0.110,,,t
+T-PPA007-FX,PPA-007,Fixed,$0.120,,,t
+T-PPA008-S-PK,PPA-008,Time-of-Use,$0.180,Super Peak (4pm-7pm M-F),Summer,t
+T-PPA008-S-OP,PPA-008,Time-of-Use,$0.085,Off-Peak (All other),Summer,t
+T-PPA009-FX,PPA-009,Fixed,$0.092,,,t
+T-PPA010-FX,PPA-010,Fixed,$0.115,,,t
+T-PPA011-S-PK,PPA-011,Time-of-Use,$0.135,Peak (2pm-7pm M-F),Summer,t
+T-PPA011-S-OP,PPA-011,Time-of-Use,$0.078,Off-Peak (All other),Summer,t
+T-PPA012-FX,PPA-012,Fixed,$0.102,,,t
+T-PPA013-W-PK,PPA-013,Time-of-Use,$0.120,Peak (5pm-9pm M-F),Winter,t
+T-PPA013-W-OP,PPA-013,Time-of-Use,$0.080,Off-Peak (All other),Winter,t
+T-PPA014-FX,PPA-014,Fixed,$0.130,,,t
+T-PPA015-S-PK,PPA-015,Time-of-Use,$0.170,Peak (3pm-7pm M-F),Summer,t
+T-PPA015-S-OP,PPA-015,Time-of-Use,$0.095,Off-Peak (All other),Summer,t
+T-PPA016-FX,PPA-016,Fixed,$0.125,,,t
+T-PPA017-W-PK,PPA-017,Time-of-Use,$0.145,Peak (6am-9am M-F),Winter,t
+T-PPA017-W-OP,PPA-017,Time-of-Use,$0.085,Off-Peak (All other),Winter,t
+T-PPA018-FX,PPA-018,Fixed,$0.118,,,t
+T-PPA019-FX,PPA-019,Fixed,$0.099,,,t
+T-PPA020-S-PK,PPA-020,Time-of-Use,$0.150,Peak (2pm-8pm M-F),Summer,t
+T-PPA020-S-OP,PPA-020,Time-of-Use,$0.080,Off-Peak (All other),Summer,t
+T-PPA021-FX,PPA-021,Fixed,$0.108,,,t
+T-PPA022-FX,PPA-022,Fixed,$0.122,,,t
+T-PPA023-FX,PPA-023,Fixed,$0.133,,,t
+T-PPA024-S-PK,PPA-024,Time-of-Use,$0.190,Super Peak (5pm-8pm M-F),Summer,t
+T-PPA024-S-OP,PPA-024,Time-of-Use,$0.100,Off-Peak (All other),Summer,t
+T-PPA024-W-ALL,PPA-024,Fixed,$0.115,,,t
+T-PPA025-FX,PPA-025,Fixed,$0.085,,,f
+T-PPA026-FX,PPA-026,Fixed,$0.090,,,f
+T-PPA027-FX,PPA-027,Fixed,$0.095,,,f
+T-PPA028-FX,PPA-028,Fixed,$0.100,,,f
+T-PPA029-NEG,PPA-029,Fixed,$0.120,,,f
+T-PPA030-NEG,PPA-030,Fixed,$0.110,,,f
+T-PPA031-FX,PPA-031,Fixed,$0.101,,,t
+T-PPA032-S-PK,PPA-032,Time-of-Use,$0.142,Peak (2pm-7pm M-F),Summer,t
+T-PPA032-S-OP,PPA-032,Time-of-Use,$0.081,Off-Peak (All other),Summer,t
+T-PPA033-W-ALL,PPA-033,Fixed,$0.094,,,t

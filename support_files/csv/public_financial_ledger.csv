@@ -1,0 +1,201 @@
+TxnRef,transaction_date,LinkedSite,LinkedOrder,LinkedContract,LinkedClient,LinkedMFR,TXN_TYPE,amount,CURRENCY,category,DESCRIPTION,invoice_no,PAYMENT_STATUS,entry_ts
+10001,2023-05-31,SP9227,,PPA-001,C1001,,Credit,"$35,250.50",USD,Energy Sale,May 2023 Energy Sale Revenue for SP9227,INV-2023-05-01,Paid,2023-06-05 10:00:00
+10002,2023-05-11,SP9227,WO-1001,,,,Debit,-$275.50,USD,Maintenance,Costs for WO-1001: Inverter Fan Failure Alert,PO-2023-05-101,Paid,2023-05-15 11:00:00
+10003,2023-05-15,,,,,MFR-02,Debit,"-€1,152.50",EUR,Parts Purchase,Purchase of 10x Inverter Fan M5 units,PO-2023-05-102,Paid,2023-05-16 15:00:00
+10004,2023-05-31,,,,,,Debit,"-£42,500.00",GBP,Salaries,May 2023 Payroll for Alpha Team,,Paid,2023-06-01 09:00:00
+10005,2023-05-31,SP6740,,PPA-002,C1002,,Credit,"$58,950.25",USD,Energy Sale,May 2023 Energy Sale Revenue for SP6740,INV-2023-05-02,Paid,2023-06-05 10:05:00
+10006,2023-05-13,SP7738,WO-1003,,,,Debit,-$185.00,USD,Maintenance,Costs for WO-1003: Tracker System Stuck,PO-2023-05-103,Paid,2023-05-18 11:30:00
+10007,2023-06-30,SP7738,,PPA-003,C1003,,Credit,"€47,360.70",EUR,Energy Sale,June 2023 Energy Sale Revenue for SP7738,INV-2023-06-01,Unpaid,2023-07-06 10:10:00
+10008,2023-06-05,,,,,MFR-18,Debit,"-$2,500.00",USD,Parts Purchase,Bulk order of M8 bolts and nuts,PO-2023-06-101,Paid,2023-06-06 14:00:00
+10009,2023-06-30,SP7778,,PPA-004,C1004,,Credit,"$19,875.00",USD,Energy Sale,June 2023 Energy Sale Revenue for SP7778,INV-2023-06-02,Paid,2023-07-06 10:15:00
+10010,2023-07-12,SP9227,WO-1004,,,,Debit,"-£2,932.50",GBP,Maintenance,Costs for WO-1004: Annual Vegetation Management,PO-2023-07-102,Paid,2023-07-15 12:00:00
+10011,2023-06-30,SP9784,,PPA-005,C1005,,Credit,"$26,500.00",USD,Energy Sale,June 2023 Energy Sale Revenue for SP9784,INV-2023-06-03,Overdue,2023-07-06 10:20:00
+10012,2023-06-30,,,,,,Debit,"-$52,000.00",USD,Salaries,June 2023 Payroll for Bravo Team,,Paid,2023-07-01 09:05:00
+10013,2023-07-31,SP6230,,PPA-006,C1006,,Credit,"€36,815.46",EUR,Energy Sale,July 2023 Energy Sale Revenue for SP6230,INV-2023-07-01,Paid,2023-08-05 10:25:00
+10014,2023-07-15,,,,,MFR-11,Debit,"-$36,000.00",USD,Parts Purchase,Purchase of two tracker actuators,PO-2023-07-101,Unpaid,2023-07-16 16:00:00
+10015,2023-05-17,SP6166,WO-1006,,,,Debit,-£595.64,GBP,Maintenance,Costs for WO-1006: Mechanical Noise from Tracker,PO-2023-05-102,Paid,2023-05-20 11:45:00
+10016,2023-07-31,SP9766,,PPA-008,C1008,,Credit,"$49,900.00",USD,Energy Sale,July 2023 Energy Sale Revenue for SP9766,INV-2023-07-02,Paid,2023-08-05 10:30:00
+10017,2023-07-31,,,,,,Debit,"-$48,000.00",USD,Salaries,July 2023 Payroll for Charlie Team,,Paid,2023-08-01 09:10:00
+10018,2023-08-31,SP1937,,PPA-009,C1010,,Credit,"€31,635.00",EUR,Energy Sale,August 2023 Energy Sale Revenue for SP1937,INV-2023-08-01,Paid,2023-09-05 10:35:00
+10019,2023-08-01,SP6740,WO-1010,,,,Debit,-$135.00,USD,Maintenance,Costs for WO-1010: Site Fencing Inspection,PO-2023-08-101,Paid,2023-08-03 12:30:00
+10020,2023-08-20,,,,,MFR-24,Debit,-£382.50,GBP,Parts Purchase,Order of UV-resistant zip ties and sealant,PO-2023-08-102,Paid,2023-08-21 11:00:00
+10021,2023-08-31,SP6929,,PPA-010,C1011,,Credit,"$58,100.20",USD,Energy Sale,August 2023 Energy Sale Revenue for SP6929,INV-2023-08-02,Unpaid,2023-09-05 10:40:00
+10022,2023-08-31,,,,,,Debit,"-$15,000.00",USD,Operational,Land lease payment Q3 2023 for various sites,,Paid,2023-08-31 17:00:00
+10023,2023-09-30,SP6752,,PPA-011,C1012,,Credit,"$52,800.90",USD,Energy Sale,September 2023 Energy Sale Revenue for SP6752,INV-2023-09-01,Paid,2023-10-05 10:45:00
+10024,2023-09-05,SP9766,WO-1023,,,,Debit,-€138.75,EUR,Maintenance,Costs for WO-1023: Safety Signage Inspection,PO-2023-09-101,Paid,2023-09-08 14:00:00
+10025,2023-09-18,,,,,MFR-01,Debit,-$360.00,USD,Parts Purchase,Order of 2x Inverter Communications Cards,,Overdue,2023-09-19 10:00:00
+10026,2023-09-30,SP4434,,PPA-012,C1013,,Credit,"£17,200.00",GBP,Energy Sale,September 2023 Energy Sale Revenue for SP4434,INV-2023-09-02,Paid,2023-10-05 10:50:00
+10027,2023-09-30,,,,,,Debit,"-$51,500.00",USD,Salaries,September 2023 Payroll for Alpha Team,,Paid,2023-10-01 09:15:00
+10028,2023-10-31,SP8991,,PPA-013,C1014,,Credit,"$28,800.00",USD,Energy Sale,October 2023 Energy Sale Revenue for SP8991,INV-2023-10-01,Paid,2023-11-06 10:55:00
+10029,2023-05-20,SP9899,WO-1009,,,,Debit,-$330.00,USD,Maintenance,Cable and labor for ground fault repair,PO-2023-05-104,Paid,2023-05-22 13:00:00
+10030,2023-10-25,,,,,MFR-15,Debit,"-€2,312.50",EUR,Parts Purchase,Purchase of 2x Irradiance Sensors,PO-2023-10-102,Paid,2023-10-26 11:20:00
+10031,2023-10-31,SP8404,,PPA-014,C1015,,Credit,"$44,500.00",USD,Energy Sale,October 2023 Energy Sale Revenue for SP8404,INV-2023-10-02,Paid,2023-11-06 11:00:00
+10032,2023-10-31,,,,,,Debit,"-£43,460.00",GBP,Salaries,October 2023 Payroll for Bravo Team,,Paid,2023-11-01 09:20:00
+10033,2023-11-30,SP3483,,PPA-015,C1016,,Credit,"$24,750.80",USD,Energy Sale,November 2023 Energy Sale Revenue for SP3483,INV-2023-11-01,Paid,2023-12-05 11:05:00
+10034,2023-05-22,SP8426,WO-1011,,,,Debit,-$65.25,USD,Maintenance,Parts and labor for combiner box fuse replacement,PO-2023-05-105,Paid,2023-05-25 10:00:00
+10035,2023-11-15,,,,,MFR-03,Debit,"-$8,600.00",USD,Parts Purchase,Order of 2000 MC4 Connector Pairs,PO-2023-11-101,Unpaid,2023-11-16 13:00:00
+10036,2023-11-30,SP9899,,PPA-017,C1018,,Credit,"€32,837.50",EUR,Energy Sale,November 2023 Energy Sale Revenue for SP9899,INV-2023-11-02,Paid,2023-12-05 11:10:00
+10037,2023-11-30,,,,,,Debit,"-$49,500.00",USD,Salaries,November 2023 Payroll for Charlie Team,,Paid,2023-12-01 09:25:00
+10038,2023-12-31,SP2601,,PPA-018,C1019,,Credit,"£49,118.41",GBP,Energy Sale,December 2023 Energy Sale Revenue for SP2601,INV-2023-12-01,Paid,2024-01-05 11:15:00
+10039,2023-05-29,SP7738,WO-1018,,,,Debit,-$50.00,USD,Maintenance,Labor for tracker motor obstruction removal,PO-2023-05-106,Paid,2023-06-01 14:00:00
+10040,2023-12-10,,,,,MFR-12,Debit,"-$4,400.00",USD,Parts Purchase,Purchase of 2x Slew Drives for stock,PO-2023-12-101,Paid,2023-12-11 15:00:00
+10041,2023-12-31,SP8426,,PPA-019,C1020,,Credit,"$52,300.00",USD,Energy Sale,December 2023 Energy Sale Revenue for SP8426,INV-2023-12-02,Overdue,2024-01-05 11:20:00
+10042,2023-12-31,,,,,,Debit,"-$25,000.00",USD,Operational,Insurance premium for 2024,,Paid,2023-12-20 10:00:00
+10043,2024-01-31,SP5779,,PPA-020,C1021,,Credit,"$20,500.00",USD,Energy Sale,January 2024 Energy Sale Revenue for SP5779,INV-2024-01-01,Paid,2024-02-05 11:25:00
+10044,2023-05-30,SP6230,WO-1019,,,,Debit,-€74.00,EUR,Maintenance,Labor for retorquing loose connection,PO-2023-05-107,Paid,2023-06-02 12:00:00
+10045,2024-01-20,,,,,MFR-22,Debit,"-$2,100.00",USD,Parts Purchase,Purchase of 1x Main AC Disconnect Switch,,Unpaid,2024-01-21 16:00:00
+10046,2024-01-31,SP4156,,PPA-021,C1022,,Credit,"£22,632.25",GBP,Energy Sale,January 2024 Energy Sale Revenue for SP4156,INV-2024-01-02,Paid,2024-02-05 11:30:00
+10047,2024-01-31,,,,,,Debit,"-$50,500.00",USD,Salaries,January 2024 Payroll for Alpha Team,,Paid,2024-02-01 09:30:00
+10048,2024-02-29,SP8505,,PPA-022,C1023,,Credit,"$41,200.00",USD,Energy Sale,February 2024 Energy Sale Revenue for SP8505,INV-2024-02-01,Paid,2024-03-05 11:35:00
+10049,2023-06-01,SP6740,WO-1021,,,,Debit,-$50.00,USD,Maintenance,Labor for false alarm investigation in WO-1021,PO-2023-06-103,Paid,2023-06-04 10:00:00
+10050,2024-02-15,,,,,MFR-16,Debit,"-€6,937.50",EUR,Parts Purchase,New CS1000 Weather Sensor for SP9227,PO-2024-02-101,Paid,2024-02-16 14:00:00
+10051,2024-02-29,SP7824,,PPA-023,C1024,,Credit,"$24,900.80",USD,Energy Sale,February 2024 Energy Sale Revenue for SP7824,INV-2024-02-02,Paid,2024-03-05 11:40:00
+10052,2024-02-29,,,,,,Debit,"-£43,050.00",GBP,Salaries,February 2024 Payroll for Bravo Team,,Paid,2024-03-01 09:35:00
+10053,2024-03-31,SP8899,,PPA-024,C1025,,Credit,"$48,800.00",USD,Energy Sale,March 2024 Energy Sale Revenue for SP8899,INV-2024-03-01,Unpaid,2024-04-05 11:45:00
+10054,2023-06-05,SP6929,WO-1024,,,,Debit,"-$2,150.00",USD,Maintenance,Costs for WO-1024: Inverter Internal Fault,PO-2023-06-104,Paid,2023-06-08 13:00:00
+10055,2024-03-10,,,,,MFR-14,Debit,"-$1,400.00",USD,Parts Purchase,Order of 20x Inverter Air Filters for stock,,Paid,2024-03-11 15:30:00
+10056,2024-03-31,SP4149,,PPA-025,C1009,,Credit,"€13,412.50",EUR,Energy Sale,March 2024 Energy Sale Revenue for SP4149,INV-2024-03-02,Overdue,2024-04-05 11:50:00
+10057,2024-03-31,,,,,,Debit,"-$48,500.00",USD,Salaries,March 2024 Payroll for Charlie Team,,Paid,2024-04-01 09:40:00
+10058,2024-04-30,SP9282,,PPA-026,C1026,,Credit,"$19,950.00",USD,Energy Sale,April 2024 Energy Sale Revenue for SP9282,INV-2024-04-01,Paid,2024-05-06 11:55:00
+10059,2023-06-05,SP8404,WO-1025,,,,Debit,-£159.90,GBP,Maintenance,Labor and parts for WO-1025: Tracker Not Responding,PO-2023-06-105,Paid,2023-06-07 16:00:00
+10060,2024-04-05,,,,,MFR-01,Debit,-$900.00,USD,Parts Purchase,Purchase of 5x Inverter Communications Cards,PO-2024-04-101,Unpaid,2024-04-06 11:00:00
+10061,2024-04-30,SP2948,,PPA-027,C1027,,Credit,"$23,400.60",USD,Energy Sale,April 2024 Energy Sale Revenue for SP2948,INV-2024-04-02,Paid,2024-05-06 12:00:00
+10062,2024-04-30,,,,,,Debit,"-$15,500.00",USD,Operational,Land lease payment Q2 2024 for various sites,,Paid,2024-04-30 17:05:00
+10063,2024-01-31,SP9227,,PPA-001,C1001,,Credit,"$33,500.00",USD,Energy Sale,January 2024 Energy Sale Revenue for SP9227,INV-2024-01-03,Paid,2024-02-05 12:05:00
+10064,2023-06-08,SP5779,WO-1028,,,,Debit,-€55.50,EUR,Maintenance,Labor for WO-1028: Junction Box Hot Spot,PO-2023-06-106,Paid,2023-06-10 10:30:00
+10065,2024-01-15,,,,,MFR-19,Debit,"-$1,875.00",USD,Parts Purchase,Order of 500x Mid Clamp Assemblies,PO-2024-01-102,Paid,2024-01-16 14:20:00
+10066,2024-01-31,SP6740,,PPA-002,C1002,,Credit,"£45,432.66",GBP,Energy Sale,January 2024 Energy Sale Revenue for SP6740,INV-2024-01-04,Unpaid,2024-02-05 12:10:00
+10067,2023-09-08,SP9766,WO-1023,,,,Debit,-$150.00,USD,Maintenance,Expense for signage replacement,PO-2023-09-103,Paid,2023-09-11 09:45:00
+10068,2024-02-29,SP7738,,PPA-003,C1003,,Credit,"$48,900.00",USD,Energy Sale,February 2024 Energy Sale Revenue for SP7738,INV-2024-02-03,Paid,2024-03-05 12:15:00
+10069,2023-06-10,SP9282,WO-1030,,,,Debit,"-$1,470.00",USD,Maintenance,Costs for WO-1030: Transformer Over Temperature,PO-2023-06-107,Paid,2023-06-13 11:50:00
+10070,2024-02-20,,,,,MFR-11,Debit,"-€4,070.00",EUR,Parts Purchase,Purchase of 2x Slew Drives,,Overdue,2024-02-21 13:10:00
+10071,2024-02-29,SP7778,,PPA-004,C1004,,Credit,"$18,500.00",USD,Energy Sale,February 2024 Energy Sale Revenue for SP7778,INV-2024-02-04,Paid,2024-03-05 12:20:00
+10072,2024-01-02,SP9227,WO-1004,,,,Debit,"-$3,450.00",USD,Maintenance,Annual Vegetation Management,PO-2024-01-02,Paid,2024-01-02 11:18:23
+10073,2024-01-02,SP9227,WO-1004,,,,Debit,-£197.50,GBP,Maintenance,Annual Vegetation Management,PO-2024-01-02,Paid,2024-01-02 11:18:23
+10074,2024-04-30,SP7202,,PPA-027,C1027,,Credit,"$21,800.00",USD,Energy Sale,April 2024 Energy Sale Revenue for SP7202,INV-2024-04-03,Paid,2024-05-07 12:25:00
+10075,2023-07-13,SP7356,WO-1041,,,,Debit,-$80.00,USD,Maintenance,Labor for SCADA server reboot,PO-2023-07-103,Paid,2023-07-14 09:00:00
+10076,2024-03-20,,,,,MFR-21,Debit,"-$2,400.00",USD,Parts Purchase,Order for 2x BESS backup battery packs,,Unpaid,2024-03-21 10:15:00
+10077,2024-03-31,SP3459,,PPA-028,C1028,,Credit,"$31,500.40",USD,Energy Sale,March 2024 Energy Sale Revenue for SP3459,INV-2024-03-03,Paid,2024-04-05 12:30:00
+10078,2024-04-30,,,,,,Debit,"-$51,000.00",USD,Salaries,April 2024 Payroll for All Teams,,Paid,2024-05-01 09:45:00
+10079,2024-04-30,SP8454,,PPA-029,C1029,,Credit,"€45,787.50",EUR,Energy Sale,April 2024 Energy Sale Revenue for SP8454,INV-2024-04-04,Paid,2024-05-07 12:35:00
+10080,2023-07-27,SP2528,WO-1045,,,,Debit,-$135.00,USD,Maintenance,Parts and labor for connector replacement,PO-2023-07-104,Paid,2023-07-28 15:00:00
+10081,2024-04-15,,,,,MFR-12,Debit,-£738.00,GBP,Parts Purchase,Purchase of 2x Tracker Bearings,PO-2024-04-102,Paid,2024-04-16 11:30:00
+10082,2024-04-30,SP4406,,PPA-030,C1030,,Credit,"$41,000.00",USD,Energy Sale,April 2024 Energy Sale Revenue for SP4406,INV-2024-04-05,Overdue,2024-05-07 12:40:00
+10083,2023-09-30,SP9227,,PPA-001,C1001,,Credit,"$33,000.00",USD,Energy Sale,September 2023 Energy Sale Revenue,INV-2023-09-01,Paid,2023-10-05 12:45:00
+10084,2023-10-31,SP6740,,PPA-002,C1002,,Credit,"$56,000.00",USD,Energy Sale,October 2023 Energy Sale Revenue,INV-2023-10-01,Paid,2023-11-05 12:50:00
+10085,2023-06-20,SP8841,WO-1038,,,,Debit,-$550.00,USD,Maintenance,Module replacement for WO-1038,PO-2023-06-108,Paid,2023-06-22 10:00:00
+10086,2023-11-30,SP7738,,PPA-003,C1003,,Credit,"€45,787.50",EUR,Energy Sale,November 2023 Energy Sale Revenue,INV-2023-11-01,Paid,2023-12-05 12:55:00
+10087,2023-06-20,,,,,MFR-18,Debit,-$120.00,USD,Parts Purchase,Specialty bolts for racking,,Paid,2023-06-21 11:15:00
+10088,2023-12-31,SP7778,,PPA-004,C1004,,Credit,"£14,760.00",GBP,Energy Sale,December 2023 Energy Sale Revenue,INV-2023-12-01,Unpaid,2024-01-05 13:00:00
+10089,2023-12-31,,,,,,Debit,"-$55,000.00",USD,Salaries,December 2023 Payroll for All Teams,,Paid,2024-01-01 09:50:00
+10090,2024-01-31,SP9784,,PPA-005,C1005,,Credit,"$24,000.00",USD,Energy Sale,January 2024 Energy Sale Revenue,INV-2024-01-05,Paid,2024-02-05 13:05:00
+10091,2023-06-27,SP4758,WO-1045,,,,Debit,-$135.00,USD,Maintenance,Connector replacement for WO-1045,PO-2023-06-110,Paid,2023-06-28 14:30:00
+10092,2024-01-25,,,,,MFR-04,Debit,-$550.00,USD,Parts Purchase,AC Breaker stock replenishment,PO-2024-01-103,Paid,2024-01-26 12:45:00
+10093,2024-02-29,SP6230,,PPA-006,C1006,,Credit,"€33,300.00",EUR,Energy Sale,February 2024 Energy Sale Revenue,INV-2024-02-05,Paid,2024-03-05 13:10:00
+10094,2024-01-31,SP6166,,PPA-007,C1007,,Credit,"$25,500.00",USD,Energy Sale,January 2024 Energy Sale Revenue for SP6166,INV-2024-01-06,Overdue,2024-02-05 13:15:00
+10095,2024-03-31,SP9766,,PPA-008,C1008,,Credit,"$47,000.00",USD,Energy Sale,March 2024 Energy Sale Revenue for SP9766,INV-2024-03-04,Paid,2024-04-05 13:20:00
+10096,2023-07-06,SP7778,WO-1055,,,,Debit,-£65.60,GBP,Maintenance,Labor for WO-1055,PO-2023-07-105,Paid,2023-07-08 10:00:00
+10097,2024-03-22,,,,,MFR-11,Debit,"-$3,600.00",USD,Parts Purchase,Tracker Actuator for stock,PO-2024-03-103,Paid,2024-03-23 11:25:00
+10098,2024-04-30,SP1937,,PPA-009,C1010,,Credit,"$33,000.00",USD,Energy Sale,April 2024 Energy Sale Revenue for SP1937,INV-2024-04-06,Paid,2024-05-07 13:25:00
+10099,2024-04-30,,,,,,Debit,"-$16,000.00",USD,Operational,Land lease payment Q2 2024,,Paid,2024-04-30 16:30:00
+10100,2024-04-30,SP6929,,PPA-010,C1011,,Credit,"€51,800.00",EUR,Energy Sale,April 2024 Energy Sale Revenue for SP6929,INV-2024-04-07,Unpaid,2024-05-07 13:30:00
+10101,2023-07-14,SP3459,WO-1033,,,,Debit,-$50.00,USD,Maintenance,Labor for Data Logger reboot,PO-2023-07-106,Paid,2023-07-15 14:00:00
+10102,2023-10-31,SP9227,,PPA-001,C1001,,Credit,"$34,000.00",USD,Energy Sale,October 2023 Energy Sale Revenue for SP9227,INV-2023-10-03,Paid,2023-11-06 13:35:00
+10103,2024-01-10,,,,,MFR-02,Debit,"-£1,025.00",GBP,Parts Purchase,10x Inverter Fan M5 units,PO-2024-01-104,Paid,2024-01-11 11:00:00
+10104,2023-11-30,SP6740,,PPA-002,C1002,,Credit,"$57,000.00",USD,Energy Sale,November 2023 Energy Sale Revenue for SP6740,INV-2023-11-03,Paid,2023-12-05 13:40:00
+10105,2023-07-21,SP7202,WO-1035,,,,Debit,-$50.00,USD,Maintenance,Labor for WO-1035 hot spot follow-up,PO-2023-07-107,Paid,2023-07-22 15:00:00
+10106,2023-12-31,SP7738,,PPA-003,C1003,,Credit,"$50,000.00",USD,Energy Sale,December 2023 Energy Sale Revenue for SP7738,INV-2023-12-03,Unpaid,2024-01-05 13:45:00
+10107,2024-02-05,,,,,MFR-18,Debit,"-€4,625.00",EUR,Parts Purchase,Bulk order of racking hardware,PO-2024-02-103,Paid,2024-02-06 10:00:00
+10108,2024-01-31,SP7778,,PPA-004,C1004,,Credit,"$19,000.00",USD,Energy Sale,January 2024 Energy Sale Revenue for SP7778,INV-2024-01-07,Paid,2024-02-05 13:50:00
+10109,2023-07-28,SP4758,WO-1040,,,,Debit,-$120.00,USD,Maintenance,Labor for E-Stop button test,PO-2023-07-108,Paid,2023-07-29 13:00:00
+10110,2024-02-29,SP9784,,PPA-005,C1005,,Credit,"$25,500.00",USD,Energy Sale,February 2024 Energy Sale Revenue for SP9784,INV-2024-02-06,Overdue,2024-03-05 13:55:00
+10111,2023-08-31,,,,,,Debit,"-$15,200.00",USD,Operational,Land lease payment Q3 2023,,Paid,2023-08-31 17:10:00
+10112,2024-03-31,SP6230,,PPA-006,C1006,,Credit,"£31,160.00",GBP,Energy Sale,March 2024 Energy Sale Revenue for SP6230,INV-2024-03-05,Paid,2024-04-05 14:00:00
+10113,2024-03-15,,,,,MFR-11,Debit,"-$1,800.00",USD,Parts Purchase,Purchase of a tracker actuator,,Unpaid,2024-03-16 11:00:00
+10114,2023-07-31,SP6166,WO-1006,,,,Debit,-$700.75,USD,Maintenance,Follow-up costs for WO-1006,PO-2023-07-109,Paid,2023-08-02 14:00:00
+10115,2024-04-30,SP9766,,PPA-008,C1008,,Credit,"€43,937.50",EUR,Energy Sale,April 2024 Energy Sale Revenue for SP9766,INV-2024-04-08,Paid,2024-05-07 14:05:00
+10116,2024-04-30,,,,,,Debit,"-$48,000.00",USD,Salaries,April 2024 Payroll for Charlie Team,,Paid,2024-05-01 09:15:00
+10117,2023-09-30,SP1937,,PPA-009,C1010,,Credit,"$32,000.00",USD,Energy Sale,September 2023 Energy Sale Revenue for SP1937,INV-2023-09-03,Paid,2023-10-05 14:10:00
+10118,2023-08-01,SP6740,WO-1010,,,,Debit,-$135.00,USD,Maintenance,Additional costs for WO-1010 fencing,PO-2023-08-103,Paid,2023-08-04 15:00:00
+10119,2024-04-20,,,,,MFR-24,Debit,-£369.00,GBP,Parts Purchase,Zip ties and sealant restock,PO-2024-04-103,Paid,2024-04-21 12:00:00
+10120,2023-09-30,SP6929,,PPA-010,C1011,,Credit,"$55,000.00",USD,Energy Sale,September 2023 Energy Sale Revenue for SP6929,INV-2023-09-04,Unpaid,2023-10-05 14:15:00
+10121,2023-10-31,SP6752,,PPA-011,C1012,,Credit,"$51,000.00",USD,Energy Sale,October 2023 Energy Sale Revenue for SP6752,INV-2023-10-04,Paid,2023-11-06 14:20:00
+10122,2023-09-08,SP9766,WO-1023,,,,Debit,-$150.00,USD,Maintenance,Costs for WO-1023,,Paid,2023-09-10 10:00:00
+10123,2024-05-15,,,,,MFR-01,Debit,-$360.00,USD,Parts Purchase,Inverter Comms Cards,PO-2024-05-103,Overdue,2024-05-16 13:00:00
+10124,2023-11-30,SP4434,,PPA-012,C1013,,Credit,"$20,000.00",USD,Energy Sale,November 2023 Energy Sale Revenue for SP4434,INV-2023-11-03,Paid,2023-12-05 14:25:00
+10125,2023-10-31,,,,,,Debit,"-$51,500.00",USD,Salaries,October 2023 Payroll for Alpha Team,,Paid,2023-11-01 09:20:00
+10126,2023-12-31,SP8991,,PPA-013,C1014,,Credit,"€25,110.00",EUR,Energy Sale,December 2023 Energy Sale Revenue for SP8991,INV-2023-12-04,Paid,2024-01-05 14:30:00
+10127,2023-05-22,SP9899,WO-1009,,,,Debit,-$330.00,USD,Maintenance,Ground fault repair costs,PO-2023-05-108,Paid,2023-05-24 11:00:00
+10128,2024-01-31,SP8404,,PPA-014,C1015,,Credit,"$42,000.00",USD,Energy Sale,January 2024 Energy Sale Revenue for SP8404,INV-2024-01-08,Paid,2024-02-05 14:35:00
+10129,2024-01-31,,,,,,Debit,"-£43,460.00",GBP,Salaries,January 2024 Payroll for Bravo Team,,Paid,2024-02-01 09:25:00
+10130,2024-02-29,SP3483,,PPA-015,C1016,,Credit,"$23,000.00",USD,Energy Sale,February 2024 Energy Sale Revenue for SP3483,INV-2024-02-07,Paid,2024-03-05 14:40:00
+10131,2023-05-25,SP8426,WO-1011,,,,Debit,-$65.25,USD,Maintenance,Fuse replacement cost,PO-2023-05-109,Paid,2023-05-26 12:00:00
+10132,2024-03-31,SP9899,,PPA-017,C1018,,Credit,"$34,000.00",USD,Energy Sale,March 2024 Energy Sale Revenue for SP9899,INV-2024-03-06,Paid,2024-04-05 14:45:00
+10133,2024-03-31,,,,,,Debit,"-$49,500.00",USD,Salaries,March 2024 Payroll for Charlie Team,,Paid,2024-04-01 09:30:00
+10134,2024-04-30,SP2601,,PPA-018,C1019,,Credit,"€52,725.00",EUR,Energy Sale,April 2024 Energy Sale Revenue for SP2601,INV-2024-04-09,Paid,2024-05-07 14:50:00
+10135,2023-06-01,SP7738,WO-1018,,,,Debit,-$50.00,USD,Maintenance,Labor cost for WO-1018,PO-2023-06-110,Paid,2023-06-02 16:00:00
+10136,2024-04-30,SP8426,,PPA-019,C1020,,Credit,"$50,000.00",USD,Energy Sale,April 2024 Energy Sale Revenue for SP8426,INV-2024-04-10,Overdue,2024-05-07 14:55:00
+10137,2024-04-30,,,,,,Debit,"-$15,800.00",USD,Operational,Q2 2024 property taxes,,Paid,2024-04-29 10:00:00
+10138,2023-11-30,SP9227,,PPA-001,C1001,,Credit,"$33,800.00",USD,Energy Sale,November 2023 Energy Sale Revenue for SP9227,INV-2023-11-04,Paid,2023-12-05 15:00:00
+10139,2023-06-02,SP6230,WO-1019,,,,Debit,-£65.60,GBP,Maintenance,Labor for WO-1019,PO-2023-06-111,Paid,2023-06-05 13:00:00
+10140,2023-12-31,SP6740,,PPA-002,C1002,,Credit,"$56,500.00",USD,Energy Sale,December 2023 Energy Sale Revenue for SP6740,INV-2023-12-05,Paid,2024-01-05 15:05:00
+10141,2024-05-15,,,,,MFR-08,Debit,"-$12,000.00",USD,Parts Purchase,Bulk purchase of LONGi solar panels,PO-2024-05-104,Unpaid,2024-05-16 14:00:00
+10142,2024-01-31,SP7738,,PPA-003,C1003,,Credit,"$49,000.00",USD,Energy Sale,January 2024 Energy Sale Revenue for SP7738,INV-2024-01-09,Paid,2024-02-05 15:10:00
+10143,2023-06-07,SP9227,WO-1017,,,,Debit,-$250.00,USD,Maintenance,Labor for firmware updates,PO-2023-06-112,Paid,2023-06-08 16:00:00
+10144,2024-02-29,SP7778,,PPA-004,C1004,,Credit,"€17,112.50",EUR,Energy Sale,February 2024 Energy Sale Revenue for SP7778,INV-2024-02-08,Paid,2024-03-05 15:15:00
+10145,2024-02-29,,,,,,Debit,"-$52,000.00",USD,Salaries,February 2024 Payroll for All Teams,,Paid,2024-03-01 09:45:00
+10146,2024-03-31,SP9784,,PPA-005,C1005,,Credit,"$26,000.00",USD,Energy Sale,March 2024 Energy Sale Revenue for SP9784,INV-2024-03-07,Overdue,2024-04-05 15:20:00
+10147,2023-06-13,SP9282,WO-1030,,,,Debit,"-$1,470.00",USD,Maintenance,Transformer fan replacement,PO-2023-06-113,Paid,2023-06-14 11:00:00
+10148,2024-04-30,SP6230,,PPA-006,C1006,,Credit,"£31,570.00",GBP,Energy Sale,April 2024 Energy Sale Revenue for SP6230,INV-2024-04-11,Paid,2024-05-07 15:25:00
+10149,2024-03-25,,,,,MFR-11,Debit,"-$1,800.00",USD,Parts Purchase,Tracker actuator for stock,,Paid,2024-03-26 10:00:00
+10150,2024-04-30,SP6166,,PPA-007,C1007,,Credit,"$26,000.00",USD,Energy Sale,April 2024 Energy Sale Revenue for SP6166,INV-2024-04-12,Paid,2024-05-07 15:30:00
+10151,2023-09-11,SP9766,WO-1023,,,,Debit,-$150.00,USD,Maintenance,Signage replacement,PO-2023-09-105,Paid,2023-09-11 12:00:00
+10152,2024-05-31,SP9766,,PPA-008,C1008,,Credit,"$51,000.00",USD,Energy Sale,May 2024 Energy Sale Revenue for SP9766,INV-2024-05-03,Unpaid,2024-06-05 15:35:00
+10153,2024-05-31,,,,,,Debit,"-$48,500.00",USD,Salaries,May 2024 Payroll for Charlie Team,,Paid,2024-06-01 09:50:00
+10154,2024-01-31,SP1937,,PPA-009,C1010,,Credit,"€30,525.00",EUR,Energy Sale,January 2024 Energy Sale Revenue for SP1937,INV-2024-01-10,Paid,2024-02-05 15:40:00
+10155,2023-08-03,SP6740,WO-1010,,,,Debit,-$135.00,USD,Maintenance,Fence repair,PO-2023-08-104,Paid,2023-08-05 14:00:00
+10156,2024-05-20,,,,,MFR-24,Debit,-£369.00,GBP,Parts Purchase,Sealant and zip ties,PO-2024-05-105,Paid,2024-05-21 11:30:00
+10157,2024-02-29,SP6929,,PPA-010,C1011,,Credit,"$56,000.00",USD,Energy Sale,February 2024 Energy Sale Revenue for SP6929,INV-2024-02-09,Paid,2024-03-05 15:45:00
+10158,2024-03-31,SP6752,,PPA-011,C1012,,Credit,"$51,500.00",USD,Energy Sale,March 2024 Energy Sale Revenue for SP6752,INV-2024-03-08,Paid,2024-04-05 15:50:00
+10159,2023-09-12,SP9766,WO-1023,,,,Debit,-$150.00,USD,Maintenance,Signage replacement,PO-2023-09-106,Paid,2023-09-12 10:00:00
+10160,2024-04-30,SP4434,,PPA-012,C1013,,Credit,"$21,000.00",USD,Energy Sale,April 2024 Energy Sale Revenue for SP4434,INV-2024-04-13,Paid,2024-05-07 15:55:00
+10161,2024-04-30,,,,,,Debit,"-$51,500.00",USD,Salaries,April 2024 Payroll for Alpha Team,,Paid,2024-05-01 09:55:00
+10162,2024-05-31,SP8991,,PPA-013,C1014,,Credit,"$29,500.00",USD,Energy Sale,May 2024 Energy Sale Revenue for SP8991,INV-2024-05-04,Paid,2024-06-05 16:00:00
+10163,2023-05-24,SP9899,WO-1009,,,,Debit,-$330.00,USD,Maintenance,Ground fault repair,PO-2023-05-110,Paid,2023-05-25 11:00:00
+10164,2024-05-31,SP8404,,PPA-014,C1015,,Credit,"€41,625.00",EUR,Energy Sale,May 2024 Energy Sale Revenue for SP8404,INV-2024-05-05,Unpaid,2024-06-05 16:05:00
+10165,2024-05-31,,,,,,Debit,"-$53,000.00",USD,Salaries,May 2024 Payroll for Bravo Team,,Paid,2024-06-01 10:00:00
+10166,2024-01-31,SP3483,,PPA-015,C1016,,Credit,"$24,000.00",USD,Energy Sale,January 2024 Energy Sale Revenue for SP3483,INV-2024-01-11,Paid,2024-02-05 16:10:00
+10167,2023-05-26,SP8426,WO-1011,,,,Debit,-£53.50,GBP,Maintenance,Fuse replacement,PO-2023-05-111,Paid,2023-05-27 12:00:00
+10168,2024-02-29,SP9899,,PPA-017,C1018,,Credit,"$34,500.00",USD,Energy Sale,February 2024 Energy Sale Revenue for SP9899,INV-2024-02-10,Paid,2024-03-05 16:15:00
+10169,2024-02-29,,,,,,Debit,"-$49,500.00",USD,Salaries,February 2024 Payroll for Charlie Team,,Paid,2024-03-01 10:05:00
+10170,2024-03-31,SP2601,,PPA-018,C1019,,Credit,"$58,000.00",USD,Energy Sale,March 2024 Energy Sale Revenue for SP2601,INV-2024-03-09,Paid,2024-04-05 16:20:00
+10171,2023-06-02,SP7738,WO-1018,,,,Debit,-$50.00,USD,Maintenance,Tracker motor service,PO-2023-06-112,Paid,2023-06-03 13:00:00
+10172,2024-03-31,SP8426,,PPA-019,C1020,,Credit,"$51,000.00",USD,Energy Sale,March 2024 Energy Sale Revenue for SP8426,INV-2024-03-10,Overdue,2024-04-05 16:25:00
+10173,2024-01-31,,,,,,Debit,"-$16,000.00",USD,Operational,Land lease payment Q1 2024,,Paid,2024-01-31 16:00:00
+10174,2024-04-30,SP5779,,PPA-020,C1021,,Credit,"€19,425.00",EUR,Energy Sale,April 2024 Energy Sale Revenue for SP5779,INV-2024-04-14,Paid,2024-05-07 16:30:00
+10175,2023-06-03,SP6230,WO-1019,,,,Debit,-$80.00,USD,Maintenance,Connection repair,PO-2023-06-113,Paid,2023-06-04 14:00:00
+10176,2024-04-30,SP4156,,PPA-021,C1022,,Credit,"$28,000.00",USD,Energy Sale,April 2024 Energy Sale Revenue for SP4156,INV-2024-04-15,Paid,2024-05-07 16:35:00
+10177,2024-02-28,SP9227,,PPA-001,C1001,,Credit,"$34,800.00",USD,Energy Sale,February 2024 Energy Sale Revenue for SP9227,INV-2024-02-05,Paid,2024-03-05 16:40:00
+10178,2023-06-04,SP6740,WO-1021,,,,Debit,-£42.50,GBP,Maintenance,False alarm labor,PO-2023-06-114,Paid,2023-06-05 15:00:00
+10179,2024-03-31,SP6740,,PPA-002,C1002,,Credit,"$57,500.00",USD,Energy Sale,March 2024 Energy Sale Revenue for SP6740,INV-2024-03-11,Unpaid,2024-04-05 16:45:00
+10180,2024-04-30,SP7738,,PPA-003,C1003,,Credit,"$50,500.00",USD,Energy Sale,April 2024 Energy Sale Revenue for SP7738,INV-2024-04-16,Paid,2024-05-07 16:50:00
+10181,2024-04-30,,,,,,Debit,"-$50,800.00",USD,Salaries,April 2024 Payroll for Alpha Team,,Paid,2024-05-01 10:10:00
+10182,2024-05-31,SP7778,,PPA-004,C1004,,Credit,"$20,500.00",USD,Energy Sale,May 2024 Energy Sale Revenue for SP7778,INV-2024-05-06,Paid,2024-06-05 16:55:00
+10183,2023-06-08,SP6929,WO-1024,,,,Debit,"-$2,150.00",USD,Maintenance,Inverter repair,,Paid,2023-06-09 11:00:00
+10184,2024-05-31,SP9784,,PPA-005,C1005,,Credit,"€25,110.00",EUR,Energy Sale,May 2024 Energy Sale Revenue for SP9784,INV-2024-05-07,Overdue,2024-06-05 17:00:00
+10185,2024-05-31,,,,,,Debit,"-$52,800.00",USD,Salaries,May 2024 Payroll for Bravo Team,,Paid,2024-06-01 10:15:00
+10186,2024-01-31,SP6230,,PPA-006,C1006,,Credit,"$37,000.00",USD,Energy Sale,January 2024 Energy Sale Revenue for SP6230,INV-2024-01-12,Paid,2024-02-05 17:05:00
+10187,2023-06-07,SP8404,WO-1025,,,,Debit,-$195.00,USD,Maintenance,Tracker controller repair,PO-2023-06-116,Paid,2023-06-08 12:00:00
+10188,2024-02-29,SP6166,,PPA-007,C1007,,Credit,"£20,500.00",GBP,Energy Sale,February 2024 Energy Sale Revenue for SP6166,INV-2024-02-11,Paid,2024-03-05 17:10:00
+10189,2024-02-29,,,,,,Debit,"-$49,000.00",USD,Salaries,February 2024 Payroll for Charlie Team,,Paid,2024-03-01 10:20:00
+10190,2024-03-31,SP9766,,PPA-008,C1008,,Credit,"$48,000.00",USD,Energy Sale,March 2024 Energy Sale Revenue for SP9766,INV-2024-03-12,Paid,2024-04-05 17:15:00
+10191,2023-06-13,SP5779,WO-1028,,,,Debit,-$60.00,USD,Maintenance,Junction box repair,PO-2023-06-117,Paid,2023-06-14 13:00:00
+10192,2024-04-30,SP1937,,PPA-009,C1010,,Credit,"$33,500.00",USD,Energy Sale,April 2024 Energy Sale Revenue for SP1937,INV-2024-04-17,Paid,2024-05-07 17:20:00
+10193,2024-03-31,,,,,,Debit,"-$15,400.00",USD,Operational,Q1 2024 O&M Contractor Payment,,Paid,2024-03-28 10:00:00
+10194,2024-04-30,SP6929,,PPA-010,C1011,,Credit,"$57,000.00",USD,Energy Sale,April 2024 Energy Sale Revenue for SP6929,INV-2024-04-18,Unpaid,2024-05-07 17:25:00
+10195,2023-06-10,SP8899,WO-1029,,,,Debit,-$295.00,USD,Maintenance,Weed abatement costs,PO-2023-06-118,Paid,2023-06-11 14:00:00
+10196,2024-05-31,SP6752,,PPA-011,C1012,,Credit,"€48,000.00",EUR,Energy Sale,May 2024 Energy Sale Revenue for SP6752,INV-2024-05-08,Paid,2024-06-05 17:30:00
+10197,2024-05-31,,,,,,Debit,"-$52,000.00",USD,Salaries,May 2024 Payroll for All Teams,,Paid,2024-06-01 10:25:00
+10198,2024-01-31,SP4434,,PPA-012,C1013,,Credit,"$20,500.00",USD,Energy Sale,January 2024 Energy Sale Revenue for SP4434,INV-2024-01-13,Paid,2024-02-05 17:35:00
+10199,2023-06-14,SP9282,WO-1030,,,,Debit,"-$1,470.00",USD,Maintenance,Transformer repair costs,,Paid,2023-06-15 15:00:00
+10200,2024-02-29,SP8991,,PPA-013,C1014,,Credit,"$27,500.00",USD,Energy Sale,February 2024 Energy Sale Revenue for SP8991,INV-2024-02-12,Paid,2024-03-05 17:40:00

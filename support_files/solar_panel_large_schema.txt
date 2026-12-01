@@ -1,0 +1,1431 @@
+CREATE TABLE panel_models (
+modkey text NOT NULL,
+makertag text NULL,
+pnlkind text NULL,
+rated_w real NULL,
+effpct real NULL,
+degyrrate real NULL,
+tempcoeff real NULL,
+nomoptempc text NULL,
+    PRIMARY KEY (modkey)
+);
+
+First 3 rows:
+modkey     makertag    pnlkind      rated_w    effpct    degyrrate    tempcoeff  nomoptempc
+---------  ----------  ---------  ---------  --------  -----------  -----------  ------------
+Model-102  Longi       Mono-PERC        650     20.86         0.36       -0.389  45.7 °C
+Model-892              HJT              650     21.65         0.88       -0.446  45.5 °C
+Model-677  Longi       Poly-PERC        450     21.93         0.94      nan      46.7 °C
+...
+
+
+CREATE TABLE technicians (
+"TechNum" text NOT NULL,
+employee_number text NULL,
+"FullName" text NULL,
+"JOB_TITLE" text NULL,
+team text NULL,
+"Reports_To_Tech" text NULL,
+hire_date date NULL,
+"TERMINATION_DATE" date NULL,
+"employmentStatus" text NULL,
+"SPECIALTY" text NULL,
+contact_phone text NULL,
+"EMAIL" text NULL,
+created_ts timestamp without time zone NULL,
+last_modified_ts timestamp without time zone NULL,
+emergency_contact_info jsonb NULL,
+    PRIMARY KEY ("TechNum"),
+    FOREIGN KEY ("Reports_To_Tech") REFERENCES technicians("TechNum")
+);
+
+First 3 rows:
+TechNum    employee_number    FullName        JOB_TITLE          team     Reports_To_Tech    hire_date    TERMINATION_DATE    employmentStatus    SPECIALTY    contact_phone    EMAIL               created_ts           last_modified_ts     emergency_contact_info
+---------  -----------------  --------------  -----------------  -------  -----------------  -----------  ------------------  ------------------  -----------  ---------------  ------------------  -------------------  -------------------  --------------------------------------------------------------------------
+T-101      E10234             Alice Williams  Team Lead          Alpha                       2019-03-15                       Active              Inverter     (555) 111-2222   awilliams@solar.co  2019-03-15 08:00:00  2024-05-14 11:20:00  {'EMERGENCY_PHONE': '(555) 111-3333', 'emergencyContact': 'John Williams'}
+T-102      E10235             Robert King     Senior Technician  Bravo                       2018-05-20                       Active              Electrical   (555) 222-3333   rking@solar.co      2018-05-20 08:30:00  2024-05-12 09:00:00  {'EMERGENCY_PHONE': '(555) 222-4444', 'emergencyContact': 'Sarah King'}
+T-103      E10236             Maria Garcia    Team Lead          Charlie                     2019-08-01                       Active              Mechanical   (555) 333-4444   mgarcia@solar.co    2019-08-01 09:00:00  2024-05-15 10:00:00  {'EMERGENCY_PHONE': '(555) 333-5555', 'emergencyContact': 'Luis Garcia'}
+...
+
+
+CREATE TABLE energy_tariffs (
+"TariffCode" text NOT NULL,
+"For_Contract_Num" text NULL,
+"rateType" text NULL,
+"PRICE_KWH" text NULL,
+time_period text NULL,
+"SEASON" text NULL,
+is_active boolean NULL,
+    PRIMARY KEY ("TariffCode"),
+    FOREIGN KEY ("For_Contract_Num") REFERENCES ppa_contracts("ContractNum")
+);
+
+First 3 rows:
+TariffCode      For_Contract_Num    rateType     PRICE_KWH    time_period           SEASON    is_active
+--------------  ------------------  -----------  -----------  --------------------  --------  -----------
+T-PPA001-S-PK   PPA-001             Time-of-Use  $0.155       Peak (2pm-7pm M-F)    Summer    True
+T-PPA001-S-OP   PPA-001             Time-of-Use  $0.082       Off-Peak (All other)  Summer    True
+T-PPA001-W-ALL  PPA-001             Fixed        $0.095                                       True
+...
+
+
+CREATE TABLE inverter_models (
+"InverterModelTag" text NOT NULL,
+"VendorCode" text NULL,
+"modelName" text NULL,
+"PRODUCT_LINE" text NULL,
+max_power_kw text NULL,
+"EFFICIENCY" real NULL,
+mppt_channels bigint NULL,
+"MAX_INPUT_VOLTAGE" real NULL,
+weight_kg real NULL,
+"Dimensions" text NULL,
+"WARRANTY_YEARS" text NULL,
+datasheet text NULL,
+"releaseDate" date NULL,
+"EOL_DATE" date NULL,
+created_ts timestamp without time zone NULL,
+last_modified_ts timestamp without time zone NULL,
+    PRIMARY KEY ("InverterModelTag"),
+    FOREIGN KEY ("VendorCode") REFERENCES asset_manufacturers("MfrCode")
+);
+
+First 3 rows:
+InverterModelTag    VendorCode    modelName       PRODUCT_LINE     max_power_kw      EFFICIENCY    mppt_channels    MAX_INPUT_VOLTAGE    weight_kg  Dimensions    WARRANTY_YEARS    datasheet             releaseDate    EOL_DATE    created_ts           last_modified_ts
+------------------  ------------  --------------  ---------------  --------------  ------------  ---------------  -------------------  -----------  ------------  ----------------  --------------------  -------------  ----------  -------------------  -------------------
+INV-M-A1            MFR-01        SE100K-US       Synergy          100 kW                  98.5                4                 1000           78  70x50x30      12 Years          /sheets/INV-M-A1.pdf  2019-05-20                 2019-05-01 09:00:00  2023-10-10 10:00:00
+INV-M-B2            MFR-02        SHP-125         Sunny Highpower  Approx. 125 kW          98.8                6                 1100           95  80x60x35      10-year           /sheets/INV-M-B2.pdf  2021-02-15                 2021-02-01 09:00:00  2024-01-15 11:00:00
+INV-M-C3            MFR-03        SUN2000-150KTL  FusionSolar      150 kW                  99                  8                 1500          110  90x70x40      15 Years          /sheets/INV-M-C3.pdf  2022-08-01     2032-08-01  2022-07-15 09:00:00  2024-04-01 12:00:00
+...
+
+
+CREATE TABLE weather_stations (
+"StationCode" text NOT NULL,
+plant_site_ref text NULL,
+"MakerCode" text NULL,
+"MODEL" text NULL,
+serial_num text NULL,
+"INSTALL_DATE" date NULL,
+"assetStatus" text NULL,
+"LAST_CALIBRATION" date NULL,
+next_calibration_due date NULL,
+"LOG_INTERVAL_SEC" bigint NULL,
+protocol text NULL,
+"PURCHASE_COST" text NULL,
+"FIRMWARE" text NULL,
+location_coordinates jsonb NULL,
+    PRIMARY KEY ("StationCode"),
+    FOREIGN KEY ("MakerCode") REFERENCES asset_manufacturers("MfrCode"),
+    FOREIGN KEY (plant_site_ref) REFERENCES plants(sitekey)
+);
+
+First 3 rows:
+StationCode    plant_site_ref    MakerCode    MODEL                  serial_num    INSTALL_DATE    assetStatus    LAST_CALIBRATION    next_calibration_due      LOG_INTERVAL_SEC  protocol      PURCHASE_COST  FIRMWARE    location_coordinates
+-------------  ----------------  -----------  ---------------------  ------------  --------------  -------------  ------------------  ----------------------  ------------------  ----------  ---------------  ----------  ----------------------------------------------------
+WS-SP9227      SP9227            MFR-16       CS1000 Weather Sensor  WSN-A12345    2018-02-28      Operational    2024-01-10          2025-01-10                              60  Modbus                 7500  v3.2.1      {'LAT': 34.0522, 'LON': -118.2437, 'elevation': 120}
+WS-SP6740      SP6740            MFR-17       WXT530 Series          WSN-B67890    2023-08-06      Operational    2023-12-01          2024-12-01                              30  API                   12000  v2.5.0      {'LAT': 40.7128, 'LON': -74.006, 'elevation': 10}
+WS-SP7738      SP7738            MFR-15       CMP10 Pyranometer      WSN-C13579    2022-06-18      Maintenance    2023-05-20          2024-05-20                              60  Modbus                 9500  v1.8.0      {'LAT': 29.7604, 'LON': -95.3698, 'elevation': 15}
+...
+
+
+CREATE TABLE mechanical_condition (
+snapmk text NOT NULL,
+mech_health_snapshot jsonb NULL,
+    PRIMARY KEY (snapmk),
+    FOREIGN KEY (snapmk) REFERENCES plant_record(snapkey)
+);
+
+First 3 rows:
+snapmk    mech_health_snapshot
+--------  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+PV937101  {'tracker': {'tracker_state': 'Maintenance', 'tracker_angle_deg': 20.5}, 'module_surface': {'lid_status': 'Unknown', 'pid_severity': None, 'hotspot_count': 1, 'glass_condition': 'Clear', 'busbar_corrosion': 'Severe', 'microcrack_count': 7, 'backsheet_condition': 'Poor', 'delamination_status': 'Minor', 'snail_trail_severity': 'Light', 'encapsulant_yellowing': 'Severe'}, 'mount_cleaning': {'last_clean_date': '2025-01-14', 'cleaning_cycle_days': 38, 'mount_structure_status': 'Stable'}, 'electrical_integrity': {'cable_condition': 'Good', 'grounding_status': 'Normal', 'bypass_diode_status': 'Partial', 'connector_condition': 'Fair', 'junction_box_condition': 'Good'}}
+PV945724  {'tracker': {'tracker_state': 'Error', 'tracker_angle_deg': -37.5}, 'module_surface': {'lid_status': 'Stabilized', 'pid_severity': 'Low', 'hotspot_count': 3, 'glass_condition': 'Damaged', 'busbar_corrosion': 'Severe', 'microcrack_count': 3, 'backsheet_condition': 'Fair', 'delamination_status': 'Major', 'snail_trail_severity': 'Light', 'encapsulant_yellowing': None}, 'mount_cleaning': {'last_clean_date': '2025-01-23', 'cleaning_cycle_days': 52, 'mount_structure_status': 'Unstable'}, 'electrical_integrity': {'cable_condition': 'Fair', 'grounding_status': 'Failed', 'bypass_diode_status': 'Normal', 'connector_condition': 'Poor', 'junction_box_condition': 'Fair'}}
+PV227567  {'tracker': {'tracker_state': 'Normal', 'tracker_angle_deg': 21.3}, 'module_surface': {'lid_status': 'Stabilized', 'pid_severity': 'Low', 'hotspot_count': None, 'glass_condition': 'Damaged', 'busbar_corrosion': 'Visible', 'microcrack_count': 5, 'backsheet_condition': 'Good', 'delamination_status': 'Major', 'snail_trail_severity': 'Light', 'encapsulant_yellowing': None}, 'mount_cleaning': {'last_clean_date': '2025-02-05', 'cleaning_cycle_days': 17, 'mount_structure_status': 'Check Required'}, 'electrical_integrity': {'cable_condition': None, 'grounding_status': 'Check Required', 'bypass_diode_status': 'Partial', 'connector_condition': 'Fair', 'junction_box_condition': 'Good'}}
+...
+
+
+CREATE TABLE alert (
+snapalrt text NOT NULL,
+alrtstate text NULL,
+alrtcnt text NULL,
+maintprio text NULL,
+replprio text NULL,
+    PRIMARY KEY (snapalrt),
+    FOREIGN KEY (snapalrt) REFERENCES plant_record(snapkey)
+);
+
+First 3 rows:
+snapalrt    alrtstate    alrtcnt    maintprio    replprio
+----------  -----------  ---------  -----------  ----------
+PV937101                 6 events   High         High
+PV945724    Warning      2 events   High         High
+PV227567                 9 events                High
+...
+
+
+CREATE TABLE technician_certifications (
+"TechnicianRef" text NOT NULL,
+"CertificationRef" text NOT NULL,
+issue_date date NULL,
+"EXPIRY" date NULL,
+verification_path text NULL,
+    PRIMARY KEY ("TechnicianRef", "CertificationRef"),
+    FOREIGN KEY ("CertificationRef") REFERENCES certifications("CertCode"),
+    FOREIGN KEY ("TechnicianRef") REFERENCES technicians("TechNum")
+);
+
+First 3 rows:
+TechnicianRef    CertificationRef    issue_date    EXPIRY      verification_path
+---------------  ------------------  ------------  ----------  ------------------------
+T-101            CERT-01             2019-04-15    2021-04-15  /verify?cert=PVIP-1-T101
+T-101            CERT-02             2019-05-20    2020-05-20  /verify?cert=HVS-1-T101
+T-101            CERT-03             2021-06-01    2024-06-01  /verify?cert=PVIP-2-T101
+...
+
+
+CREATE TABLE work_orders (
+"OrderNum" text NOT NULL,
+"PlantRef" text NULL,
+"TriggeringAlert" text NULL,
+"AssignedTechnician" text NULL,
+"Creator" text NULL,
+"TITLE" text NULL,
+description text NULL,
+work_type text NULL,
+"STATUS" text NULL,
+priority text NULL,
+"ROOT_CAUSE" text NULL,
+resolution text NULL,
+"CREATED_TS" timestamp without time zone NULL,
+scheduled_start timestamp without time zone NULL,
+"SCHEDULED_END" timestamp without time zone NULL,
+actual_start_ts timestamp without time zone NULL,
+"COMPLETED_TIMESTAMP" timestamp without time zone NULL,
+costing jsonb NULL,
+    PRIMARY KEY ("OrderNum"),
+    FOREIGN KEY ("AssignedTechnician") REFERENCES technicians("TechNum"),
+    FOREIGN KEY ("Creator") REFERENCES technicians("TechNum"),
+    FOREIGN KEY ("PlantRef") REFERENCES plants(sitekey),
+    FOREIGN KEY ("TriggeringAlert") REFERENCES alert(snapalrt)
+);
+
+First 3 rows:
+OrderNum    PlantRef    TriggeringAlert    AssignedTechnician    Creator    TITLE                          description                                                                   work_type    STATUS    priority    ROOT_CAUSE                              resolution                                                               CREATED_TS           scheduled_start      SCHEDULED_END        actual_start_ts      COMPLETED_TIMESTAMP    costing
+----------  ----------  -----------------  --------------------  ---------  -----------------------------  ----------------------------------------------------------------------------  -----------  --------  ----------  --------------------------------------  -----------------------------------------------------------------------  -------------------  -------------------  -------------------  -------------------  ---------------------  ---------------------------------------------------------------------------------
+WO-1001     SP9227      PV937101           T-101                 T-101      Inverter Fan Failure Alert     Alert triggered for inverter fan malfunction at Block A, Unit 1.              Corrective   Closed    High        Fan motor seizure due to dust ingress.  Replaced fan assembly model FN-001. System back online.                  2023-05-10 09:15:22  2023-05-11 08:00:00  2023-05-11 12:00:00  2023-05-11 08:30:15  2023-05-11 10:45:50    {'LABOR_COST': '$150.00', 'parts_cost': '$125.00', 'estimated_cost': '$300.00'}
+WO-1002     SP6740                         T-112                 T-102      Quarterly Panel Inspection Q2  Routine preventive maintenance inspection for all panels in Zone 1.           Preventive   Closed    Medium      Scheduled Maintenance                   Completed inspection per PROC-02. No major issues found.                 2023-05-12 11:00:00  2023-06-05 09:00:00  2023-06-05 17:00:00  2023-06-05 09:05:10  2023-06-05 16:30:00    {'LABOR_COST': '€1,069.50', 'parts_cost': '€0.00', 'estimated_cost': '€1,116.00'}
+WO-1003     SP7738      PV227567           T-103                 T-103      Tracker System Stuck           Tracker at Section Y, Unit 2 is reporting a fixed position and not tracking.  Emergency    Closed    Critical    Stow-pin sensor failure.                Replaced faulty proximity sensor. Tracker recalibrated and operational.  2023-05-13 14:20:00  2023-05-13 14:30:00  2023-05-13 18:30:00  2023-05-13 14:45:30  2023-05-13 16:00:10    {'LABOR_COST': '£82.00', 'parts_cost': '£69.70', 'estimated_cost': '£164.00'}
+...
+
+
+CREATE TABLE work_order_procedures (
+"WorkOrderLink" text NOT NULL,
+"ProcedureLink" text NOT NULL,
+"executionStatus" text NULL,
+"NOTES" text NULL,
+    PRIMARY KEY ("WorkOrderLink", "ProcedureLink"),
+    FOREIGN KEY ("ProcedureLink") REFERENCES maintenance_procedures("ProcedureCode"),
+    FOREIGN KEY ("WorkOrderLink") REFERENCES work_orders("OrderNum")
+);
+
+First 3 rows:
+WorkOrderLink    ProcedureLink    executionStatus    NOTES
+---------------  ---------------  -----------------  -------------------------------------------------
+WO-1002          PROC-02          Completed          Completed with no issues noted.
+WO-1004          PROC-07          Completed          Site perimeter is clear.
+WO-1004          PROC-24          Completed          Herbicide applied according to safety guidelines.
+...
+
+
+CREATE TABLE plants (
+sitekey text NOT NULL,
+sitelabel text NULL,
+cap_mw real NULL,
+goliveon date NULL,
+modhook text NULL,
+tiltdeg real NULL,
+azmdeg real NULL,
+recyclenote text NULL,
+docstate text NULL,
+warrstate text NULL,
+warrclaims bigint NULL,
+insurstate text NULL,
+complyflag text NULL,
+envtag text NULL,
+    PRIMARY KEY (sitekey),
+    FOREIGN KEY (modhook) REFERENCES panel_models(modkey)
+);
+
+First 3 rows:
+sitekey    sitelabel                     cap_mw  goliveon    modhook      tiltdeg    azmdeg  recyclenote     docstate    warrstate      warrclaims  insurstate    complyflag     envtag
+---------  --------------------------  --------  ----------  ---------  ---------  --------  --------------  ----------  -----------  ------------  ------------  -------------  --------
+SP9227     Solar Plant West Davidport    257.58  2018-02-28  Model-102        1.2     169.8                  Missing     Claimed                 2  Covered       Compliant      High
+SP6740     Solar Plant Dillonmouth       437.71  2023-08-06  Model-892       13.1     158.8  In Development  Missing     Active                  4  Covered       Non-Compliant  Low
+SP7738     Solar Plant North Xavier      397.96  2022-06-18  Model-677       27.1     223    In Development  Missing     Claimed                 2  Expired       Non-Compliant  High
+...
+
+
+CREATE TABLE maintenance_procedures (
+"ProcedureCode" text NOT NULL,
+procedure_name text NULL,
+proc_version text NULL,
+"CATEGORY" text NULL,
+description text NULL,
+"SAFETY_WARNINGS" text NULL,
+"requiredTools" text NULL,
+"ESTIMATED_HOURS" text NULL,
+frequency_in_days text NULL,
+"Author_Ref" text NULL,
+"Approver_Ref" text NULL,
+"IS_ACTIVE" boolean NULL,
+creation_date date NULL,
+"LAST_REVISION" date NULL,
+doc_url text NULL,
+    PRIMARY KEY ("ProcedureCode"),
+    FOREIGN KEY ("Approver_Ref") REFERENCES technicians("TechNum"),
+    FOREIGN KEY ("Author_Ref") REFERENCES technicians("TechNum")
+);
+
+First 3 rows:
+ProcedureCode    procedure_name              proc_version    CATEGORY    description                                                                               SAFETY_WARNINGS                                                   requiredTools                                                    ESTIMATED_HOURS                                    frequency_in_days  Author_Ref    Approver_Ref    IS_ACTIVE    creation_date    LAST_REVISION    doc_url
+---------------  --------------------------  --------------  ----------  ----------------------------------------------------------------------------------------  ----------------------------------------------------------------  ---------------------------------------------------------------  -----------------------------------------------  -------------------  ------------  --------------  -----------  ---------------  ---------------  ----------------
+PROC-01          Quarterly Inverter Check    v2.1            Electrical  Visual and functional check of all central inverters                                      including air filters and fan operation.                          High Voltage! Disconnect AC and DC sides before opening panels.  Multimeter; Infrared Thermometer; Torque Wrench                    8  T-141         T-101           True         2021-01-10       2024-03-05       /docs/proc01.pdf
+PROC-02          Annual Panel Cleaning       v1.2            Cleaning    Water-based cleaning of all solar modules across the site, performed section by section.  Slippery surfaces. Use fall protection harness when required.     Deionized Water Sprayer; Soft-Bristle Brush; Squeegee            48.0                                                             365  T-125         T-103           True         2020-02-20       2023-02-15       /docs/proc02.pdf
+PROC-03          Tracker System Lubrication  v1.3            Mechanical  Lubricate all slew drives and pivot points on the tracker system.                         Moving parts hazard. Lock out/Tag out system before maintenance.  Grease Gun; Lithium Grease; Rags; Safety Glasses                 16.0                                                             180  T-158         T-106           True         2020-05-15       2023-11-10       /docs/proc03.pdf
+...
+
+
+CREATE TABLE training_sessions (
+"SessionTag" text NOT NULL,
+"courseName" text NULL,
+"COURSE_CODE" text NULL,
+"trainingType" text NULL,
+"SESSION_DATE" date NULL,
+duration_hours text NULL,
+"LOCATION" text NULL,
+instructor text NULL,
+"INSTRUCTOR_BIO" text NULL,
+provider text NULL,
+"MAX_ATTENDEES" bigint NULL,
+cost_per_head text NULL,
+"Ties_To_Cert" text NULL,
+created_ts timestamp without time zone NULL,
+last_modified_ts timestamp without time zone NULL,
+    PRIMARY KEY ("SessionTag"),
+    FOREIGN KEY ("Ties_To_Cert") REFERENCES certifications("CertCode")
+);
+
+First 3 rows:
+SessionTag    courseName                     COURSE_CODE    trainingType    SESSION_DATE    duration_hours    LOCATION                   instructor    INSTRUCTOR_BIO                                          provider           MAX_ATTENDEES  cost_per_head    Ties_To_Cert    created_ts           last_modified_ts
+------------  -----------------------------  -------------  --------------  --------------  ----------------  -------------------------  ------------  ------------------------------------------------------  ---------------  ---------------  ---------------  --------------  -------------------  -------------------
+SESS-01       Intro to PV Installation       PV101          On-site         2023-06-12      8.0 hours         Main Office Training Room  Frank Miller  20+ years Master Electrician, NABCEP certified.         SolarTrain Inc.               15  $500.00          CERT-01         2023-04-01 10:00:00  2023-05-01 11:00:00
+SESS-02       HV Safety Refresher            HVS101R        Online          2023-07-17      4.0               Virtual Classroom          Emily Clark   OSHA Certified Safety Trainer with 15 years in energy.  SafeVolt Ltd.                 50  €69.75           CERT-02         2023-04-01 10:05:00  2023-05-02 12:00:00
+SESS-03       Advanced Inverter Diagnostics  INV201         Workshop        2023-08-07      16.0 hours        Tech Center Lab            Ben Carter    Former Senior Engineer at SolarEdge.                    PowerUp Academy               10  $1,200.00        CERT-03         2023-04-01 10:10:00  2023-05-03 13:00:00
+...
+
+
+CREATE TABLE inspection (
+inspectmode text NOT NULL,
+inspectres text NULL,
+inspectdt date NULL,
+maintsched text NULL,
+dqscore real NULL,
+    PRIMARY KEY (inspectmode)
+);
+
+First 3 rows:
+inspectmode    inspectres    inspectdt    maintsched      dqscore
+-------------  ------------  -----------  ------------  ---------
+Visual         Minor Issues  2024-08-24   Delayed            97.7
+IR Thermal     Major Issues  2024-12-23   Overdue            19.9
+IV Curve       Pass          2025-02-13   Delayed            71.1
+...
+
+
+CREATE TABLE plant_panel_model (
+sitelink text NOT NULL,
+modlink text NOT NULL,
+    PRIMARY KEY (sitelink, modlink),
+    FOREIGN KEY (modlink) REFERENCES panel_models(modkey),
+    FOREIGN KEY (sitelink) REFERENCES plants(sitekey)
+);
+
+First 3 rows:
+sitelink    modlink
+----------  ---------
+SP9227      Model-102
+SP6740      Model-892
+SP7738      Model-677
+...
+
+
+CREATE TABLE environmental_reports (
+"ReportNum" text NOT NULL,
+"FacilityTag" text NULL,
+reporting_year bigint NULL,
+"QUARTER" text NULL,
+report_status text NULL,
+"SUBMITTED_DATE" date NULL,
+water_usage_liters text NULL,
+carbon_footprint_tons text NULL,
+"WASTE_RECYCLED_KG" text NULL,
+land_impact_notes text NULL,
+"WILDLIFE_INCIDENTS" bigint NULL,
+community_summary text NULL,
+"REPORT_AUTHOR" text NULL,
+verified_by text NULL,
+"ENTRY_TIMESTAMP" timestamp without time zone NULL,
+    PRIMARY KEY ("ReportNum"),
+    FOREIGN KEY ("FacilityTag") REFERENCES plants(sitekey)
+);
+
+First 3 rows:
+ReportNum       FacilityTag      reporting_year  QUARTER    report_status    SUBMITTED_DATE    water_usage_liters    carbon_footprint_tons    WASTE_RECYCLED_KG    land_impact_notes                                  WILDLIFE_INCIDENTS  community_summary                             REPORT_AUTHOR    verified_by    ENTRY_TIMESTAMP
+--------------  -------------  ----------------  ---------  ---------------  ----------------  --------------------  -----------------------  -------------------  -----------------------------------------------  --------------------  --------------------------------------------  ---------------  -------------  -------------------
+ER-23Q1-SP9227  SP9227                     2023  Q1         Approved         2023-04-12        510,234 Liters        5.3 tons CO2e            155.8 kg             No significant impact noted.                                        0  Hosted community open house.                  Emily White      EcoVerify Inc  2023-04-12 14:00:00
+ER-23Q2-SP9227  SP9227                     2023  Q2         Approved         2023-07-15        495876                5.1                      149.2                Minor erosion controlled with new silt fencing.                     0  Sponsored local science fair.                 Emily White      EcoVerify Inc  2023-07-15 11:30:00
+ER-23Q3-SP9227  SP9227                     2023  Q3         Approved         2023-10-14        505,345 Liters        5.2 tons CO2e            151.0 kg             All parameters within compliance.                                   1  Bird nesting observed, deterrents installed.  Emily White      EcoVerify Inc  2023-10-14 09:00:00
+...
+
+
+CREATE TABLE electrical_performance (
+snaplink text NOT NULL,
+elec_perf_snapshot jsonb NULL,
+    PRIMARY KEY (snaplink),
+    FOREIGN KEY (snaplink) REFERENCES plant_record(snapkey)
+);
+
+First 3 rows:
+snaplink    elec_perf_snapshot
+----------  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+PV937101    {'grid': {'grid_voltage_v': None, 'grid_frequency_hz': 49.73, 'power_quality_idx': 0.467, 'reactive_power_var': 33, 'harmonic_distortion_pct': 4.01}, 'power': {'power_now_w': None, 'power_loss_w': None}, 'inverter': {'power_factor': 0.979, 'inverter_temp_c': 49.1, 'inverter_eff_pct': 98.43}, 'iv_curve': {'imp_now_a': 7.21, 'isc_now_a': 8.51, 'vmp_now_v': 36.98, 'voc_now_v': 43.32, 'imp_initial_a': 9.17, 'isc_initial_a': 9.09, 'shunt_res_ohm': 437.3, 'vmp_initial_v': 38.48, 'voc_initial_v': 49.74, 'series_res_ohm': '0.17 Ω', 'fill_factor_now': 0.71, 'fill_factor_initial': 0.773}, 'efficiency': {'eff_loss_pct': 2.32, 'soil_loss_pct': 13.41, 'instant_eff_pct': 18.54, 'spectral_mismatch': '100.50%', 'cumulative_deg_pct': 14.69}, 'energy_yield': {'availability_pct': 97.73, 'energy_yield_kwh': 15.64, 'performance_ratio': None, 'capacity_factor_pct': 27.47, 'specific_yield_kwh_kw': 5.18}}
+PV945724    {'grid': {'grid_voltage_v': None, 'grid_frequency_hz': 49.6, 'power_quality_idx': 0.245, 'reactive_power_var': 65.1, 'harmonic_distortion_pct': 4.61}, 'power': {'power_now_w': 639.47, 'power_loss_w': 10.53}, 'inverter': {'power_factor': 0.985, 'inverter_temp_c': 51.2, 'inverter_eff_pct': 98.37}, 'iv_curve': {'imp_now_a': 7.3, 'isc_now_a': 8.41, 'vmp_now_v': 36.73, 'voc_now_v': 43.1, 'imp_initial_a': 9.93, 'isc_initial_a': 10.85, 'shunt_res_ohm': 880.7, 'vmp_initial_v': 38.25, 'voc_initial_v': None, 'series_res_ohm': '0.35 Ω', 'fill_factor_now': 0.788, 'fill_factor_initial': 0.775}, 'efficiency': {'eff_loss_pct': 1.7, 'soil_loss_pct': 11.27, 'instant_eff_pct': 19.95, 'spectral_mismatch': '99.60%', 'cumulative_deg_pct': 1.62}, 'energy_yield': {'availability_pct': 96.91, 'energy_yield_kwh': 340.32, 'performance_ratio': None, 'capacity_factor_pct': 25.37, 'specific_yield_kwh_kw': 6}}
+PV596868    {'grid': {'grid_voltage_v': 220.8, 'grid_frequency_hz': 50.19, 'power_quality_idx': 0.26, 'reactive_power_var': None, 'harmonic_distortion_pct': 3.17}, 'power': {'power_now_w': None, 'power_loss_w': None}, 'inverter': {'power_factor': None, 'inverter_temp_c': 49, 'inverter_eff_pct': 97.74}, 'iv_curve': {'imp_now_a': None, 'isc_now_a': 8.39, 'vmp_now_v': 37.07, 'voc_now_v': 47.94, 'imp_initial_a': 9.49, 'isc_initial_a': 9.86, 'shunt_res_ohm': 998, 'vmp_initial_v': 36.44, 'voc_initial_v': None, 'series_res_ohm': '0.49 Ω', 'fill_factor_now': 0.764, 'fill_factor_initial': 0.812}, 'efficiency': {'eff_loss_pct': 3.5, 'soil_loss_pct': 10.87, 'instant_eff_pct': 17.82, 'spectral_mismatch': '98.70%', 'cumulative_deg_pct': 2.37}, 'energy_yield': {'availability_pct': 97.88, 'energy_yield_kwh': 1357.4, 'performance_ratio': None, 'capacity_factor_pct': 20.83, 'specific_yield_kwh_kw': 5.46}}
+...
+
+
+CREATE TABLE operational_metrics (
+snapops text NOT NULL,
+mtbfh real NULL,
+mttrh real NULL,
+maintcost real NULL,
+cleancost real NULL,
+replcost real NULL,
+revloss text NULL,
+optpot text NULL,
+    PRIMARY KEY (snapops),
+    FOREIGN KEY (snapops) REFERENCES plant_record(snapkey)
+);
+
+First 3 rows:
+snapops      mtbfh    mttrh    maintcost    cleancost    replcost  revloss     optpot
+---------  -------  -------  -----------  -----------  ----------  ----------  --------
+PV937101     nan        8.8       178.82      1034.89    31529.1   $13,375.59  Medium
+PV945724    3172.1     31.5      9549.83      2957.08    15984.1   $17,065.19  High
+PV227567    9686.8     21.7      9298.61      1934.67     3604.59  $14,035.91  Low
+...
+
+
+CREATE TABLE plant_record (
+snapkey text NOT NULL,
+sitetie text NULL,
+snapts timestamp without time zone NULL,
+    PRIMARY KEY (snapkey),
+    FOREIGN KEY (sitetie) REFERENCES plants(sitekey)
+);
+
+First 3 rows:
+snapkey    sitetie    snapts
+---------  ---------  -------------------
+PV937101   SP9227     2018-08-03 12:21:20
+PV945724   SP6740     2023-03-05 14:10:48
+PV227567   SP7738     2023-01-30 02:55:15
+...
+
+
+CREATE TABLE clients (
+"ClientCode" text NOT NULL,
+"ClientName" text NULL,
+client_type text NULL,
+"INDUSTRY" text NULL,
+"CreditRating" text NULL,
+"CUSTOMER_SINCE" date NULL,
+record_created_ts timestamp without time zone NULL,
+"LAST_MODIFIED" timestamp without time zone NULL,
+contact_details jsonb NULL,
+    PRIMARY KEY ("ClientCode")
+);
+
+First 3 rows:
+ClientCode    ClientName                client_type    INDUSTRY       CreditRating    CUSTOMER_SINCE    record_created_ts    LAST_MODIFIED        contact_details
+------------  ------------------------  -------------  -------------  --------------  ----------------  -------------------  -------------------  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+C1001         Global Utility Partners   Utility        Energy         AAA             2018-01-15        2018-01-10 10:00:00  2024-05-15 09:30:00  {'billing_address': {'city': 'Metropolis', 'STATE': 'CA', 'zip_code': '90210', 'billing_address_line1': '100 Market St'}, 'primary_contact': {'CONTACT_PHONE': '(555) 123-4567', 'PrimaryContactName': 'Sarah Jenkins', 'primary_contact_email': 's.jenkins@gup.com'}}
+C1002         Quantum Data Centers      Corporate      Technology     AA+             2021-06-20        2021-06-15 14:00:00  2024-05-10 11:00:00  {'billing_address': {'city': 'Silicon Valley', 'STATE': 'CA', 'zip_code': '94043', 'billing_address_line1': '555 Tech Park Way'}, 'primary_contact': {'CONTACT_PHONE': '(555) 987-6543', 'PrimaryContactName': 'David Chen', 'primary_contact_email': 'd.chen@quantumdc.com'}}
+C1003         Westwood City Government  Government     Public Sector  A               2020-03-01        2020-02-20 11:30:00  2024-05-12 16:45:00  {'billing_address': {'city': 'Westwood', 'STATE': 'TX', 'zip_code': '75001', 'billing_address_line1': '1 City Hall Plaza'}, 'primary_contact': {'CONTACT_PHONE': '(555) 234-5678', 'PrimaryContactName': 'Laura Rodriguez', 'primary_contact_email': 'l.rodriguez@westwood.gov'}}
+...
+
+
+CREATE TABLE compliance_audits (
+"AuditTag" text NOT NULL,
+"PlantRef" text NULL,
+"auditDate" date NULL,
+"AUDIT_TYPE" text NULL,
+"auditingFirm" text NULL,
+"LEAD_AUDITOR" text NULL,
+result text NULL,
+"SCORE" real NULL,
+major_findings bigint NULL,
+"MINOR_FINDINGS" bigint NULL,
+cap_required boolean NULL,
+"FOLLOW_UP_DUE" date NULL,
+report_published date NULL,
+"REPORT_URL" text NULL,
+entry_ts timestamp without time zone NULL,
+    PRIMARY KEY ("AuditTag"),
+    FOREIGN KEY ("PlantRef") REFERENCES plants(sitekey)
+);
+
+First 3 rows:
+AuditTag    PlantRef    auditDate    AUDIT_TYPE     auditingFirm     LEAD_AUDITOR    result                 SCORE    major_findings    MINOR_FINDINGS  cap_required    FOLLOW_UP_DUE    report_published    REPORT_URL              entry_ts
+----------  ----------  -----------  -------------  ---------------  --------------  -------------------  -------  ----------------  ----------------  --------------  ---------------  ------------------  ----------------------  -------------------
+AUD-22-001  SP9227      2022-02-20   Safety         SafeGrid Audits  David Lee       Passed                  98.5                 0                 1  False                            2022-03-05          /audits/AUD-22-001.pdf  2022-03-05 11:00:00
+AUD-22-002  SP6740      2022-03-15   Environmental  EcoSure LLC      Maria Garcia    Passed with Remarks     85                   1                 5  True            2022-09-15       2022-04-01          /audits/AUD-22-002.pdf  2022-04-01 09:30:00
+AUD-22-003  SP7738      2022-04-10   Grid Code      GridComply Inc.  Tom Harris      Failed                  65.2                 3                10  True            2022-07-10       2022-04-25          /audits/AUD-22-003.pdf  2022-04-25 16:00:00
+...
+
+
+CREATE TABLE environmental_conditions (
+snapref text NOT NULL,
+env_snapshot jsonb NULL,
+    PRIMARY KEY (snapref),
+    FOREIGN KEY (snapref) REFERENCES plant_record(snapkey)
+);
+
+First 3 rows:
+snapref    env_snapshot
+---------  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+PV937101   {'irradiance': {'dhi_w_m2': 44.1, 'dni_w_m2': 169.3, 'ghi_w_m2': None, 'poa_irr_w_m2': 135.1}, 'atmospheric': {'uv_index': 1.1, 'cloud_cover_pct': 12.4, 'air_pressure_hpa': 1099.2, 'dust_density_kg_m3': 0.056, 'relative_humidity_pct': 76.1}, 'temperatures': {'cell_temp_c': 47.3, 'ambient_temp_c': 41.2}, 'wind_rain_snow': {'rain_mm': 41.3, 'wind_dir_deg': 249.3, 'snow_cover_pct': 24.8, 'wind_speed_m_s': 11.6}}
+PV945724   {'irradiance': {'dhi_w_m2': 81.9, 'dni_w_m2': 686.2, 'ghi_w_m2': 556.4, 'poa_irr_w_m2': 500.1}, 'atmospheric': {'uv_index': 3.6, 'cloud_cover_pct': 93.8, 'air_pressure_hpa': 958.3, 'dust_density_kg_m3': 3.519, 'relative_humidity_pct': 50}, 'temperatures': {'cell_temp_c': 36.1, 'ambient_temp_c': 22.7}, 'wind_rain_snow': {'rain_mm': 36.2, 'wind_dir_deg': 29.8, 'snow_cover_pct': 59.7, 'wind_speed_m_s': 22.6}}
+PV617932   {'irradiance': {'dhi_w_m2': 21.4, 'dni_w_m2': 346.6, 'ghi_w_m2': None, 'poa_irr_w_m2': 224.8}, 'atmospheric': {'uv_index': 11, 'cloud_cover_pct': 43.7, 'air_pressure_hpa': 965.8, 'dust_density_kg_m3': 3.875, 'relative_humidity_pct': 70.8}, 'temperatures': {'cell_temp_c': None, 'ambient_temp_c': -1.6}, 'wind_rain_snow': {'rain_mm': 28.7, 'wind_dir_deg': 231.5, 'snow_cover_pct': 37.5, 'wind_speed_m_s': 11.3}}
+...
+
+
+CREATE TABLE site_inventory (
+"LocationTag" text NOT NULL,
+"StockItemSKU" text NOT NULL,
+quantity bigint NULL,
+"REORDER_LEVEL" bigint NULL,
+last_restock date NULL,
+"LAST_CHECKED" date NULL,
+last_updated_ts timestamp without time zone NULL,
+    PRIMARY KEY ("LocationTag", "StockItemSKU"),
+    FOREIGN KEY ("LocationTag") REFERENCES plants(sitekey),
+    FOREIGN KEY ("StockItemSKU") REFERENCES spare_parts("PartSKU")
+);
+
+First 3 rows:
+LocationTag    StockItemSKU      quantity    REORDER_LEVEL  last_restock    LAST_CHECKED    last_updated_ts
+-------------  --------------  ----------  ---------------  --------------  --------------  -------------------
+SP9227         SP-DI-001              155               50  2024-03-01      2024-05-01      2024-05-01 09:00:00
+SP9227         SP-CN-001              260              100  2024-04-15      2024-05-01      2024-05-01 09:00:00
+SP9227         SP-FS-001              480              100  2024-02-20      2024-05-01      2024-05-01 09:00:00
+...
+
+
+CREATE TABLE inverters (
+"SerialNum" text NOT NULL,
+"SiteLocation" text NULL,
+"ModelIdentifier" text NULL,
+"installDate" date NULL,
+"COMMISSION_DATE" date NULL,
+decommission_date date NULL,
+"ASSET_STATUS" text NULL,
+location_in_plant text NULL,
+firmware_ver text NULL,
+"IP_ADDR" text NULL,
+"LAST_SERVICE" date NULL,
+next_service_due date NULL,
+"COST" text NULL,
+geolocation jsonb NULL,
+    PRIMARY KEY ("SerialNum"),
+    FOREIGN KEY ("ModelIdentifier") REFERENCES inverter_models("InverterModelTag"),
+    FOREIGN KEY ("SiteLocation") REFERENCES plants(sitekey)
+);
+
+First 3 rows:
+SerialNum    SiteLocation    ModelIdentifier    installDate    COMMISSION_DATE    decommission_date    ASSET_STATUS    location_in_plant    firmware_ver    IP_ADDR        LAST_SERVICE    next_service_due    COST        geolocation
+-----------  --------------  -----------------  -------------  -----------------  -------------------  --------------  -------------------  --------------  -------------  --------------  ------------------  ----------  ---------------------------------------------
+INV-SN-A001  SP9227          INV-M-A1           2018-03-10     2018-03-15                              Operational     Block A, Unit 1      fw-3.1.2        192.168.1.101  2024-01-15      2024-07-15          $25,000.00  {'latitude': 34.0522, 'LONGITUDE': -118.2437}
+INV-SN-A002  SP9227          INV-M-A1           2018-03-10     2018-03-15                              Operational     Block A, Unit 2      fw-3.1.2        192.168.1.102  2024-01-15      2024-07-15          €23,250.00  {'latitude': 34.0523, 'LONGITUDE': -118.2438}
+INV-SN-A003  SP9227          INV-M-A2           2018-03-11     2018-03-16                              Operational     Block B, Unit 1      fw-2.5.1        192.168.1.103  2024-02-01      2024-08-01          £22,960.00  {'latitude': 34.0532, 'LONGITUDE': -118.2447}
+...
+
+
+CREATE TABLE session_attendance (
+"AttendeeNum" text NOT NULL,
+"CourseRef" text NOT NULL,
+registration_dt date NULL,
+"STATUS" text NULL,
+"finalScore" real NULL,
+"RATING" text NULL,
+    PRIMARY KEY ("AttendeeNum", "CourseRef"),
+    FOREIGN KEY ("AttendeeNum") REFERENCES technicians("TechNum"),
+    FOREIGN KEY ("CourseRef") REFERENCES training_sessions("SessionTag")
+);
+
+First 3 rows:
+AttendeeNum    CourseRef    registration_dt    STATUS       finalScore    RATING
+-------------  -----------  -----------------  ---------  ------------  --------
+T-101          SESS-03      2023-07-20         Completed          95.5         5
+T-101          SESS-07      2023-11-15         Completed          92           4
+T-101          SESS-33      2024-02-10         Completed          98           5
+...
+
+
+CREATE TABLE work_order_updates (
+"UpdateIndex" bigint NOT NULL,
+"ReferenceOrder" text NULL,
+update_ts timestamp without time zone NULL,
+"AuthorRef" text NULL,
+"COMMENT" text NULL,
+"previousStatus" text NULL,
+"NEW_STATUS" text NULL,
+    PRIMARY KEY ("UpdateIndex"),
+    FOREIGN KEY ("AuthorRef") REFERENCES technicians("TechNum"),
+    FOREIGN KEY ("ReferenceOrder") REFERENCES work_orders("OrderNum")
+);
+
+First 3 rows:
+  UpdateIndex  ReferenceOrder    update_ts            AuthorRef    COMMENT                                          previousStatus    NEW_STATUS
+-------------  ----------------  -------------------  -----------  -----------------------------------------------  ----------------  ------------
+            1  WO-1001           2023-05-10 09:15:00  T-101        New order created from alert PV937101.           Open              Open
+            2  WO-1001           2023-05-10 09:20:00  T-101        Assigned to self. Will investigate tomorrow AM.  Open              In Progress
+            3  WO-1001           2023-05-11 08:35:00  T-101        Arrived on site. Confirmed fan failure.          In Progress       In Progress
+...
+
+
+CREATE TABLE asset_manufacturers (
+"MfrCode" text NOT NULL,
+mfr_name text NULL,
+"LEGAL_NAME" text NULL,
+website_url text NULL,
+"COUNTRY" text NULL,
+"HQ_Address" text NULL,
+"yearFounded" bigint NULL,
+"StockSymbol" text NULL,
+created_at timestamp without time zone NULL,
+"UPDATED_AT" timestamp without time zone NULL,
+contact_points jsonb NULL,
+    PRIMARY KEY ("MfrCode")
+);
+
+First 3 rows:
+MfrCode    mfr_name       LEGAL_NAME                     website_url               COUNTRY    HQ_Address                        yearFounded  StockSymbol    created_at           UPDATED_AT           contact_points
+---------  -------------  -----------------------------  ------------------------  ---------  ------------------------------  -------------  -------------  -------------------  -------------------  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+MFR-01     SolarEdge      SolarEdge Technologies Inc.    https://solaredge.com     Israel     1 HaMada Street Herzliya                 2006  SEDG           2015-01-01 00:00:00  2024-04-20 14:00:00  {'sales': {'SALES_REP': 'John Doe', 'sales_rep_email': 'j.doe@solaredge.com'}, 'support': {'SUPPORT_PHONE': '(877) 360-5292', 'support_email': 'support@solaredge.com'}, 'warranty': {'WarrantyContact': 'Warranty Dept.'}}
+MFR-02     SMA            SMA Solar Technology AG        https://sma.de            Germany    Sonnenallee 1, Niestetal                 1981  S92.DE         2015-01-01 00:00:00  2024-05-01 10:00:00  {'sales': {'SALES_REP': 'Jane Smith', 'sales_rep_email': 'j.smith@sma.de'}, 'support': {'SUPPORT_PHONE': '(916) 625-0870', 'support_email': 'info@sma-america.com'}, 'warranty': {'WarrantyContact': 'SMA Warranty'}}
+MFR-03     Huawei Fusion  Huawei Technologies Co., Ltd.  https://solar.huawei.com  China      Huawei Base, Bantian, Longgang           1987                 2015-01-01 00:00:00  2024-03-15 12:00:00  {'sales': {'SALES_REP': 'Li Wei', 'sales_rep_email': 'li.wei@huawei.com'}, 'support': {'SUPPORT_PHONE': '(800) 888-8888', 'support_email': 'solar@huawei.com'}, 'warranty': {'WarrantyContact': 'FusionSolar Support'}}
+...
+
+
+CREATE TABLE spare_parts (
+"PartSKU" text NOT NULL,
+"Manufacturer_Code" text NULL,
+part_name text NULL,
+"DESCRIPTION" text NULL,
+category text NULL,
+"UNIT_COST" text NULL,
+shelf_life_months text NULL,
+storage_bin text NULL,
+"LEAD_TIME_DAYS" text NULL,
+min_order_qty text NULL,
+is_hazardous boolean NULL,
+created_ts timestamp without time zone NULL,
+last_modified_ts timestamp without time zone NULL,
+physical_properties jsonb NULL,
+    PRIMARY KEY ("PartSKU"),
+    FOREIGN KEY ("Manufacturer_Code") REFERENCES asset_manufacturers("MfrCode")
+);
+
+First 3 rows:
+PartSKU    Manufacturer_Code    part_name           DESCRIPTION                                                     category    UNIT_COST      shelf_life_months  storage_bin      LEAD_TIME_DAYS    min_order_qty  is_hazardous    created_ts           last_modified_ts     physical_properties
+---------  -------------------  ------------------  --------------------------------------------------------------  ----------  -----------  -------------------  -------------  ----------------  ---------------  --------------  -------------------  -------------------  ----------------------------------------------------
+SP-DI-001  MFR-01               Bypass Diode S3     Standard bypass diode for solar modules (Type S3, 15A)          Electrical  $15.50                       120  A12-3                        14               50  False           2020-01-01 12:00:00  2024-05-01 13:00:00  {'weight_kg': '0.05 kg', 'DIMENSIONS_CM': '5x1x1'}
+SP-FN-001  MFR-02               Inverter Fan M5     Cooling fan for SMA Sunny Tripower series (Model M5)            Mechanical  €115.75                           B04-1                         7               10  False           2020-01-01 12:01:00  2024-03-15 16:00:00  {'weight_kg': '2.6 lbs', 'DIMENSIONS_CM': '15x15x5'}
+SP-CN-001  MFR-03               MC4 Connector Pair  Male/Female pair of standard solar connectors (1000V DC rated)  Electrical  £7.00                             C01-5                         2              100  False           2020-01-01 12:02:00  2024-05-10 11:00:00  {'weight_kg': '0.02 kg', 'DIMENSIONS_CM': '10x2x2'}
+...
+
+
+CREATE TABLE certifications (
+"CertCode" text NOT NULL,
+certification_name text NULL,
+"CERT_IDENTIFIER" text NULL,
+"IssuingBody" text NULL,
+issuer_website text NULL,
+"CERT_LEVEL" text NULL,
+category text NULL,
+"DESCRIPTION" text NULL,
+validity_months text NULL,
+"isRenewable" boolean NULL,
+"RENEWAL_COST" text NULL,
+required_training_hours text NULL,
+"Requires_Cert_Code" text NULL,
+created_ts timestamp without time zone NULL,
+"LAST_UPDATED" timestamp without time zone NULL,
+    PRIMARY KEY ("CertCode"),
+    FOREIGN KEY ("Requires_Cert_Code") REFERENCES certifications("CertCode")
+);
+
+First 3 rows:
+CertCode    certification_name              CERT_IDENTIFIER    IssuingBody    issuer_website      CERT_LEVEL    category    DESCRIPTION                                            validity_months    isRenewable    RENEWAL_COST      required_training_hours  Requires_Cert_Code    created_ts           LAST_UPDATED
+----------  ------------------------------  -----------------  -------------  ------------------  ------------  ----------  -----------------------------------------------------  -----------------  -------------  --------------  -------------------------  --------------------  -------------------  -------------------
+CERT-01     Certified Solar PV Installer    PVIP-1             NABCEP         https://nabcep.org  Associate     Technical   Entry-level certification for solar PV installers.     24 Months          True           $250.00                                58                        2019-01-15 09:00:00  2024-01-15 09:00:00
+CERT-02     High Voltage Safety Training    HVS-1              OSHA           https://osha.gov                  Safety      Mandatory for working with high voltage systems.       12                 True           €92.50                                  8                        2019-01-15 09:00:00  2023-11-20 10:00:00
+CERT-03     Advanced PV Systems Technician  PVIP-2             NABCEP         https://nabcep.org  Professional  Technical   Advanced diagnostics, commissioning, and maintenance.  3 years            True           $400.00                                60  CERT-01               2019-01-15 09:00:00  2024-02-10 11:00:00
+...
+
+
+CREATE TABLE ppa_contracts (
+"ContractNum" text NOT NULL,
+"SiteRef" text NULL,
+"CustomerCode" text NULL,
+"contractStatus" text NULL,
+start_date date NULL,
+"END_DATE" date NULL,
+term_months text NULL,
+"TOTAL_VALUE" text NULL,
+guaranteed_yield_kwh_yr text NULL,
+"PENALTY_CLAUSE" text NULL,
+termination_fee text NULL,
+"ESCALATION_RATE_PCT" text NULL,
+"governingLaw" text NULL,
+"CLIENT_MGR" text NULL,
+our_manager text NULL,
+"SIGNED_DATE" date NULL,
+document_url text NULL,
+"LAST_MODIFIED" timestamp without time zone NULL,
+    PRIMARY KEY ("ContractNum"),
+    FOREIGN KEY ("CustomerCode") REFERENCES clients("ClientCode"),
+    FOREIGN KEY ("SiteRef") REFERENCES plants(sitekey)
+);
+
+First 3 rows:
+ContractNum    SiteRef    CustomerCode    contractStatus    start_date    END_DATE    term_months            TOTAL_VALUE      guaranteed_yield_kwh_yr    PENALTY_CLAUSE                      termination_fee    ESCALATION_RATE_PCT    governingLaw    CLIENT_MGR    our_manager    SIGNED_DATE    document_url           LAST_MODIFIED
+-------------  ---------  --------------  ----------------  ------------  ----------  ---------------------  ---------------  -------------------------  ----------------------------------  -----------------  ---------------------  --------------  ------------  -------------  -------------  ---------------------  -------------------
+PPA-001        SP9227     C1001           Active            2018-03-01    2038-02-28  240 months (20 years)  $77,274,000.00   386,370,000 kWh/yr         95% of guaranteed yield or penalty  $500,000.00        2.0% annual            State of CA     Jennifer Lee  Mark Brown     2018-02-15     /contracts/ppa001.pdf  2024-01-20 10:00:00
+PPA-002        SP6740     C1002           Active            2023-09-01    2043-08-31  240 months             $164,141,250.00  656,565,000 kWh/yr         98% of guaranteed yield or penalty  $1,000,000.00      2.5% annual            State of CA     Michael Ray   Mark Brown     2023-08-15     /contracts/ppa002.pdf  2024-03-10 14:30:00
+PPA-003        SP7738     C1003           Active            2022-07-01    2047-06-30  300 months (25 years)  $179,382,000.00  597,940,000 kWh/yr         97% of guaranteed yield or penalty  $750,000.00        1.5% annual            State of TX     Chris Green   Sarah Wilson   2022-06-15     /contracts/ppa003.pdf  2024-05-15 17:00:00
+...
+
+
+CREATE TABLE work_order_parts_usage (
+"WorkOrderRef" text NOT NULL,
+"PartRef" text NOT NULL,
+quantity_used text NULL,
+"COST_AT_TIME" text NULL,
+    PRIMARY KEY ("WorkOrderRef", "PartRef"),
+    FOREIGN KEY ("PartRef") REFERENCES spare_parts("PartSKU"),
+    FOREIGN KEY ("WorkOrderRef") REFERENCES work_orders("OrderNum")
+);
+
+First 3 rows:
+WorkOrderRef    PartRef      quantity_used  COST_AT_TIME
+--------------  ---------  ---------------  --------------
+WO-1001         SP-FN-001                1  $125.50
+WO-1003         SP-SN-002                1  €167.25
+WO-1005         SP-AF-001                1  £53.30
+...
+
+
+CREATE TABLE financial_ledger (
+"TxnRef" bigint NOT NULL,
+transaction_date date NULL,
+"LinkedSite" text NULL,
+"LinkedOrder" text NULL,
+"LinkedContract" text NULL,
+"LinkedClient" text NULL,
+"LinkedMFR" text NULL,
+"TXN_TYPE" text NULL,
+amount text NULL,
+"CURRENCY" text NULL,
+category text NULL,
+"DESCRIPTION" text NULL,
+invoice_no text NULL,
+"PAYMENT_STATUS" text NULL,
+entry_ts timestamp without time zone NULL,
+    PRIMARY KEY ("TxnRef"),
+    FOREIGN KEY ("LinkedClient") REFERENCES clients("ClientCode"),
+    FOREIGN KEY ("LinkedContract") REFERENCES ppa_contracts("ContractNum"),
+    FOREIGN KEY ("LinkedMFR") REFERENCES asset_manufacturers("MfrCode"),
+    FOREIGN KEY ("LinkedOrder") REFERENCES work_orders("OrderNum"),
+    FOREIGN KEY ("LinkedSite") REFERENCES plants(sitekey)
+);
+
+First 3 rows:
+  TxnRef  transaction_date    LinkedSite    LinkedOrder    LinkedContract    LinkedClient    LinkedMFR    TXN_TYPE    amount      CURRENCY    category        DESCRIPTION                                    invoice_no      PAYMENT_STATUS    entry_ts
+--------  ------------------  ------------  -------------  ----------------  --------------  -----------  ----------  ----------  ----------  --------------  ---------------------------------------------  --------------  ----------------  -------------------
+   10001  2023-05-31          SP9227                       PPA-001           C1001                        Credit      $35,250.50  USD         Energy Sale     May 2023 Energy Sale Revenue for SP9227        INV-2023-05-01  Paid              2023-06-05 10:00:00
+   10002  2023-05-11          SP9227        WO-1001                                                       Debit       -$275.50    USD         Maintenance     Costs for WO-1001: Inverter Fan Failure Alert  PO-2023-05-101  Paid              2023-05-15 11:00:00
+   10003  2023-05-15                                                                         MFR-02       Debit       -€1,152.50  EUR         Parts Purchase  Purchase of 10x Inverter Fan M5 units          PO-2023-05-102  Paid              2023-05-16 15:00:00
+...
+
+
+CREATE TABLE "BatteryStorageUnits" (
+storage_unit_id text NOT NULL,
+site_ref text NULL,
+manufacturer_ref text NULL,
+install_date timestamp without time zone NULL,
+rated_capacity_kwh real NULL,
+rated_power_kw real NULL,
+chemistry_type text NULL,
+current_soc_pct real NULL,
+state_of_health_pct real NULL,
+cycle_count integer NULL,
+internal_temp_c real NULL,
+cooling_system_status text NULL,
+coupling_type text NULL,
+depth_of_discharge_limit real NULL,
+purchase_cost_usd real NULL,
+firmware_version text NULL,
+warranty_expiration timestamp without time zone NULL,
+grid_services_enabled boolean NULL,
+last_maintenance_date timestamp without time zone NULL,
+safety_shutdown_count integer NULL,
+    PRIMARY KEY (storage_unit_id),
+    FOREIGN KEY (site_ref) REFERENCES plants(sitekey)
+);
+
+First 3 rows:
+storage_unit_id    site_ref    manufacturer_ref    install_date           rated_capacity_kwh    rated_power_kw  chemistry_type      current_soc_pct    state_of_health_pct    cycle_count    internal_temp_c  cooling_system_status    coupling_type      depth_of_discharge_limit    purchase_cost_usd  firmware_version    warranty_expiration    grid_services_enabled    last_maintenance_date      safety_shutdown_count
+-----------------  ----------  ------------------  -------------------  --------------------  ----------------  ----------------  -----------------  ---------------------  -------------  -----------------  -----------------------  ---------------  --------------------------  -------------------  ------------------  ---------------------  -----------------------  -----------------------  -----------------------
+BESS-64CE68A2      SP1378      MFR-01              2023-09-24 00:00:00               1170.52            533.24  LFP                           85.43                  90.69            262              16.9   Idle                     DC-Coupled                               90               456246  v2.9.16             2031-12-12 00:00:00    True                     2025-10-08 00:00:00                            0
+BESS-01527248      SP3063      MFR-03              2022-01-31 00:00:00               2735.84            631.99  NMC                           72.87                  95.19            446              10     Idle                     DC-Coupled                               90                  nan  v1.5.9              2031-11-28 00:00:00    False                    2025-10-07 00:00:00                            0
+BESS-69BC6525      SP6230      MFR-03              2020-05-03 00:00:00               2819.82            575.64  NMC                           71.76                  84               413              20.25  Active                   DC-Coupled                               90               475111  v4.9.7              2032-06-13 00:00:00    True                     2025-10-10 00:00:00                            0
+...
+
+
+CREATE TABLE "DroneFlightLogs" (
+flight_log_id text NOT NULL,
+site_ref text NULL,
+pilot_ref text NULL,
+flight_date timestamp without time zone NULL,
+start_time timestamp without time zone NULL,
+duration_minutes real NULL,
+drone_model text NULL,
+battery_start_pct integer NULL,
+max_altitude_meters real NULL,
+wind_speed_at_altitude real NULL,
+images_captured_count integer NULL,
+thermal_hotspots_found integer NULL,
+cloud_cover_pct real NULL,
+flight_path_gpx_url text NULL,
+airspace_permission_id text NULL,
+crash_incident_flag boolean NULL,
+operator_notes text NULL,
+processing_status text NULL,
+raw_data_size_gb real NULL,
+flight_mode text NULL,
+    PRIMARY KEY (flight_log_id),
+    FOREIGN KEY (site_ref) REFERENCES plants(sitekey)
+);
+
+First 3 rows:
+flight_log_id    site_ref    pilot_ref    flight_date          start_time                    duration_minutes  drone_model      battery_start_pct    max_altitude_meters    wind_speed_at_altitude    images_captured_count    thermal_hotspots_found    cloud_cover_pct  flight_path_gpx_url     airspace_permission_id    crash_incident_flag    operator_notes    processing_status      raw_data_size_gb  flight_mode
+---------------  ----------  -----------  -------------------  --------------------------  ------------------  -------------  -------------------  ---------------------  ------------------------  -----------------------  ------------------------  -----------------  ----------------------  ------------------------  ---------------------  ----------------  -------------------  ------------------  -------------
+FLT-BB4AF6A6     SP4322      T-103        2023-02-11 00:00:00  2025-06-28 09:16:52.691895               30.09  SenseFly eBee                   97                  44.85                      3.2                      1385                         3              32.63  /logs/gpx/3367e6ca.pdf  LAANC--between            False                                    Completed                          7     Manual
+FLT-0FEA225A     SP4838      T-102        2024-10-18 00:00:00  2025-05-06 18:16:51.762501               23.15  Skydio 2+                       94                  45.69                      0.48                     1383                         3              42.61  /logs/gpx/23f67cc1.pdf                            False                                    Processing                        12.77  Orbit
+FLT-C2EA844F     SP4241      T-103        2023-09-23 00:00:00  2025-09-07 19:53:16.068778               15.37  SenseFly eBee                   98                  34.12                      1.1                      2286                         3               5.02  /logs/gpx/870e3d3e.pdf  LAANC--method             False                                    Processing                        16.26  Linear
+...
+
+
+CREATE TABLE "SupplyChainShipments" (
+shipment_id text NOT NULL,
+manufacturer_ref text NULL,
+destination_plant_ref text NULL,
+shipment_create_date timestamp without time zone NULL,
+expected_arrival_date timestamp without time zone NULL,
+actual_arrival_date timestamp without time zone NULL,
+carrier_name text NULL,
+tracking_number text NULL,
+shipment_status text NULL,
+cargo_type text NULL,
+total_weight_kg real NULL,
+pallet_count integer NULL,
+declared_value_usd real NULL,
+customs_clearance_status text NULL,
+damaged_on_arrival boolean NULL,
+insurance_policy_id text NULL,
+container_number text NULL,
+incoterms text NULL,
+shipping_cost_usd real NULL,
+receiving_clerk_signature text NULL,
+    PRIMARY KEY (shipment_id),
+    FOREIGN KEY (manufacturer_ref) REFERENCES asset_manufacturers("MfrCode")
+);
+
+First 3 rows:
+shipment_id    manufacturer_ref    destination_plant_ref    shipment_create_date    expected_arrival_date    actual_arrival_date    carrier_name    tracking_number    shipment_status    cargo_type        total_weight_kg    pallet_count    declared_value_usd  customs_clearance_status    damaged_on_arrival    insurance_policy_id    container_number    incoterms      shipping_cost_usd  receiving_clerk_signature
+-------------  ------------------  -----------------------  ----------------------  -----------------------  ---------------------  --------------  -----------------  -----------------  --------------  -----------------  --------------  --------------------  --------------------------  --------------------  ---------------------  ------------------  -----------  -------------------  ---------------------------
+SHP-9E636BA5   MFR-28              SP9227                   2024-03-02 00:00:00     2026-01-29 00:00:00      2026-01-03 00:00:00    CH Robinson     Qz92HK             Customs Hold       Racking System            4163.96              12               67330.9  Inspection Required         False                 INS--forward           Sa84pc              FOB                      3280.5   Phillip Randall
+SHP-96009E9D   MFR-13              SP9227                   2024-09-14 00:00:00     2026-02-10 00:00:00      2026-01-07 00:00:00    Maersk          Ag85TC             Manifested         Inverters                 4172.92              13               45204.6  Inspection Required         False                 INS--will              uA24mq              DDP                      4572.5   Jennifer Ingram
+SHP-9A85885D   MFR-09              SP7738                   2024-04-17 00:00:00     2026-02-01 00:00:00      2026-01-10 00:00:00    DHL             Zt57HW             In Transit         PV Modules                2808.22              12              104757    Inspection Required         False                 INS--training          GI88HW              EXW                      2304.38  April Johnson
+...
+
+
+CREATE TABLE "GridInterconnectionEvents" (
+event_id text NOT NULL,
+site_ref text NULL,
+event_start_ts timestamp without time zone NULL,
+event_end_ts timestamp without time zone NULL,
+event_type text NULL,
+requested_limit_mw real NULL,
+actual_output_mw real NULL,
+grid_voltage_kv real NULL,
+grid_frequency_hz real NULL,
+utility_command_id text NULL,
+financial_impact_usd real NULL,
+is_billable_curtailment boolean NULL,
+operator_override boolean NULL,
+scada_signal_quality integer NULL,
+reactive_power_mvar real NULL,
+ramp_rate_mw_min real NULL,
+compliance_status text NULL,
+utility_reason_code text NULL,
+communication_latency_ms integer NULL,
+event_log_url text NULL,
+    PRIMARY KEY (event_id),
+    FOREIGN KEY (site_ref) REFERENCES plants(sitekey)
+);
+
+First 3 rows:
+event_id      site_ref    event_start_ts              event_end_ts                event_type            requested_limit_mw    actual_output_mw    grid_voltage_kv    grid_frequency_hz  utility_command_id      financial_impact_usd  is_billable_curtailment    operator_override      scada_signal_quality    reactive_power_mvar    ramp_rate_mw_min  compliance_status    utility_reason_code      communication_latency_ms  event_log_url
+------------  ----------  --------------------------  --------------------------  ------------------  --------------------  ------------------  -----------------  -------------------  --------------------  ----------------------  -------------------------  -------------------  ----------------------  ---------------------  ------------------  -------------------  ---------------------  --------------------------  -----------------------
+GIE-FA7B581C  SP7917      2025-10-22 07:46:48.316069  2025-04-02 20:06:34.431942  Frequency Response                 68.07               29.08             130.18                59.93                                       1880.95  True                       False                                    97                   4.07               10.68  Compliant            Maintenance                                   153  /logs/grid/05e94814.pdf
+GIE-BCFA78BA  SP5405      2025-08-23 20:38:50.003526  2025-02-16 15:25:25.597652  Voltage Support                    41.87               49.06             130.26                60     ISO-CMD--personal                    4177.39  False                      False                                   100                   6.63                9.79  Compliant            Overgeneration                                158  /logs/grid/38667334.pdf
+GIE-99DC34AF  SP2706      2025-06-24 16:19:23.068316  2025-02-02 13:05:02.679259  Frequency Response                nan                  62.37             132.18                60.04  ISO-CMD--happen                      5274.56  False                      False                                    98                   5.27               12.49  Compliant            Emergency                                     122  /logs/grid/4ceff27b.pdf
+...
+
+
+CREATE TABLE "VegetationManagementLogs" (
+veg_log_id text NOT NULL,
+site_ref text NULL,
+service_date timestamp without time zone NULL,
+zone_id text NULL,
+target_vegetation_type text NULL,
+management_method text NULL,
+treated_area_sq_m real NULL,
+avg_height_before_cm real NULL,
+avg_height_after_cm real NULL,
+herbicide_used_name text NULL,
+herbicide_volume_liters real NULL,
+equipment_used text NULL,
+contractor_name text NULL,
+cost_usd real NULL,
+hours_spent real NULL,
+weather_conditions text NULL,
+next_scheduled_date timestamp without time zone NULL,
+debris_disposal_method text NULL,
+soil_condition_notes text NULL,
+compliance_photo_url text NULL,
+    PRIMARY KEY (veg_log_id),
+    FOREIGN KEY (site_ref) REFERENCES plants(sitekey)
+);
+
+First 3 rows:
+veg_log_id    site_ref    service_date         zone_id    target_vegetation_type    management_method      treated_area_sq_m    avg_height_before_cm    avg_height_after_cm  herbicide_used_name      herbicide_volume_liters  equipment_used    contractor_name      cost_usd    hours_spent  weather_conditions    next_scheduled_date    debris_disposal_method    soil_condition_notes                                              compliance_photo_url
+------------  ----------  -------------------  ---------  ------------------------  -------------------  -------------------  ----------------------  ---------------------  ---------------------  -------------------------  ----------------  -----------------  ----------  -------------  --------------------  ---------------------  ------------------------  ----------------------------------------------------------------  ------------------------
+VEG-D3B346C4  SP3778      2023-02-23 00:00:00  ZN-73C845  Shrubs                    Herbicide Spraying               6896.91                   38.07                  11.79                                             nan    String Trimmer    SolarMow Inc          1062.75           7.52  Overcast              2026-03-28 00:00:00    Hauled away               Fund president research serve hot buy approach goal game entire.  /photos/veg/0bbbd7b9.pdf
+VEG-E69AA673  SP7889      2024-09-13 00:00:00  ZN-8B2FCA  Shrubs                    Mechanical Mowing                6322.88                   19.46                  10.42  Organic Citronella                          11.6  Backpack Sprayer  SolarMow Inc          1049.85           8.61  Overcast              2026-04-08 00:00:00    Mulched in place                                                                            /photos/veg/5ab9fbdb.pdf
+VEG-D112F793  SP3142      2024-04-23 00:00:00  ZN-540879  Grass                     Sheep Grazing                    5170.55                  nan                     13.9   Organic Citronella                         nan    String Trimmer    GreenScapes           1255.95           8.74  Windy                 2026-04-06 00:00:00    Composted on-site         Consumer whether yet wish them enjoy born shake no personal.      /photos/veg/cd9c0047.pdf
+...
+
+
+CREATE TABLE "SafetyIncidentReports" (
+incident_id text NOT NULL,
+site_ref text NULL,
+reporter_ref text NULL,
+incident_date timestamp without time zone NULL,
+incident_time timestamp without time zone NULL,
+severity_level text NULL,
+incident_type text NULL,
+involved_person_count integer NULL,
+description_narrative text NULL,
+immediate_action_taken text NULL,
+medical_attention_required boolean NULL,
+osha_reportable boolean NULL,
+lost_time_hours real NULL,
+equipment_damaged_id text NULL,
+estimated_damage_cost_usd real NULL,
+weather_contribution_factor text NULL,
+witness_statement_url text NULL,
+investigation_status text NULL,
+root_cause_category text NULL,
+closure_date timestamp without time zone NULL,
+    PRIMARY KEY (incident_id),
+    FOREIGN KEY (reporter_ref) REFERENCES technicians("TechNum")
+);
+
+First 3 rows:
+incident_id    site_ref    reporter_ref    incident_date        incident_time               severity_level    incident_type       involved_person_count  description_narrative                                                                                                                              immediate_action_taken                                                                                           medical_attention_required    osha_reportable      lost_time_hours  equipment_damaged_id      estimated_damage_cost_usd  weather_contribution_factor    witness_statement_url    investigation_status    root_cause_category            closure_date
+-------------  ----------  --------------  -------------------  --------------------------  ----------------  ----------------  -----------------------  -------------------------------------------------------------------------------------------------------------------------------------------------  ---------------------------------------------------------------------------------------------------------------  ----------------------------  -----------------  -----------------  ----------------------  ---------------------------  -----------------------------  -----------------------  ----------------------  -----------------------------  -------------------
+SAF-BDD3F739   SP9227      T-181           2022-05-24 00:00:00  2025-07-10 00:27:12.105957  Near Miss         Heat Stress                             1  Learn campaign probably under art either especially summer picture act kitchen establish administration forward ok quite professional return.      Move boy popular sell those attack might relate lot anything what certainly red deep thing same reach.           False                         False                          10.96                                               nan     Wind Gusts                                              CAPA Assigned           Human Error                    2026-01-16 00:00:00
+SAF-646D6A78   SP7738      T-194           2023-02-03 00:00:00  2025-02-27 18:56:55.166742  Near Miss         Heat Stress                             2  Chair series somebody couple also next window character before should room same likely bring cold dream other general focus within life yourself.  Support truth total fear throw heart plan choose customer make against agree either say say maybe.               False                         False                           0                                                  nan     High Heat                      7871594e.pdf             Under Review            Human Error                    2026-01-26 00:00:00
+SAF-25E5A5E7   SP7738      T-170           2024-02-14 00:00:00  2025-03-10 00:47:33.256221  Minor First Aid   Electrical Shock                        0  Practice hour stand small full final staff develop protect stop degree type able far special most send fire.                                       Of too expert fine case trip where purpose stop evening table very how group region road nearly interview into.  False                         False                           0                                                 1708.32  High Heat                      2abbe081.pdf             Closed                  Unpreventable External Factor  2026-01-21 00:00:00
+...
+
+
+CREATE TABLE "EnergyGenerationForecasts" (
+forecast_id text NOT NULL,
+plant_ref text NULL,
+forecast_generated_ts timestamp without time zone NULL,
+target_date timestamp without time zone NULL,
+target_hour integer NULL,
+forecast_horizon_hours integer NULL,
+predicted_generation_mwh real NULL,
+confidence_interval_low real NULL,
+confidence_interval_high real NULL,
+weather_model_source text NULL,
+predicted_irradiance_ghi real NULL,
+predicted_temp_c real NULL,
+predicted_cloud_cover_pct real NULL,
+historical_accuracy_score real NULL,
+market_price_forecast_usd_mwh real NULL,
+revenue_potential_usd real NULL,
+grid_congestion_probability real NULL,
+submission_status text NULL,
+updated_by_algorithm_ver text NULL,
+is_fallback_strategy boolean NULL,
+    PRIMARY KEY (forecast_id),
+    FOREIGN KEY (plant_ref) REFERENCES plants(sitekey)
+);
+
+First 3 rows:
+forecast_id    plant_ref    forecast_generated_ts       target_date            target_hour    forecast_horizon_hours    predicted_generation_mwh    confidence_interval_low    confidence_interval_high  weather_model_source      predicted_irradiance_ghi    predicted_temp_c    predicted_cloud_cover_pct    historical_accuracy_score    market_price_forecast_usd_mwh    revenue_potential_usd    grid_congestion_probability  submission_status    updated_by_algorithm_ver    is_fallback_strategy
+-------------  -----------  --------------------------  -------------------  -------------  ------------------------  --------------------------  -------------------------  --------------------------  ----------------------  --------------------------  ------------------  ---------------------------  ---------------------------  -------------------------------  -----------------------  -----------------------------  -------------------  --------------------------  ----------------------
+FCST-201C9B7E  SP1574       2025-07-30 11:22:57.471883  2026-01-06 00:00:00             11                        72                      155.36                      42.97                      172.3   ECMWF                                       506.85               10.28                      31.0935                         0.92                            68.72                  3082.68                             92  Failed               v-policy                    False
+FCST-BB5E0253  SP6195       2025-03-09 23:47:51.294885  2026-01-07 00:00:00             20                       168                       80.47                      66.74                      141.66  ECMWF                                       839.94               15.1                       58.739                          0.91                            22.33                  2832.37                             35  Submitted            v-serious                   False
+FCST-4274535B  SP4992       2025-03-11 16:45:20.102615  2026-01-09 00:00:00              1                       168                      120.4                      103.31                       69.36  ECMWF                                       540.67               28.59                      79.3856                       nan                               25.83                  2995.52                             83  Pending              v-effort                    False
+...
+
+
+CREATE TABLE "ClientSupportTickets" (
+ticket_id text NOT NULL,
+client_ref text NULL,
+assigned_tech_ref text NULL,
+ticket_open_date timestamp without time zone NULL,
+last_update_ts timestamp without time zone NULL,
+status text NULL,
+priority text NULL,
+category text NULL,
+subject_line text NULL,
+description_body text NULL,
+contact_channel text NULL,
+sla_deadline timestamp without time zone NULL,
+response_time_hours real NULL,
+satisfaction_score integer NULL,
+related_invoice_no text NULL,
+is_escalated boolean NULL,
+resolution_summary text NULL,
+closed_date timestamp without time zone NULL,
+contact_person_name text NULL,
+sentiment_analysis_score real NULL,
+    PRIMARY KEY (ticket_id),
+    FOREIGN KEY (client_ref) REFERENCES clients("ClientCode")
+);
+
+First 3 rows:
+ticket_id     client_ref    assigned_tech_ref    ticket_open_date            last_update_ts              status       priority    category         subject_line                                       description_body                                                                                                                                                                                                                                                                                                                                                                                                                       contact_channel    sla_deadline                  response_time_hours    satisfaction_score  related_invoice_no    is_escalated    resolution_summary                                                                                                                                                        closed_date                 contact_person_name      sentiment_analysis_score
+------------  ------------  -------------------  --------------------------  --------------------------  -----------  ----------  ---------------  -------------------------------------------------  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -----------------  --------------------------  ---------------------  --------------------  --------------------  --------------  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------  --------------------------  ---------------------  --------------------------
+TKT-BD57E6C1  C1015         T-101                2025-02-13 16:02:19.594461  2026-01-04 21:12:46.594835  New          Normal      Portal Access    Card a water.                                      Once south exist expert last do behind four upon purpose specific fill change play matter us contain rather fine break expert somebody size such religious drive long along example painting movement decision agree article for last garden war leave win never possible plan film where pass style business share right town sea ball treatment nation group character car.                                                          Phone              2026-01-04 21:12:46.598834                     13                   nan                        False                                                                                                                                                                                     2026-01-16 21:12:46.601833  Jose Hall                                    0.76
+TKT-0B33846C  C1088         T-102                2025-07-27 11:09:06.829225  2026-01-09 21:12:46.594835  In Progress  High        Billing Inquiry  Training trial eight consider community until in.  Culture all determine eat company computer smile question outside learn eight focus into organization ball raise threat purpose skill economy owner information I white everybody summer edge network what road lead religious coach production probably catch black ground seem final beyond travel four six relationship candidate discussion land fast understand else sell thank growth agent magazine big out surface call play.  Phone              2026-01-07 21:12:46.598834                    nan                     1                        False           Difficult economic body each business southern forward personal whose traditional travel why deep institution red relate.                                                 2026-01-09 21:12:46.601833  Joseph Frazier                               0.73
+TKT-4380AC84  C1059                              2025-03-09 04:08:58.615497  2026-01-11 21:12:46.594835  New          Low         Billing Inquiry  Inside true go song purpose everybody guy.         Treat around figure sometimes speak night let perform support together follow business if happy key himself mind two news understand require where billion appear role true marriage find technology society measure inside ok hot call notice professional gun high almost reach expect material week fall similar toward establish with wall detail involve real sell.                                                               Phone              2026-01-14 21:12:46.598834                     43                   nan                        False           Another point alone when least cold then effect be everything generation outside move describe sit partner child box stay support rate for song break operation be many.  2026-01-10 21:12:46.601833  John Harding                                 1
+...
+
+
+CREATE TABLE "CleaningRobotTelemetry" (
+telemetry_id text NOT NULL,
+site_ref text NULL,
+timestamp timestamp without time zone NULL,
+robot_serial_num text NULL,
+battery_voltage_v real NULL,
+motor_current_amps real NULL,
+water_tank_level_pct integer NULL,
+brush_rpm integer NULL,
+travel_speed_cm_sec real NULL,
+distance_traveled_m real NULL,
+cleaning_mode text NULL,
+obstacle_detected boolean NULL,
+error_code text NULL,
+internal_temp_c real NULL,
+wifi_signal_dbm integer NULL,
+gps_latitude real NULL,
+gps_longitude real NULL,
+panels_cleaned_count integer NULL,
+water_usage_liters real NULL,
+docking_status text NULL,
+    PRIMARY KEY (telemetry_id),
+    FOREIGN KEY (site_ref) REFERENCES plants(sitekey)
+);
+
+First 3 rows:
+telemetry_id      site_ref    timestamp                   robot_serial_num      battery_voltage_v    motor_current_amps    water_tank_level_pct    brush_rpm    travel_speed_cm_sec    distance_traveled_m  cleaning_mode    obstacle_detected    error_code      internal_temp_c    wifi_signal_dbm    gps_latitude    gps_longitude    panels_cleaned_count    water_usage_liters  docking_status
+----------------  ----------  --------------------------  ------------------  -------------------  --------------------  ----------------------  -----------  ---------------------  ---------------------  ---------------  -------------------  ------------  -----------------  -----------------  --------------  ---------------  ----------------------  --------------------  ----------------
+RBT-TLM-294B5327  SP1626      2025-12-15 20:12:50.734380  CBOT--type                        24.74                  1.69                     nan          139                  15.55                 470.46  Return to Dock   False                None                      46.88                -72           34.03          -118.01                     174                  3.44  Docking Failed
+RBT-TLM-BA10E47B  SP2040      2025-04-17 10:22:12.637287  CBOT--lawyer                      22.21                  3.29                      88          127                  14.05                 338.88  Spot Clean       False                None                      41.54                -78           34             -118.01                     187                  5.45  Docked
+RBT-TLM-28F2EF66  SP9865      2025-10-08 01:39:31.059300  CBOT--one                         26.7                   2.93                     nan          123                  18.09                 424.56  Spot Clean       False                None                      32.88                -58           33.95          -117.92                     217                nan     Docking Failed
+...
+
+
+CREATE TABLE "WarrantyClaimFilings" (
+claim_id text NOT NULL,
+work_order_ref text NULL,
+manufacturer_ref text NULL,
+filing_date timestamp without time zone NULL,
+defective_part_serial text NULL,
+claim_status text NULL,
+claim_type text NULL,
+defect_description text NULL,
+requested_amount_usd real NULL,
+approved_amount_usd real NULL,
+rma_tracking_number text NULL,
+replacement_part_sku text NULL,
+manufacturer_response_days integer NULL,
+evidence_photo_url text NULL,
+evidence_log_url text NULL,
+internal_negotiator text NULL,
+denial_reason text NULL,
+appeal_filed boolean NULL,
+settlement_date timestamp without time zone NULL,
+banking_ref_id text NULL,
+    PRIMARY KEY (claim_id),
+    FOREIGN KEY (work_order_ref) REFERENCES work_orders("OrderNum")
+);
+
+First 3 rows:
+claim_id      work_order_ref    manufacturer_ref    filing_date          defective_part_serial    claim_status    claim_type           defect_description                                                                                                                                                                                   requested_amount_usd    approved_amount_usd  rma_tracking_number    replacement_part_sku      manufacturer_response_days  evidence_photo_url           evidence_log_url           internal_negotiator    denial_reason    appeal_filed    settlement_date      banking_ref_id
+------------  ----------------  ------------------  -------------------  -----------------------  --------------  -------------------  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  ----------------------  ---------------------  ---------------------  ----------------------  ----------------------------  ---------------------------  -------------------------  ---------------------  ---------------  --------------  -------------------  ----------------
+CLM-6D43D665  WO-1074           MFR-02              2024-03-26 00:00:00  Gp60ou                   Submitted       Material Defect      Family road occur speech maintain how those card ago training party home one southern end class benefit each bank town training maybe that care set challenge marriage bag almost partner moment.                 1268.81                1007.35  RMA--environmental     SP--like                                         nan  /claims/photos/2875b9da.pdf  /claims/logs/29a98359.pdf  Ivan Maldonado                          False           2026-02-09 00:00:00
+CLM-85A101AD  WO-1023           MFR-01              2023-12-31 00:00:00  LV23yK                   Approved        Labor Reimbursement  Form most customer gas senior officer TV argue card change mind store information one half.                                                                                                                       1397.55                1941.72  RMA--option            SP--win                                           13  /claims/photos/c780990b.pdf  /claims/logs/0dc908cf.pdf  Miguel Blanchard       Act of God       False           2026-02-26 00:00:00
+CLM-EDD5C4E8  WO-1031           MFR-01              2023-03-01 00:00:00  zu63zA                   Under Review    Material Defect      Consumer ball section guess perhaps personal even lot require court stay threat hotel get then stand structure.                                                                                                   2217.16                2231.21                         SP--thousand                                     nan  /claims/photos/5ebe0c6e.pdf  /claims/logs/1d491a87.pdf  Thomas Knight                           False           2026-02-18 00:00:00  DB42Ko
+...
+
+
+CREATE TABLE "BatteryThermalEvents" (
+thermal_event_id text NOT NULL,
+storage_unit_ref text NULL,
+detection_timestamp timestamp without time zone NULL,
+max_cell_temp_c real NULL,
+temp_rise_rate_c_min real NULL,
+affected_module_count integer NULL,
+off_gas_detected boolean NULL,
+fire_suppression_activated boolean NULL,
+cooling_pump_speed_rpm integer NULL,
+ambient_temp_c real NULL,
+load_current_amps real NULL,
+bms_error_code text NULL,
+containment_status text NULL,
+shutdown_duration_hours real NULL,
+technician_notes text NULL,
+voltage_deviation_mv real NULL,
+sensor_id_trigger text NULL,
+estimated_degradation_pct real NULL,
+requires_module_replacement boolean NULL,
+    PRIMARY KEY (thermal_event_id),
+    FOREIGN KEY (storage_unit_ref) REFERENCES "BatteryStorageUnits"(storage_unit_id)
+);
+
+First 3 rows:
+thermal_event_id    storage_unit_ref    detection_timestamp           max_cell_temp_c    temp_rise_rate_c_min    affected_module_count  off_gas_detected    fire_suppression_activated      cooling_pump_speed_rpm    ambient_temp_c    load_current_amps  bms_error_code    containment_status      shutdown_duration_hours  technician_notes      voltage_deviation_mv  sensor_id_trigger      estimated_degradation_pct  requires_module_replacement
+------------------  ------------------  --------------------------  -----------------  ----------------------  -----------------------  ------------------  ----------------------------  ------------------------  ----------------  -------------------  ----------------  --------------------  -------------------------  ------------------  ----------------------  -------------------  ---------------------------  -----------------------------
+BTE-280A6A65        BESS-17159D66       2025-10-30 02:28:24.772524              74.16                   16.35                        2  False               False                                             3739             18.48               113.36  ERR-VOLT-IMB      Contained                                    75                                      155.12  SENS-T--over                                   5  False
+BTE-3524B2BC        BESS-3B4DC9C8       2025-01-18 03:17:55.774355              84.74                    4.79                        1  False               False                                             3174             34.5                 80.1   ERR-TEMP-HI       Spread Locally                                5                                      143.42  SENS-T--own                                   87  False
+BTE-3C52267C        BESS-B2A1F834       2025-06-30 17:08:33.292179              40                       4.05                        2  False               False                                             2609             37.06               176.28  ERR-TEMP-HI       Runaway                                      12                                      137.57  SENS-T--economy                               67  False
+...
+
+
+CREATE TABLE "DroneInspectionFindings" (
+finding_id text NOT NULL,
+flight_log_ref text NULL,
+panel_string_id text NULL,
+defect_type text NULL,
+severity_score integer NULL,
+confidence_score_pct real NULL,
+temperature_delta_c real NULL,
+image_timestamp timestamp without time zone NULL,
+location_gps_lat real NULL,
+location_gps_lon real NULL,
+image_url_rgb text NULL,
+image_url_thermal text NULL,
+estimated_power_loss_watts real NULL,
+human_verified boolean NULL,
+work_order_generated boolean NULL,
+module_manufacturer text NULL,
+row_number integer NULL,
+rejection_reason text NULL,
+    PRIMARY KEY (finding_id),
+    FOREIGN KEY (flight_log_ref) REFERENCES "DroneFlightLogs"(flight_log_id)
+);
+
+First 3 rows:
+finding_id      flight_log_ref    panel_string_id    defect_type      severity_score    confidence_score_pct    temperature_delta_c  image_timestamp               location_gps_lat    location_gps_lon  image_url_rgb          image_url_thermal       estimated_power_loss_watts  human_verified    work_order_generated    module_manufacturer      row_number  rejection_reason
+--------------  ----------------  -----------------  -------------  ----------------  ----------------------  ---------------------  --------------------------  ------------------  ------------------  ---------------------  --------------------  ----------------------------  ----------------  ----------------------  ---------------------  ------------  ------------------
+DFIND-C5C6116D  FLT-611052DC      STR--store         Glass Crack                   9                   94.24                   8.38  2025-09-06 13:25:48.921433                  34                -118  /img/rgb/a27d23cd.pdf  /img/ir/54f7011d.pdf                        171.27  False             False                   Trina                            28
+DFIND-B93CBEFF  FLT-D24A0CCF      STR--line          Hotspot                       5                   88.91                  12.28  2025-05-30 11:16:14.846805                  34                -118  /img/rgb/5dc6082a.pdf  /img/ir/51492247.pdf                        118.71  True              False                   Jinko                             6
+DFIND-A264C93F  FLT-C2EA844F      STR--hard          Hotspot                      10                   94.08                  12.65  2025-08-10 14:21:17.085792                  34                -118  /img/rgb/a7014cb9.pdf  /img/ir/f348ce18.pdf                         58.91  False             False                   Longi                            47
+...
+
+
+CREATE TABLE "GridEventSettlements" (
+settlement_id text NOT NULL,
+event_ref text NULL,
+settlement_date timestamp without time zone NULL,
+iso_code text NULL,
+curtailment_volume_mwh real NULL,
+compensated_rate_usd_mwh real NULL,
+penalty_amount_usd real NULL,
+total_settlement_usd real NULL,
+market_product_type text NULL,
+dispute_status text NULL,
+invoice_reference text NULL,
+performance_score real NULL,
+baseline_calculation_method text NULL,
+payment_due_date timestamp without time zone NULL,
+currency_code text NULL,
+shadow_price_usd real NULL,
+analyst_comments text NULL,
+is_final_settlement boolean NULL,
+    PRIMARY KEY (settlement_id),
+    FOREIGN KEY (event_ref) REFERENCES "GridInterconnectionEvents"(event_id)
+);
+
+First 3 rows:
+settlement_id    event_ref     settlement_date      iso_code      curtailment_volume_mwh    compensated_rate_usd_mwh  penalty_amount_usd      total_settlement_usd  market_product_type    dispute_status    invoice_reference      performance_score  baseline_calculation_method    payment_due_date     currency_code      shadow_price_usd  analyst_comments                                                                                  is_final_settlement
+---------------  ------------  -------------------  ----------  ------------------------  --------------------------  --------------------  ----------------------  ---------------------  ----------------  -------------------  -------------------  -----------------------------  -------------------  ---------------  ------------------  ------------------------------------------------------------------------------------------------  ---------------------
+STL-84AB1A45     GIE-3E509F98  2025-12-18 00:00:00  CAISO                          32.61                      nan                                          1643.99  Day-Ahead Market       Accepted          ISO-INV--realize                    0.98  Metered                        2026-01-20 00:00:00  USD                           17.46  Hand political sister enter whatever read find low chair chair.                                   False
+STL-25A26DC4     GIE-4F394181  2025-12-12 00:00:00  ERCOT                          66.98                       37.82                                       1432.13  Day-Ahead Market       Accepted          ISO-INV--soldier                    0.99  Available Power                2026-01-31 00:00:00  USD                          -22.81                                                                                                    False
+STL-AE6F6668     GIE-D34EE362  2025-12-16 00:00:00  PJM                            19.35                       30.54                                       1647.01  Real-Time Dispatch     Accepted          ISO-INV--through                    1     Available Power                2026-01-21 00:00:00  USD                          -30.14  Place thank summer over window kid radio number who know turn wide Congress third woman mention.  True
+...
+
+
+CREATE TABLE "ForecastAccuracyMetrics" (
+metric_id text NOT NULL,
+forecast_ref text NULL,
+actual_generation_mwh real NULL,
+absolute_error_mwh real NULL,
+percentage_error_pct real NULL,
+bias_mwh real NULL,
+squared_error real NULL,
+evaluation_timestamp timestamp without time zone NULL,
+weather_deviation_flag boolean NULL,
+actual_irradiance_ghi real NULL,
+actual_temp_c real NULL,
+curtailment_impact_mwh real NULL,
+outage_impact_mwh real NULL,
+adjusted_forecast_mwh real NULL,
+accuracy_tier text NULL,
+financial_penalty_applied boolean NULL,
+penalty_cost_usd real NULL,
+algorithm_notes text NULL,
+    PRIMARY KEY (metric_id),
+    FOREIGN KEY (forecast_ref) REFERENCES "EnergyGenerationForecasts"(forecast_id)
+);
+
+First 3 rows:
+metric_id      forecast_ref      actual_generation_mwh    absolute_error_mwh    percentage_error_pct    bias_mwh    squared_error  evaluation_timestamp        weather_deviation_flag      actual_irradiance_ghi    actual_temp_c    curtailment_impact_mwh  outage_impact_mwh      adjusted_forecast_mwh  accuracy_tier    financial_penalty_applied    penalty_cost_usd    algorithm_notes
+-------------  --------------  -----------------------  --------------------  ----------------------  ----------  ---------------  --------------------------  ------------------------  -----------------------  ---------------  ------------------------  -------------------  -----------------------  ---------------  ---------------------------  ------------------  ---------------------------------------
+FACC-3BE35886  FCST-1B38EE11                    152.78                  6.41                    9.61       -0.92            24.02  2026-01-06 21:12:52.676967  False                                      212.05            16.25                       3.2                                         97.82  Excellent        False
+FACC-5BE7D976  FCST-4A20883D                    186.6                   5.99                    4.79       -1.16            39.8   2026-01-01 21:12:52.676967  False                                      -59.27            17.76                     nan                                           91.58  Acceptable       False                                            Staff environment present event go who.
+FACC-4EECC953  FCST-D0FC1C64                     59.16                  3.24                    4.68        3.35            14.4   2026-01-07 21:12:52.676967  True                                       552.54            35.26                     nan                                          112.1   Poor             False
+...
+
+
+CREATE TABLE "VegetationTaskMaterials" (
+material_usage_id text NOT NULL,
+veg_log_ref text NULL,
+material_name text NULL,
+quantity_used real NULL,
+unit_of_measure text NULL,
+cost_per_unit_usd real NULL,
+total_cost_usd real NULL,
+batch_number text NULL,
+safety_sds_ref text NULL,
+application_method text NULL,
+supplier_vendor text NULL,
+usage_timestamp timestamp without time zone NULL,
+environmental_impact_rating text NULL,
+waste_generated_kg real NULL,
+applicator_license_id text NULL,
+target_pest_plant text NULL,
+dilution_ratio text NULL,
+inventory_deducted boolean NULL,
+    PRIMARY KEY (material_usage_id),
+    FOREIGN KEY (veg_log_ref) REFERENCES "VegetationManagementLogs"(veg_log_id)
+);
+
+First 3 rows:
+material_usage_id    veg_log_ref    material_name               quantity_used  unit_of_measure      cost_per_unit_usd    total_cost_usd  batch_number    safety_sds_ref    application_method    supplier_vendor    usage_timestamp             environmental_impact_rating      waste_generated_kg  applicator_license_id    target_pest_plant    dilution_ratio    inventory_deducted
+-------------------  -------------  ------------------------  ---------------  -----------------  -------------------  ----------------  --------------  ----------------  --------------------  -----------------  --------------------------  -----------------------------  --------------------  -----------------------  -------------------  ----------------  --------------------
+VMU-AB066841         VEG-8870FC1E   Roundup Pro                         20.85  Gallons                          11.24            257.47  hD89kd          SDS--worker       Install               ChemDirect         2025-08-20 23:27:45.422707  Medium                                         0.32                                                                  True
+VMU-24835627         VEG-DAF2CE83   Replacement Trimmer Line            19.49  Gallons                          10.78            230.77                  SDS--candidate    Backpack              Local Hardware     2025-06-15 02:42:44.971225  High                                           0.55  os95Pv                   General Grass                          True
+VMU-5DA6C769         VEG-B51ACCF1   Roundup Pro                         14.46  Kg                               18.94            406.74  Ei99wl          SDS--I            Install               ChemDirect         2026-01-01 10:10:13.882802  Low                                            0.53                                                1:100             True
+...
+
+
+CREATE TABLE "SafetyCorrectiveActions" (
+capa_id text NOT NULL,
+incident_ref text NULL,
+action_description text NULL,
+action_type text NULL,
+assigned_to_person text NULL,
+due_date timestamp without time zone NULL,
+completion_date timestamp without time zone NULL,
+status text NULL,
+estimated_cost_usd real NULL,
+priority_level text NULL,
+verification_method text NULL,
+verification_date timestamp without time zone NULL,
+verifier_name text NULL,
+resources_required text NULL,
+comments text NULL,
+approver_ref text NULL,
+effectiveness_rating integer NULL,
+recurring_check_required boolean NULL,
+    PRIMARY KEY (capa_id),
+    FOREIGN KEY (incident_ref) REFERENCES "SafetyIncidentReports"(incident_id)
+);
+
+First 3 rows:
+capa_id        incident_ref    action_description                                                                                                                                                                   action_type      assigned_to_person    due_date             completion_date      status      estimated_cost_usd  priority_level    verification_method    verification_date    verifier_name    resources_required                                         comments                                                                                                                 approver_ref      effectiveness_rating  recurring_check_required
+-------------  --------------  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  ---------------  --------------------  -------------------  -------------------  --------  --------------------  ----------------  ---------------------  -------------------  ---------------  ---------------------------------------------------------  -----------------------------------------------------------------------------------------------------------------------  --------------  ----------------------  --------------------------
+CAPA-EBD81D8A  SAF-C6ADC2E0    Hold thing case job series close world expect side artist animal attention top appear someone measure.                                                                               Policy Revision  Michael Estrada       2026-01-31 00:00:00  NaT                  Verified                477.6   Low               Quiz                   NaT                  Joseph Peters                                                               South least debate accept election hand court dream most.                                                                T-103                                3  False
+CAPA-CA9B3B6F  SAF-910521C3    Product science night seem simply realize power challenge report now mother there two case happen travel.                                                                            Training         Amber Jimenez         2026-02-04 00:00:00  2026-01-03 00:00:00  Open                   1123.85  Low               Quiz                   2026-01-09 00:00:00  Michael Wilson   Admit left within best across catch safe month statement.  Court board ago forget somebody drug yard break treat care bring until range face attention perform than describe high.  T-101                                2  False
+CAPA-170FB59C  SAF-6CDA0101    Heavy lose myself image development month organization college sure sing admit reason use turn party yes hair reality himself establish bit guy discussion wall audience political.  PPE Update       Melissa Sutton        2026-02-07 00:00:00  NaT                  Closed                  949.16  Medium            Quiz                   2026-01-18 00:00:00                   Shoulder PM result effort explain sit.                                                                                                                                              T-103                              nan  True
+...
+
+
+CREATE TABLE "ShipmentTrackingUpdates" (
+tracking_update_id text NOT NULL,
+shipment_ref text NULL,
+update_timestamp timestamp without time zone NULL,
+location_city text NULL,
+location_country text NULL,
+status_code text NULL,
+status_description text NULL,
+carrier_message text NULL,
+gps_lat real NULL,
+gps_lon real NULL,
+signed_by text NULL,
+estimated_delivery_update timestamp without time zone NULL,
+temperature_c real NULL,
+shock_g_force real NULL,
+transport_mode text NULL,
+vessel_flight_number text NULL,
+hub_facility_code text NULL,
+delay_reason text NULL,
+    PRIMARY KEY (tracking_update_id),
+    FOREIGN KEY (shipment_ref) REFERENCES "SupplyChainShipments"(shipment_id)
+);
+
+First 3 rows:
+tracking_update_id    shipment_ref    update_timestamp            location_city    location_country    status_code    status_description    carrier_message                                   gps_lat    gps_lon  signed_by    estimated_delivery_update      temperature_c  shock_g_force    transport_mode    vessel_flight_number    hub_facility_code    delay_reason
+--------------------  --------------  --------------------------  ---------------  ------------------  -------------  --------------------  ----------------------------------------------  ---------  ---------  -----------  ---------------------------  ---------------  ---------------  ----------------  ----------------------  -------------------  --------------
+TRK-98D437DE          SHP-44796484    2025-10-31 19:31:26.147786  Shanghai         US                  DP             Delay                 Manage popular nearly relationship serve fear.      12.86    -118.66               2026-01-10 00:00:00                    24.47                   Rail                                      HUB--tough
+TRK-0572A269          SHP-BD7E925F    2025-12-07 02:31:06.450415  Shanghai         US                  DL             Delivered             Foot skin partner toward maybe.                     27.18     nan                  2026-01-17 00:00:00                    24.84                   Ocean             aa15Nq                  HUB--fund            Customs
+TRK-968A005D          SHP-D0138EA3    2025-07-17 04:29:19.115319  Memphis          DE                  PU             Delivered             Test call statement rock.                          nan        nan                  2026-01-09 00:00:00                   nan                      Air               rP50tu                  HUB--top
+...
+
+
+CREATE TABLE "TicketResolutionSteps" (
+step_id text NOT NULL,
+ticket_ref text NULL,
+step_sequence integer NULL,
+action_taken_by text NULL,
+action_timestamp timestamp without time zone NULL,
+action_type text NULL,
+message_content text NULL,
+is_public boolean NULL,
+time_spent_minutes integer NULL,
+attachment_url text NULL,
+client_read_receipt boolean NULL,
+system_generated boolean NULL,
+sentiment_score real NULL,
+previous_status text NULL,
+new_status text NULL,
+response_channel text NULL,
+escalation_flag boolean NULL,
+tags text NULL,
+    PRIMARY KEY (step_id),
+    FOREIGN KEY (ticket_ref) REFERENCES "ClientSupportTickets"(ticket_id)
+);
+
+First 3 rows:
+step_id       ticket_ref      step_sequence  action_taken_by    action_timestamp            action_type    message_content                                                                                                                                                                                                                                                                   is_public      time_spent_minutes  attachment_url    client_read_receipt    system_generated      sentiment_score  previous_status    new_status    response_channel    escalation_flag    tags
+------------  ------------  ---------------  -----------------  --------------------------  -------------  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  -----------  --------------------  ----------------  ---------------------  ------------------  -----------------  -----------------  ------------  ------------------  -----------------  ------
+STP-6C823227  TKT-1CE51A39                6  Andrea Rice        2025-06-15 04:47:37.455983  Phone Call     Surface phone quality first culture million administration base half speech cost time bring difference near medical choose behind and Republican soon very nation safe subject its article follow partner fall keep near need character bring no or dinner go group media crime.  False                          10                                           False                           -0.09                     Waiting       Portal              False
+STP-10E1F8FB  TKT-9F0A5D9E                8  Benjamin Anderson  2025-08-03 07:35:04.123554  Email Reply    Figure own would possible clearly stage floor international law in it site popular four dinner us teach site turn inside interest fact push less opportunity more relate window be law focus that probably range behind.                                                          True                            9  81ed3147.pdf                             True                            -0.13  New                              Phone               False
+STP-7CE247FA  TKT-3F842EC2                3  Phillip Allen      2025-10-29 16:45:21.326722  Phone Call     Rise finish hour draw yard behind expert value task eat Republican person speech group nice general hour line better true receive significant full section better teach any present event heart resource expert while range.                                                      True                           19                                           False                           -0.03  In Progress                      Email               False
+...
+
+
+CREATE TABLE "RobotPathObstacles" (
+obstacle_id text NOT NULL,
+telemetry_ref text NULL,
+detection_timestamp timestamp without time zone NULL,
+obstacle_type text NULL,
+size_estimate_cm real NULL,
+distance_from_robot_cm integer NULL,
+action_taken text NULL,
+image_snapshot_url text NULL,
+gps_lat real NULL,
+gps_lon real NULL,
+confidence_score real NULL,
+cleared_automatically boolean NULL,
+operator_intervention_req boolean NULL,
+panel_row_id text NULL,
+sensor_source text NULL,
+false_positive boolean NULL,
+resolution_time_sec integer NULL,
+notes text NULL,
+    PRIMARY KEY (obstacle_id),
+    FOREIGN KEY (telemetry_ref) REFERENCES "CleaningRobotTelemetry"(telemetry_id)
+);
+
+First 3 rows:
+obstacle_id    telemetry_ref     detection_timestamp         obstacle_type      size_estimate_cm    distance_from_robot_cm  action_taken    image_snapshot_url       gps_lat    gps_lon    confidence_score  cleared_automatically    operator_intervention_req    panel_row_id    sensor_source    false_positive      resolution_time_sec  notes
+-------------  ----------------  --------------------------  ---------------  ------------------  ------------------------  --------------  ---------------------  ---------  ---------  ------------------  -----------------------  ---------------------------  --------------  ---------------  ----------------  ---------------------  ---------------------------------------------------------
+ROBS-C9FE5496  RBT-TLM-BC003C97  2025-07-22 06:49:51.223125  Unknown                       13.87                        47  Alert Operator  /img/bot/574302d8.pdf         34       -118                0.95  False                    False                        ROW--send       Ultrasonic       False                                90  Base short game somebody loss popular in visit feel walk.
+ROBS-D90B9DCF  RBT-TLM-7CE950B5  2025-01-28 21:56:25.597486  Branch                        10.51                        38  Alert Operator  /img/bot/285304b9.pdf         34       -118                0.97  False                    True                         ROW--no         Lidar            False                                64
+ROBS-1BA521F7  RBT-TLM-F00D4077  2025-07-28 17:39:05.795511  Rock                           6.53                        55  Alert Operator  /img/bot/b90251a3.pdf         34       -118                0.95  False                    True                         ROW--four       Lidar            False                                95
+...
+
+
+CREATE TABLE "ClaimAppealDocuments" (
+doc_id text NOT NULL,
+claim_ref text NULL,
+document_name text NULL,
+document_type text NULL,
+upload_date timestamp without time zone NULL,
+uploaded_by text NULL,
+file_size_mb real NULL,
+storage_path_url text NULL,
+is_confidential boolean NULL,
+version_number integer NULL,
+manufacturer_acknowledged boolean NULL,
+acknowledgment_date timestamp without time zone NULL,
+ocr_text_extract text NULL,
+related_email_id text NULL,
+checksum_hash text NULL,
+language_code text NULL,
+page_count integer NULL,
+status text NULL,
+    PRIMARY KEY (doc_id),
+    FOREIGN KEY (claim_ref) REFERENCES "WarrantyClaimFilings"(claim_id)
+);
+
+First 3 rows:
+doc_id        claim_ref     document_name    document_type     upload_date                 uploaded_by      file_size_mb  storage_path_url          is_confidential      version_number  manufacturer_acknowledged    acknowledgment_date    ocr_text_extract                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               related_email_id    checksum_hash    language_code      page_count  status
+------------  ------------  ---------------  ----------------  --------------------------  -------------  --------------  ------------------------  -----------------  ----------------  ---------------------------  ---------------------  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------  ------------------  ---------------  ---------------  ------------  --------
+DOC-A6EA9696  CLM-DB4E46B5  -Mrs             Technical Report  2025-09-27 09:37:09.159083  Connor Ramsey            2.96  /docs/legal/55428319.pdf  False                             5  False                        2026-01-06 00:00:00                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   MSG--three          -finally         en-US                       6  Archived
+DOC-072AA92F  CLM-EDD5C4E8  -difficult       Legal Letter      2025-06-10 18:39:11.713053  Tara Greene              3.27  /docs/legal/957c0fb2.pdf  True                              1  True                         2026-01-06 00:00:00    May radio book officer drug success six thus ever allow strong pull miss above cut administration performance middle fire beautiful heavy water forget at star majority air rule window rate raise enjoy far boy force myself something majority turn partner painting wonder fish create benefit tonight growth hard charge name my ready economy investment mother discuss defense throw TV ability opportunity win determine half itself worker mention various bed wait dark its rich us difference gas suffer property him meeting serious result economy again you not religious some few plan mean appear until administration north herself manager morning total rise interview father class this center radio discuss participant this clearly magazine space fill help child fire seven partner too safe fund play focus still middle already including court seat long east rich maybe some various benefit policy arm hand stay.  MSG--hard           -poor            en-US                       6  Archived
+DOC-7FADA697  CLM-8CC8A0B9  -though          Invoice           2025-08-05 17:35:51.423352  Linda Watson             2.2   /docs/legal/974e0ff8.pdf  False                             4  False                        2026-01-12 00:00:00    Drive interview understand laugh book close which pay become event reality indeed will section building yet degree theory west item eat person detail manager any final share ready family money everybody return town exist save business ask common laugh every sit degree laugh physical job now officer writer first food instead color local clearly federal despite water garden author weight present class read some follow early mind large real situation finally around pass month role who campaign different mention deal someone decision address society student home letter bag music positive social watch second position long social teach sell kind executive time particular environmental recognize smile week tree they direction bad decade stop stage offer protect morning blue body hour policy kind.                                                                                                               MSG--foreign        -our             en-US                       6  Final
+...
