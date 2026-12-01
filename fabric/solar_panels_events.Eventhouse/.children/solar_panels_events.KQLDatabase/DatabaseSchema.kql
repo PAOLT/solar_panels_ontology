@@ -2,3 +2,38 @@
 // Use management commands in this script to configure your database items, such as tables, functions, materialized views, and more.
 
 
+.create-merge table bronze_alert (snapalrt:string, alrtstate:string, alrtcnt:string, maintprio:string, replprio:string) with (folder = "bronze") 
+.create-or-alter table bronze_alert ingestion csv mapping 'bronze_alert_mapping'
+```
+[{"Properties":{"Ordinal":"0"},"column":"snapalrt","datatype":""},{"Properties":{"Ordinal":"1"},"column":"alrtstate","datatype":""},{"Properties":{"Ordinal":"2"},"column":"alrtcnt","datatype":""},{"Properties":{"Ordinal":"3"},"column":"maintprio","datatype":""},{"Properties":{"Ordinal":"4"},"column":"replprio","datatype":""}]
+```
+.create-merge table bronze_electrical_performance (snaplink:string, elec_perf_snapshot:dynamic) with (folder = "bronze") 
+.create-or-alter table bronze_electrical_performance ingestion csv mapping 'bronze_electrical_performance_mapping'
+```
+[{"Properties":{"Ordinal":"0"},"column":"snaplink","datatype":""},{"Properties":{"Ordinal":"1"},"column":"elec_perf_snapshot","datatype":""}]
+```
+.create-merge table bronze_operational_metrics (snapops:string, mtbfh:real, mttrh:real, maintcost:real, cleancost:real, replcost:real, revloss:string, optpot:string) with (folder = "bronze") 
+.create-or-alter table bronze_operational_metrics ingestion csv mapping 'bronze_operational_metrics_mapping'
+```
+[{"Properties":{"Ordinal":"0"},"column":"snapops","datatype":""},{"Properties":{"Ordinal":"1"},"column":"mtbfh","datatype":""},{"Properties":{"Ordinal":"2"},"column":"mttrh","datatype":""},{"Properties":{"Ordinal":"3"},"column":"maintcost","datatype":""},{"Properties":{"Ordinal":"4"},"column":"cleancost","datatype":""},{"Properties":{"Ordinal":"5"},"column":"replcost","datatype":""},{"Properties":{"Ordinal":"6"},"column":"revloss","datatype":""},{"Properties":{"Ordinal":"7"},"column":"optpot","datatype":""}]
+```
+.create-merge table bronze_mechanical_condition (snapmk:string, mech_health_snapshot:dynamic) with (folder = "bronze") 
+.create-or-alter table bronze_mechanical_condition ingestion csv mapping 'bronze_mechanical_condition_mapping'
+```
+[{"Properties":{"Ordinal":"0"},"column":"snapmk","datatype":""},{"Properties":{"Ordinal":"1"},"column":"mech_health_snapshot","datatype":""}]
+```
+.create-merge table bronze_environmental_conditions (snapref:string, env_snapshot:dynamic) with (folder = "bronze") 
+.create-or-alter table bronze_environmental_conditions ingestion csv mapping 'bronze_environmental_conditions_mapping'
+```
+[{"Properties":{"Ordinal":"0"},"column":"snapref","datatype":""},{"Properties":{"Ordinal":"1"},"column":"env_snapshot","datatype":""}]
+```
+.create-merge table bronze_plant_record (snapkey:string, sitetie:string, snapts:datetime) with (folder = "bronze") 
+.create-or-alter table bronze_plant_record ingestion csv mapping 'bronze_plant_record_mapping'
+```
+[{"Properties":{"Ordinal":"0"},"column":"snapkey","datatype":""},{"Properties":{"Ordinal":"1"},"column":"sitetie","datatype":""},{"Properties":{"Ordinal":"2"},"column":"snapts","datatype":""}]
+```
+.create-merge table silver_alert (snapkey:string, sitetie:string, snapts:datetime, alrtstate:string, alrtcnt:string, maintprio:string, replprio:string) with (folder = "silver") 
+.create-merge table silver_electrical_performance (snapkey:string, sitetie:string, snapts:datetime, grid:dynamic, power:dynamic, inverter:dynamic, iv_curve:dynamic, efficiency:dynamic, energy_yield:dynamic) with (folder = "silver") 
+.create-merge table silver_operational_metrics (snapkey:string, sitetie:string, snapts:datetime, mtbfh:real, mttrh:real, maintcost:real, cleancost:real, replcost:real, revloss:string, optpot:string) with (folder = "silver") 
+.create-merge table silver_mechanical_condition (snapkey:string, sitetie:string, snapts:datetime, tracker:dynamic, module_surface:dynamic, mount_cleaning:dynamic, electrical_integrity:dynamic) with (folder = "silver") 
+.create-merge table silver_environmental_conditions (snapkey:string, sitetie:string, snapts:datetime, irradiance:dynamic, atmospheric:dynamic, temperatures:dynamic, wind_rain_snow:dynamic) with (folder = "silver") 

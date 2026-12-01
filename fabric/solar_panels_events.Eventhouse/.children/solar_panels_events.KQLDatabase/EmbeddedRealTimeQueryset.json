@@ -1,0 +1,28 @@
+{
+  "queryset": {
+    "version": "1.0.0",
+    "dataSources": [
+      {
+        "id": "7c72472b-3585-4116-afbf-dd04d55b0931",
+        "clusterUri": "https://trd-cp6hz5fmrqv0c9d3da.z7.kusto.fabric.microsoft.com",
+        "type": "Fabric",
+        "databaseItemId": "d6df7d95-d87e-4e3e-ae7a-e3acce7ffd7c"
+      }
+    ],
+    "tabs": [
+      {
+        "id": "1465ffd4-cbd0-46c0-8844-b6b2f8e531f3",
+        "content": ".create-merge table bronze_alert (\n    snapalrt: string,\n    alrtstate: string,\n    alrtcnt: string,\n    maintprio: string,\n    replprio: string\n)\n\n.create-merge table bronze_electrical_performance (\n    snaplink: string,\n    elec_perf_snapshot: dynamic\n)\n\n.create-merge table bronze_operational_metrics (\n    snapops: string,\n    mtbfh: real,\n    mttrh: real,\n    maintcost: real,\n    cleancost: real,\n    replcost: real,\n    revloss: string,\n    optpot: string\n)\n\n.create-merge table bronze_mechanical_condition (\n    snapmk: string,\n    mech_health_snapshot: dynamic\n)\n\n.create-merge table bronze_environmental_conditions (\n    snapref: string,\n    env_snapshot: dynamic\n)\n\n.create-merge table bronze_plant_record (\n    snapkey: string,\n    sitetie: string,\n    snapts: datetime\n)",
+        "title": "Create bronze",
+        "dataSourceId": "7c72472b-3585-4116-afbf-dd04d55b0931"
+      },
+      {
+        "id": "11754d75-99c1-48fc-88ba-8f0b615a9a43",
+        "content": ".set silver_alert <|\nbronze_alert\n| join kind=inner (\n    bronze_plant_record\n    | project snapkey, sitetie, snapts\n) on $left.snapalrt == $right.snapkey\n| project\n    snapkey,\n    sitetie,\n    snapts,\n    alrtstate,\n    alrtcnt,\n    maintprio,\n    replprio\n\n\n.set silver_electrical_performance <|\nbronze_electrical_performance\n| join kind=inner (\n    bronze_plant_record\n    | project snapkey, sitetie, snapts\n) on $left.snaplink == $right.snapkey\n| project\n    snapkey,\n    sitetie,\n    snapts,\n    grid = elec_perf_snapshot.grid,\n    power = elec_perf_snapshot.power,\n    inverter = elec_perf_snapshot.inverter,\n    iv_curve = elec_perf_snapshot.iv_curve,\n    efficiency = elec_perf_snapshot.efficiency,\n    energy_yield = elec_perf_snapshot.energy_yield\n\n\n.set silver_operational_metrics <|\nbronze_operational_metrics\n| join kind=inner (\n    bronze_plant_record\n    | project snapkey, sitetie, snapts\n) on $left.snapops == $right.snapkey\n| project\n    snapkey,\n    sitetie,\n    snapts,\n    mtbfh,\n    mttrh,\n    maintcost,\n    cleancost,\n    replcost,\n    revloss,\n    optpot\n\n\n.set silver_mechanical_condition <|\nbronze_mechanical_condition\n| join kind=inner (\n    bronze_plant_record\n    | project snapkey, sitetie, snapts\n) on $left.snapmk == $right.snapkey\n| project\n    snapkey,\n    sitetie,\n    snapts,\n    tracker = mech_health_snapshot.tracker,\n    module_surface = mech_health_snapshot.module_surface,\n    mount_cleaning = mech_health_snapshot.mount_cleaning,\n    electrical_integrity = mech_health_snapshot.electrical_integrity\n\n\n.set silver_environmental_conditions <|\nbronze_environmental_conditions\n| join kind=inner (\n    bronze_plant_record\n    | project snapkey, sitetie, snapts\n) on $left.snapref == $right.snapkey\n| project\n    snapkey,\n    sitetie,\n    snapts,\n    irradiance = env_snapshot.irradiance,\n    atmospheric = env_snapshot.atmospheric,\n    temperatures = env_snapshot.temperatures,\n    wind_rain_snow = env_snapshot.wind_rain_snow\n",
+        "title": "Create silver",
+        "dataSourceId": "7c72472b-3585-4116-afbf-dd04d55b0931"
+      }
+    ],
+    "querysetType": "Embedded"
+  }
+}
