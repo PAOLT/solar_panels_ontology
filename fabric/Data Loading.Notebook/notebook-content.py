@@ -88,7 +88,7 @@ for t in table_names:
     print(f"{csv_path} --> {t}...", end='')
 
     try:    
-        df = spark.read.format("csv").option("header", "true").schema(table_schemas[t]).load(csv_path)
+        df = spark.read.format("csv").option("header", "true").option("quote", '"').option("escape", '"').schema(table_schemas[t]).load(csv_path)
         df.write.format("delta").mode("overwrite").saveAsTable(t)
         if do_size_check:
             _df = spark.read.table(t)
