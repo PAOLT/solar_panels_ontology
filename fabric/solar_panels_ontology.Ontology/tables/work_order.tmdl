@@ -73,19 +73,15 @@ table work_order
 			schemaName: dbo
 			expressionSource: DatabaseQuery
 
+		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+
 		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
 
 		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
 
 		annotation ONT_ItemKind = Lakehouse
 
-		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
-
 		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
 
-		annotation ONT_SqlEndpoint = yjvisctaakaudk3fwmoorna3na-6ovvmusdpcoediskzzj5oc72my.datawarehouse.fabric.microsoft.com
-
-		annotation ONT_SqlDatabase = solar_panels_data
-
-		annotation ONT_PinnedAtUtc = 2026-12-01T15:29:01Z
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
 

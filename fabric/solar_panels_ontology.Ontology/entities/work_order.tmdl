@@ -158,6 +158,14 @@ entity work_order
 
 		synonym 'fix summary'
 
+	/// JSONB column. Provides a breakdown of the costs associated with a work order, including estimated, labor, and parts costs.
+	/// 
+	/// JSON fields (verbatim from the source column descriptions):
+	/// {
+	/// "estimated_cost": "REAL. The estimated total cost for the work order. Example: $300.00.",
+	/// "LABOR_COST": "REAL. The actual cost of labor for the completed work. Example: $150.00.",
+	/// "parts_cost": "REAL. The actual cost of parts used for the completed work. Example: $125.00."
+	/// }
 	property costing
 		dataType: string
 		lineageTag: ee3f68a0-5cf8-426b-a352-1c8df0b77be3

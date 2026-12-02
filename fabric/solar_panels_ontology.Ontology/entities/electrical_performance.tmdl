@@ -43,6 +43,15 @@ entity electrical_performance
 		synonym 'reading time'
 
 	/// Grid measurements captured for the snapshot.
+	/// 
+	/// JSON fields (verbatim from the source column descriptions):
+	/// {
+	/// "grid_voltage_v": "REAL. Grid voltage measurement. NULL means the encoder does not report status or data are missing. Example: 226.9.",
+	/// "grid_frequency_hz": "REAL. Grid frequency measurement. Example: 49.73.",
+	/// "power_quality_idx": "REAL. Power quality index. Example: 0.467.",
+	/// "harmonic_distortion_pct": "REAL. Harmonic distortion percentage. Example: 4.01.",
+	/// "reactive_power_var": "REAL. Reactive power measurement. NULL means the encoder does not report status or data are missing. Example: 33.0."
+	/// }
 	property grid_metrics_snapshot
 		dataType: variant
 		lineageTag: 0e1bf8b1-251b-4cd6-ae12-99eadccad2cd
@@ -55,6 +64,12 @@ entity electrical_performance
 		synonym 'grid telemetry'
 
 	/// Power measurements captured for the snapshot.
+	/// 
+	/// JSON fields (verbatim from the source column descriptions):
+	/// {
+	/// "power_now_w": "REAL. Current power output in watts. NULL means the encoder does not report status or data are missing. Example: 554.51.",
+	/// "power_loss_w": "REAL. Power loss since installation. NULL means the encoder does not report status or data are missing. Example: 95.49."
+	/// }
 	property power_metrics_snapshot
 		dataType: variant
 		lineageTag: e5bfb424-d483-4087-8854-4e1490ac445e
@@ -67,6 +82,13 @@ entity electrical_performance
 		synonym 'power telemetry'
 
 	/// Inverter measurements captured for the snapshot.
+	/// 
+	/// JSON fields (verbatim from the source column descriptions):
+	/// {
+	/// "inverter_eff_pct": "REAL. Inverter efficiency percentage. Example: 98.43.",
+	/// "power_factor": "REAL. Inverter power factor. NULL means the encoder does not report status or data are missing. Example: 0.979.",
+	/// "inverter_temp_c": "REAL. Inverter operating temperature. Example: 49.1."
+	/// }
 	property inverter_metrics_snapshot
 		dataType: variant
 		lineageTag: b91890db-6548-48b4-94a6-df7db06d5ab4
@@ -79,6 +101,22 @@ entity electrical_performance
 		synonym 'inverter telemetry'
 
 	/// IV-curve measurements captured for the snapshot.
+	/// 
+	/// JSON fields (verbatim from the source column descriptions):
+	/// {
+	/// "isc_initial_a": "REAL. Initial short-circuit current. Example: 9.09.",
+	/// "isc_now_a": "REAL. Current short-circuit current. Example: 8.51.",
+	/// "voc_initial_v": "REAL. Initial open-circuit voltage. NULL means the encoder does not report status or data are missing. Example: 49.74.",
+	/// "voc_now_v": "REAL. Current open-circuit voltage. Example: 43.32.",
+	/// "imp_initial_a": "REAL. Initial current at maximum power. Example: 9.17.",
+	/// "imp_now_a": "REAL. Current at maximum power. NULL means the encoder does not report status or data are missing. Example: 7.21.",
+	/// "vmp_initial_v": "REAL. Initial voltage at maximum power. Example: 38.48.",
+	/// "vmp_now_v": "REAL. Current voltage at maximum power. Example: 36.98.",
+	/// "fill_factor_initial": "REAL. Initial fill factor. Example: 0.773.",
+	/// "fill_factor_now": "REAL. Current fill factor. Example: 0.71.",
+	/// "series_res_ohm": "TEXT. Series resistance in ohms. Example: 0.174.",
+	/// "shunt_res_ohm": "REAL. Shunt resistance in ohms. Example: 437.3."
+	/// }
 	property iv_curve_snapshot
 		dataType: variant
 		lineageTag: 87da2a60-1873-4ed1-ad76-6575e4206a99
@@ -91,6 +129,15 @@ entity electrical_performance
 		synonym 'iv telemetry'
 
 	/// Efficiency measurements captured for the snapshot.
+	/// 
+	/// JSON fields (verbatim from the source column descriptions):
+	/// {
+	/// "instant_eff_pct": "REAL. Current operational efficiency percentage. Example: 18.54.",
+	/// "eff_loss_pct": "REAL. Efficiency loss since installation. Example: 2.32.",
+	/// "cumulative_deg_pct": "REAL. Cumulative degradation percentage. Example: 14.69.",
+	/// "soil_loss_pct": "REAL. Power loss due to soiling. Example: 13.41.",
+	/// "spectral_mismatch": "TEXT. Specification mismatch factor. Example: 1.005."
+	/// }
 	property efficiency_metrics_snapshot
 		dataType: variant
 		lineageTag: 82642954-9909-4496-bba1-bb0aad18ed32
@@ -103,6 +150,15 @@ entity electrical_performance
 		synonym 'efficiency telemetry'
 
 	/// Energy-yield KPIs captured for the snapshot.
+	/// 
+	/// JSON fields (verbatim from the source column descriptions):
+	/// {
+	/// "energy_yield_kwh": "REAL. Energy yield in watt-hours. Example: 15.64.",
+	/// "performance_ratio": "REAL. Performance ratio. NULL means the encoder does not report status or data are missing. Example: 0.846.",
+	/// "specific_yield_kwh_kw": "REAL. Specific yield in kWh/kWp. Example: 5.18.",
+	/// "capacity_factor_pct": "REAL. Capacity factor percentage. Example: 27.47.",
+	/// "availability_pct": "REAL. System availability percentage. Example: 97.73."
+	/// }
 	property energy_yield_metrics_snapshot
 		dataType: variant
 		lineageTag: 397504be-e82a-4138-9936-6522b6ac5ca8

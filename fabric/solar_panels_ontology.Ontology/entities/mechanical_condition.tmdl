@@ -43,6 +43,12 @@ entity mechanical_condition
 		synonym 'reading time'
 
 	/// Tracker status and angle captured for the snapshot.
+	/// 
+	/// JSON fields (verbatim from the source column descriptions):
+	/// {
+	/// "tracker_state": "TEXT. Tracking system operational status. Possible values: Error, Maintenance, Normal.",
+	/// "tracker_angle_deg": "REAL. Tracking system deviation angle. Example: 20.5."
+	/// }
 	property tracker_health_snapshot
 		dataType: variant
 		lineageTag: 102fe792-f8c5-4ff4-80f5-3fcf6bb7006b
@@ -55,6 +61,20 @@ entity mechanical_condition
 		synonym 'tracker telemetry'
 
 	/// Module surface condition captured for the snapshot.
+	/// 
+	/// JSON fields (verbatim from the source column descriptions):
+	/// {
+	/// "backsheet_condition": "TEXT. Backsheet material condition assessment. Possible values: Fair, Good, Poor.",
+	/// "glass_condition": "TEXT. Front glass condition assessment. Possible values: Clear, Damaged, Dusty.",
+	/// "encapsulant_yellowing": "TEXT. Encapsulant yellowing status. NULL means the encoder does not report status or data are missing. Possible values: Mild, Severe.",
+	/// "delamination_status": "TEXT. Delamination status. NULL means the encoder does not report status or data are missing. Possible values: Major, Minor.",
+	/// "busbar_corrosion": "TEXT. Busbar corrosion status. NULL means the encoder does not report status or data are missing. Possible values: Severe, Visible.",
+	/// "hotspot_count": "BIGINT. Number of detected hot spots. NULL means the encoder does not report status or data are missing. Example: 1.0.",
+	/// "microcrack_count": "BIGINT. Count of microcracks detected. Example: 7.0.",
+	/// "snail_trail_severity": "TEXT. Snail trail severity. NULL means the encoder does not report status or data are missing. Possible values: Heavy, Light.",
+	/// "pid_severity": "TEXT. Potential induced degradation severity. NULL means the encoder does not report status or data are missing. Possible values: High, Low.",
+	/// "lid_status": "TEXT. Light-induced degradation status. Possible values: Ongoing, Stabilized, Unknown."
+	/// }
 	property module_surface_health_snapshot
 		dataType: variant
 		lineageTag: 60b1d7a5-07b3-4e2b-b560-536f7d86db8e
@@ -67,6 +87,13 @@ entity mechanical_condition
 		synonym 'module surface telemetry'
 
 	/// Mount cleaning history and structure status captured for the snapshot.
+	/// 
+	/// JSON fields (verbatim from the source column descriptions):
+	/// {
+	/// "mount_structure_status": "TEXT. Mounting structure condition. Possible values: Check Required, Stable, Unstable.",
+	/// "cleaning_cycle_days": "BIGINT. Number of cleaning cycles performed. Example: 38.",
+	/// "last_clean_date": "DATE. Date of last cleaning. Example: 45671."
+	/// }
 	property mount_cleaning_snapshot
 		dataType: variant
 		lineageTag: a2aa05c7-3fbe-4623-99c6-6f7bc50075d9
@@ -79,6 +106,15 @@ entity mechanical_condition
 		synonym 'cleaning telemetry'
 
 	/// Electrical integrity status captured for the snapshot.
+	/// 
+	/// JSON fields (verbatim from the source column descriptions):
+	/// {
+	/// "bypass_diode_status": "TEXT. Bypass diode functionality status. Possible values: Failed, Normal, Partial.",
+	/// "junction_box_condition": "TEXT. Junction box condition assessment. Possible values: Fair, Good, Poor.",
+	/// "cable_condition": "TEXT. Cable condition assessment. NULL means the encoder does not report status or data are missing. Possible values: Fair, Good, Poor.",
+	/// "connector_condition": "TEXT. Connector condition assessment. Possible values: Fair, Good, Poor.",
+	/// "grounding_status": "TEXT. Grounding system status. Possible values: Check Required, Failed, Normal."
+	/// }
 	property electrical_integrity_snapshot
 		dataType: variant
 		lineageTag: 794107f7-2592-4704-b9a3-95b3fc8821ff

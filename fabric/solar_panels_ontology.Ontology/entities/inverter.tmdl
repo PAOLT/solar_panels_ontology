@@ -173,6 +173,14 @@ entity inverter
 		synonym 'acquisition cost'
 
 	/// The precise geographic coordinates of the installed inverter.
+	/// 
+	/// JSONB column. Stores the precise geographic coordinates (latitude and longitude) of an installed inverter.
+	/// 
+	/// JSON fields (verbatim from the source column descriptions):
+	/// {
+	/// "latitude": "REAL. The GPS latitude of the inverter. Example: 34.0522.",
+	/// "LONGITUDE": "REAL. The GPS longitude of the inverter. Example: -118.2437."
+	/// }
 	property geolocation
 		dataType: string
 		lineageTag: f389c9ea-d9c3-4911-beb3-1feb59ded541
