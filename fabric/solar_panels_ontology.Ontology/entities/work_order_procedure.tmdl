@@ -1,0 +1,46 @@
+/// The execution of a maintenance procedure within a work order, including execution status and execution-specific notes.
+entity work_order_procedure
+	lineageTag: 7ff77263-d56c-54e4-bbad-1cb65cd78efe
+	backingTable: work_order_procedure
+	keyProperty: work_order_procedure_key
+
+	/// TEXT. PK & FK -> work_orders.OrderNum. The work order. Example: WO-1002.
+	property work_order_id
+		dataType: string
+		lineageTag: 7081d149-ad71-5a23-bd89-58a6bb09b29b
+
+		backingConfiguration
+			valueColumn: work_order_procedure.WorkOrderLink
+
+	/// TEXT. PK & FK -> maintenance_procedures.ProcedureCode. The procedure used. Example: PROC-02.
+	property procedure_id
+		dataType: string
+		lineageTag: fffd0512-fd02-54d6-aec5-13e6a7078272
+
+		backingConfiguration
+			valueColumn: work_order_procedure.ProcedureLink
+
+	/// TEXT. The status of the execution of this specific procedure. Possible values: Closed, Completed, Failed, In Progress, Open, Skipped.
+	property execution_status
+		dataType: string
+		lineageTag: 65014ea9-820c-5384-bb32-6229e6ce8dda
+
+		backingConfiguration
+			valueColumn: work_order_procedure.executionStatus
+
+	/// TEXT. Notes specific to the execution of this procedure within the work order. Example: Completed with no issues noted..
+	property execution_notes
+		dataType: string
+		lineageTag: b09967f6-64c1-502e-a0cb-b2ebbda09b48
+
+		backingConfiguration
+			valueColumn: work_order_procedure.NOTES
+
+	/// Deterministic, unique entity key encoding the original composite primary key as a JSON array of strings in this order: WorkOrderLink, ProcedureLink. Maintain this key when inserting or updating source records.
+	property work_order_procedure_key
+		dataType: string
+		lineageTag: 26cc6dc8-c8c4-578d-bea6-fdded27b94f7
+
+		backingConfiguration
+			valueColumn: work_order_procedure.ontology_entity_key
+

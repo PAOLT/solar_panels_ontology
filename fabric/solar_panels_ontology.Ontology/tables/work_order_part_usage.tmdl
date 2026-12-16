@@ -1,0 +1,45 @@
+table work_order_part_usage
+	lineageTag: 7042857b-f860-553c-a7ee-e6e741e391ef
+
+	column WorkOrderRef
+		dataType: string
+		lineageTag: 90548edd-e5c4-533d-98de-e6ad70ed9c31
+		sourceColumn: WorkOrderRef
+
+	column PartRef
+		dataType: string
+		lineageTag: df7bd2eb-3a05-57ef-800d-89ea00a41823
+		sourceColumn: PartRef
+
+	column quantity_used
+		dataType: string
+		lineageTag: 57d05e1b-9bef-5c21-b804-134195005c32
+		sourceColumn: quantity_used
+
+	column COST_AT_TIME
+		dataType: string
+		lineageTag: 27bc3ec7-a372-5383-9716-a145fd836717
+		sourceColumn: COST_AT_TIME
+
+	column ontology_entity_key
+		dataType: string
+		lineageTag: 75cf7839-b52e-5071-a059-6215b3976634
+		sourceColumn: ontology_entity_key
+
+	partition work_order_part_usage = entity
+		mode: directLake
+		source
+			entityName: work_order_parts_usage
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

@@ -1,0 +1,142 @@
+/// A reported safety incident at a solar plant, with reporting technician, occurrence time, severity and type, people involved, narrative, immediate actions, medical and regulatory reporting flags, lost time, damage, investigation, cause, and closure.
+entity safety_incident_report
+	lineageTag: 524e9cd3-00d4-50c8-8ad1-c7a0ba1d6ba1
+	backingTable: safety_incident_report
+	keyProperty: safety_incident_id
+
+	/// TEXT. Unique identifier for the safety incident.
+	property safety_incident_id
+		dataType: string
+		lineageTag: e4d0f513-f7d3-51b0-b648-598cd76cc8a5
+
+		backingConfiguration
+			valueColumn: safety_incident_report.incident_id
+
+	/// TEXT. FK Reference to plants.sitekey. Unique values: SP9227, SP6740, SP7738.
+	property plant_id
+		dataType: string
+		lineageTag: 7fc6a5d2-1384-5a06-b651-4ebbc5389317
+
+		backingConfiguration
+			valueColumn: safety_incident_report.site_ref
+
+	/// TEXT. Technician who reported the incident.
+	property reporter_technician_id
+		dataType: string
+		lineageTag: 8770973f-83c4-5453-8e12-ff1f65ae47af
+
+		backingConfiguration
+			valueColumn: safety_incident_report.reporter_ref
+
+	/// TEXT. Classification of severity. Unique values: Near Miss, Minor First Aid, Lost Time Injury, Fatality, Property Damage Only.
+	property severity_level
+		dataType: string
+		lineageTag: 81f3173b-cfc8-58a9-8d87-5471cb9553d1
+
+		backingConfiguration
+			valueColumn: safety_incident_report.severity_level
+
+	/// TEXT. Nature of the incident. Unique values: Electrical Shock, Fall from Height, Heat Stress, Vehicle Collision, Wildlife Encounter, Tool Injury.
+	property incident_type
+		dataType: string
+		lineageTag: 7ffb6b12-968e-54bc-9b31-340821fb1ae1
+
+		backingConfiguration
+			valueColumn: safety_incident_report.incident_type
+
+	/// INTEGER. Number of people directly involved. Example: 50.
+	property involved_person_count
+		dataType: int64
+		lineageTag: 1843f930-9934-53ca-909f-a0155f09b58f
+
+		backingConfiguration
+			valueColumn: safety_incident_report.involved_person_count
+
+	/// TEXT. Detailed description of what happened.
+	property incident_description
+		dataType: string
+		lineageTag: 16bae205-db22-58c9-9735-792874f70975
+
+		backingConfiguration
+			valueColumn: safety_incident_report.description_narrative
+
+	/// TEXT. Steps taken immediately after the incident.
+	property immediate_action_taken
+		dataType: string
+		lineageTag: 82e19ca2-f278-5dd3-9f43-06e551f5ee6f
+
+		backingConfiguration
+			valueColumn: safety_incident_report.immediate_action_taken
+
+	/// BOOLEAN. Did the incident require professional medical aid?. Possible values: True, False.
+	property medical_attention_required
+		dataType: boolean
+		lineageTag: 5cb5702c-275c-50d6-8ad1-35d5e6dc1b65
+
+		backingConfiguration
+			valueColumn: safety_incident_report.medical_attention_required
+
+	/// BOOLEAN. Does this meet regulatory reporting thresholds?. Possible values: True, False.
+	property is_osha_reportable
+		dataType: boolean
+		lineageTag: 077483f3-6860-5231-8d70-88d8bc2cc397
+
+		backingConfiguration
+			valueColumn: safety_incident_report.osha_reportable
+
+	/// REAL. Work hours lost due to the incident. Example: 4.
+	property lost_time_hours
+		dataType: double
+		lineageTag: 45388b80-1fa5-5fd3-a748-a937b51927ea
+
+		backingConfiguration
+			valueColumn: safety_incident_report.lost_time_hours
+
+	/// TEXT. ID of any equipment broken (e.g., Inverter Serial). **NULL means No equipment damaged.**
+	property damaged_equipment_id
+		dataType: string
+		lineageTag: b2583853-2d6c-5646-a752-6faf16a25b19
+
+		backingConfiguration
+			valueColumn: safety_incident_report.equipment_damaged_id
+
+	/// REAL. Financial cost of equipment damage. **NULL means No financial damage.** Example: 1000.
+	property estimated_damage_cost_usd
+		dataType: double
+		lineageTag: 84857622-ef46-505a-bc0b-935ab96fe000
+
+		backingConfiguration
+			valueColumn: safety_incident_report.estimated_damage_cost_usd
+
+	/// TEXT. Role weather played in the incident. Unique values: None, Rain/Slippery, High Heat, Wind Gusts.
+	property weather_contribution_factor
+		dataType: string
+		lineageTag: 54b45944-5103-5d04-89aa-b1ac51527b08
+
+		backingConfiguration
+			valueColumn: safety_incident_report.weather_contribution_factor
+
+	/// TEXT. Link to recorded witness statements. **NULL means No witnesses.**
+	property witness_statement_url
+		dataType: string
+		lineageTag: b22d751b-2d61-598f-9b1a-7a000248b904
+
+		backingConfiguration
+			valueColumn: safety_incident_report.witness_statement_url
+
+	/// TEXT. Current state of the safety investigation. Unique values: Open, Under Review, Closed, CAPA Assigned.
+	property investigation_status
+		dataType: string
+		lineageTag: eea31e49-69d8-56d0-a14c-aa85d8738e0f
+
+		backingConfiguration
+			valueColumn: safety_incident_report.investigation_status
+
+	/// TEXT. Final determination of cause. **NULL means Investigation ongoing.** Unique values: Human Error, Equipment Failure, Procedure Deficiency, Unpreventable External Factor.
+	property root_cause_category
+		dataType: string
+		lineageTag: c8143792-4889-561b-a281-793357f40995
+
+		backingConfiguration
+			valueColumn: safety_incident_report.root_cause_category
+

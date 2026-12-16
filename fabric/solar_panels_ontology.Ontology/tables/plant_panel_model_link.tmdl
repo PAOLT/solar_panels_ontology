@@ -1,0 +1,30 @@
+table plant_panel_model_link
+	lineageTag: 0e30fb8d-b3cc-5e28-b528-49b470dd15a7
+
+	column sitelink
+		dataType: string
+		lineageTag: 79f180fa-47f9-5587-a513-49e1b6bbb0e7
+		sourceColumn: sitelink
+
+	column modlink
+		dataType: string
+		lineageTag: 149eaa91-42ee-55a7-b6d4-8de0b0737995
+		sourceColumn: modlink
+
+	partition plant_panel_model_link = entity
+		mode: directLake
+		source
+			entityName: plant_panel_model
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

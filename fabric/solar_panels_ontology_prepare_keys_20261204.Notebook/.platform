@@ -1,0 +1,12 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "Notebook",
+    "displayName": "solar_panels_ontology_prepare_keys_20261204",
+    "description": "Prepare approved deterministic ontology keys; verify original data unchanged; export schemas."
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "ff5ed8ef-be26-b1dd-4617-c41d016b3bd2"
+  }
+}

@@ -54,3 +54,139 @@ relationship plant_has_alert_join
 	fromColumn: plant.sitekey
 	toColumn: alert.sitetie
 
+relationship work_order_update_has_author_join
+	fromColumn: work_order_update.AuthorRef
+	toColumn: technician.TechNum
+
+relationship work_order_update_for_order_join
+	fromColumn: work_order_update.ReferenceOrder
+	toColumn: work_order.OrderNum
+
+relationship work_order_procedure_uses_procedure_join
+	fromColumn: work_order_procedure.ProcedureLink
+	toColumn: maintenance_procedure.ProcedureCode
+
+relationship work_order_procedure_for_order_join
+	fromColumn: work_order_procedure.WorkOrderLink
+	toColumn: work_order.OrderNum
+
+relationship maintenance_procedure_has_approver_join
+	fromColumn: maintenance_procedure.Approver_Ref
+	toColumn: technician.TechNum
+
+relationship maintenance_procedure_has_author_join
+	fromColumn: maintenance_procedure.Author_Ref
+	toColumn: technician.TechNum
+
+relationship claim_appeal_document_for_claim_join
+	fromColumn: claim_appeal_document.claim_ref
+	toColumn: warranty_claim_filing.claim_id
+
+relationship warranty_claim_for_work_order_join
+	fromColumn: warranty_claim_filing.work_order_ref
+	toColumn: work_order.OrderNum
+
+relationship work_order_part_usage_uses_part_join
+	fromColumn: work_order_part_usage.PartRef
+	toColumn: spare_part.PartSKU
+
+relationship work_order_part_usage_for_order_join
+	fromColumn: work_order_part_usage.WorkOrderRef
+	toColumn: work_order.OrderNum
+
+relationship spare_part_has_manufacturer_join
+	fromColumn: spare_part.Manufacturer_Code
+	toColumn: asset_manufacturer.MfrCode
+
+relationship inverter_model_has_manufacturer_join
+	fromColumn: inverter_model.VendorCode
+	toColumn: asset_manufacturer.MfrCode
+
+relationship shipment_from_manufacturer_join
+	fromColumn: supply_chain_shipment.manufacturer_ref
+	toColumn: asset_manufacturer.MfrCode
+
+relationship shipment_tracking_update_for_shipment_join
+	fromColumn: shipment_tracking_update.shipment_ref
+	toColumn: supply_chain_shipment.shipment_id
+
+relationship site_inventory_at_plant_join
+	fromColumn: site_inventory.LocationTag
+	toColumn: plant.sitekey
+
+relationship site_inventory_stocks_part_join
+	fromColumn: site_inventory.StockItemSKU
+	toColumn: spare_part.PartSKU
+
+relationship technician_certification_for_technician_join
+	fromColumn: technician_certification.TechnicianRef
+	toColumn: technician.TechNum
+
+relationship technician_certification_has_certificate_join
+	fromColumn: technician_certification.CertificationRef
+	toColumn: certification.CertCode
+
+relationship training_session_for_certification_join
+	fromColumn: training_session.Ties_To_Cert
+	toColumn: certification.CertCode
+
+relationship session_attendance_for_technician_join
+	fromColumn: session_attendance.AttendeeNum
+	toColumn: technician.TechNum
+
+relationship session_attendance_for_training_join
+	fromColumn: session_attendance.CourseRef
+	toColumn: training_session.SessionTag
+
+relationship safety_incident_has_reporter_join
+	fromColumn: safety_incident_report.reporter_ref
+	toColumn: technician.TechNum
+
+relationship safety_action_for_incident_join
+	fromColumn: safety_corrective_action.incident_ref
+	toColumn: safety_incident_report.incident_id
+
+relationship work_order_has_assigned_technician_join
+	fromColumn: work_order.AssignedTechnician
+	toColumn: technician.TechNum
+
+relationship work_order_has_creator_join
+	fromColumn: work_order.Creator
+	toColumn: technician.TechNum
+
+relationship work_order_triggered_by_alert_join
+	fromColumn: work_order.TriggeringAlert
+	toColumn: alert.snapkey
+
+relationship battery_unit_has_manufacturer_join
+	fromColumn: battery_storage_unit.manufacturer_ref
+	toColumn: asset_manufacturer.MfrCode
+
+relationship drone_flight_has_pilot_join
+	fromColumn: drone_flight_log.pilot_ref
+	toColumn: technician.TechNum
+
+relationship safety_incident_at_plant_join
+	fromColumn: safety_incident_report.site_ref
+	toColumn: plant.sitekey
+
+relationship shipment_to_destination_plant_join
+	fromColumn: supply_chain_shipment.destination_plant_ref
+	toColumn: plant.sitekey
+
+relationship warranty_claim_to_manufacturer_join
+	fromColumn: warranty_claim_filing.manufacturer_ref
+	toColumn: asset_manufacturer.MfrCode
+
+relationship safety_action_has_approver_join
+	fromColumn: safety_corrective_action.approver_ref
+	toColumn: technician.TechNum
+
+relationship plant_panel_membership_site_join
+	fromColumn: plant_panel_model_link.sitelink
+	toColumn: plant.sitekey
+
+relationship plant_panel_membership_model_join
+	fromColumn: plant_panel_model_link.modlink
+	toColumn: panel_model.modkey
+

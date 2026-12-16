@@ -1,0 +1,65 @@
+table asset_manufacturer
+	lineageTag: 76003211-43ac-5e57-ade2-d734583b1a8c
+
+	column MfrCode
+		dataType: string
+		lineageTag: cbd3fb32-ca65-5bff-9dba-3e38ac6e8ce1
+		sourceColumn: MfrCode
+
+	column mfr_name
+		dataType: string
+		lineageTag: 13350493-3d37-56b9-beeb-554068bd464a
+		sourceColumn: mfr_name
+
+	column LEGAL_NAME
+		dataType: string
+		lineageTag: 4a2ac4d9-4d7b-5ec0-ab4a-c4d0b584822a
+		sourceColumn: LEGAL_NAME
+
+	column website_url
+		dataType: string
+		lineageTag: a7b87d49-bbe7-51aa-b77e-eb540a866437
+		sourceColumn: website_url
+
+	column COUNTRY
+		dataType: string
+		lineageTag: 0beb73e5-dede-530c-9096-5c57a9aca2bb
+		sourceColumn: COUNTRY
+
+	column HQ_Address
+		dataType: string
+		lineageTag: 4a339502-d111-5143-b47d-21f608975f15
+		sourceColumn: HQ_Address
+
+	column yearFounded
+		dataType: int64
+		lineageTag: b352740e-f0fd-57a7-9426-18f17515f96e
+		sourceColumn: yearFounded
+
+	column StockSymbol
+		dataType: string
+		lineageTag: db15a220-1cdd-5f91-ad5d-1295df92d044
+		sourceColumn: StockSymbol
+
+	column contact_points
+		dataType: string
+		lineageTag: aa528284-4e7d-52a9-aa39-efc4ba42dba3
+		sourceColumn: contact_points
+
+	partition asset_manufacturer = entity
+		mode: directLake
+		source
+			entityName: asset_manufacturers
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

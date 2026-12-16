@@ -1,0 +1,85 @@
+table certification
+	lineageTag: 1d07301f-ffcd-5eaf-9319-6a322c38e42d
+
+	column CertCode
+		dataType: string
+		lineageTag: 1f8d60e3-1335-5284-a333-425c473c689b
+		sourceColumn: CertCode
+
+	column certification_name
+		dataType: string
+		lineageTag: 57b74a1b-f703-5403-bcd5-c563a3345b8d
+		sourceColumn: certification_name
+
+	column CERT_IDENTIFIER
+		dataType: string
+		lineageTag: 590776da-85d5-512d-8821-1aa0246b12d6
+		sourceColumn: CERT_IDENTIFIER
+
+	column IssuingBody
+		dataType: string
+		lineageTag: 50cf32ef-d542-5bc1-9ae9-9c496cc37ef7
+		sourceColumn: IssuingBody
+
+	column issuer_website
+		dataType: string
+		lineageTag: 465fee14-1983-5196-aca9-b0502130f5c0
+		sourceColumn: issuer_website
+
+	column CERT_LEVEL
+		dataType: string
+		lineageTag: afe003b4-62a3-5bb7-af0b-84e16fc5bbc7
+		sourceColumn: CERT_LEVEL
+
+	column category
+		dataType: string
+		lineageTag: aa0d5838-b066-50af-81d4-b8343a1f8049
+		sourceColumn: category
+
+	column DESCRIPTION
+		dataType: string
+		lineageTag: 9a8c7dfb-ead4-5964-bf9c-457043fd354b
+		sourceColumn: DESCRIPTION
+
+	column validity_months
+		dataType: string
+		lineageTag: 228d6eff-b5f7-5888-8dee-ac42e5515d90
+		sourceColumn: validity_months
+
+	column isRenewable
+		dataType: boolean
+		lineageTag: 14860197-6a55-55c9-b246-3adea77e7904
+		sourceColumn: isRenewable
+
+	column RENEWAL_COST
+		dataType: string
+		lineageTag: 90c699cd-0bb7-55ee-b0ba-5ccabd0505e2
+		sourceColumn: RENEWAL_COST
+
+	column required_training_hours
+		dataType: string
+		lineageTag: 9c236137-a4c2-5dbc-9232-f26fc0d1abe4
+		sourceColumn: required_training_hours
+
+	column Requires_Cert_Code
+		dataType: string
+		lineageTag: 7973876a-ff8a-5fe8-9482-952c5e882a9d
+		sourceColumn: Requires_Cert_Code
+
+	partition certification = entity
+		mode: directLake
+		source
+			entityName: certifications
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

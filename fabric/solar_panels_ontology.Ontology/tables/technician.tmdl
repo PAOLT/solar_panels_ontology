@@ -1,0 +1,85 @@
+table technician
+	lineageTag: dab60d8d-5a43-5191-b539-d62f5709219d
+
+	column TechNum
+		dataType: string
+		lineageTag: 2ea84df9-c1e8-532b-8265-436a16d63ae7
+		sourceColumn: TechNum
+
+	column employee_number
+		dataType: string
+		lineageTag: 1b163939-95ea-53a0-ad05-5f0ee918595f
+		sourceColumn: employee_number
+
+	column FullName
+		dataType: string
+		lineageTag: 7435b589-c2b6-528f-8c43-f51e6a240288
+		sourceColumn: FullName
+
+	column JOB_TITLE
+		dataType: string
+		lineageTag: faf1911b-76d2-5ecf-b4b1-cb079e1684e3
+		sourceColumn: JOB_TITLE
+
+	column team
+		dataType: string
+		lineageTag: a5994541-9017-5be4-aed9-b79dc27fdc9f
+		sourceColumn: team
+
+	column Reports_To_Tech
+		dataType: string
+		lineageTag: 9d161014-04d0-5afd-b6fb-594d2417a681
+		sourceColumn: Reports_To_Tech
+
+	column hire_date
+		dataType: dateTime
+		lineageTag: 333cf26e-4804-5030-9dbb-956eaae7f180
+		sourceColumn: hire_date
+
+	column TERMINATION_DATE
+		dataType: dateTime
+		lineageTag: 35612ec8-0be2-5ab0-b29b-21ee773d0c77
+		sourceColumn: TERMINATION_DATE
+
+	column employmentStatus
+		dataType: string
+		lineageTag: 10177e11-934b-5c2b-93e8-6cbd99d364e1
+		sourceColumn: employmentStatus
+
+	column SPECIALTY
+		dataType: string
+		lineageTag: d4e1d1c3-6a2d-5d9e-ba25-0bd49ffd8e95
+		sourceColumn: SPECIALTY
+
+	column contact_phone
+		dataType: string
+		lineageTag: a4769e7e-37f9-5412-b17a-7987cb7cf183
+		sourceColumn: contact_phone
+
+	column EMAIL
+		dataType: string
+		lineageTag: fd81ad2e-4d51-570f-88c8-16969a35f0f6
+		sourceColumn: EMAIL
+
+	column emergency_contact_info
+		dataType: string
+		lineageTag: a197f6f3-e63e-517a-84a5-840784c4165a
+		sourceColumn: emergency_contact_info
+
+	partition technician = entity
+		mode: directLake
+		source
+			entityName: technicians
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

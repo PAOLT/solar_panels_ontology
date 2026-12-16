@@ -1,0 +1,50 @@
+table work_order_update
+	lineageTag: d8eecda4-1931-5547-b2ba-8356b4784b78
+
+	column UpdateIndex
+		dataType: int64
+		lineageTag: d3c0ba2f-270f-5070-8dd4-66a9e8786c14
+		sourceColumn: UpdateIndex
+
+	column ReferenceOrder
+		dataType: string
+		lineageTag: 8b95c2d3-89b1-5a34-9081-f7ab3c67f625
+		sourceColumn: ReferenceOrder
+
+	column AuthorRef
+		dataType: string
+		lineageTag: 7693b6c9-b306-5f67-b007-8d420bd05b21
+		sourceColumn: AuthorRef
+
+	column COMMENT
+		dataType: string
+		lineageTag: a2762454-b7d4-5585-a98c-86aeccee4279
+		sourceColumn: COMMENT
+
+	column previousStatus
+		dataType: string
+		lineageTag: 3b35ae96-d457-5138-9ca3-1ef30ff79fbc
+		sourceColumn: previousStatus
+
+	column NEW_STATUS
+		dataType: string
+		lineageTag: 83940302-3d6e-5ae7-a438-0d7f71a90d4f
+		sourceColumn: NEW_STATUS
+
+	partition work_order_update = entity
+		mode: directLake
+		source
+			entityName: work_order_updates
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

@@ -1,0 +1,80 @@
+table spare_part
+	lineageTag: 2902f0c3-4d4c-54e6-b71f-a01a7053bafd
+
+	column PartSKU
+		dataType: string
+		lineageTag: e65c70c1-d560-58a6-aab6-726461af5069
+		sourceColumn: PartSKU
+
+	column Manufacturer_Code
+		dataType: string
+		lineageTag: 9eddabe0-201d-59ae-883f-5dec6a395172
+		sourceColumn: Manufacturer_Code
+
+	column part_name
+		dataType: string
+		lineageTag: 593c2752-2eaa-58fa-90b9-e4c97a2637af
+		sourceColumn: part_name
+
+	column DESCRIPTION
+		dataType: string
+		lineageTag: 2b0e3248-52fe-568e-9cc8-8d71781a098e
+		sourceColumn: DESCRIPTION
+
+	column category
+		dataType: string
+		lineageTag: 9cf0c9b8-7102-5e01-bc6d-ee1637a2d834
+		sourceColumn: category
+
+	column UNIT_COST
+		dataType: string
+		lineageTag: c914f461-cfed-5929-bc0e-83576c479cb3
+		sourceColumn: UNIT_COST
+
+	column shelf_life_months
+		dataType: string
+		lineageTag: f9988718-c0ac-55b2-afcc-01e3f120b209
+		sourceColumn: shelf_life_months
+
+	column storage_bin
+		dataType: string
+		lineageTag: 06c48119-04fe-528e-9720-511f3033fe28
+		sourceColumn: storage_bin
+
+	column LEAD_TIME_DAYS
+		dataType: string
+		lineageTag: 6f34af9b-54ef-5c96-9a25-0c9c7f8249c0
+		sourceColumn: LEAD_TIME_DAYS
+
+	column min_order_qty
+		dataType: string
+		lineageTag: e1a3e7b1-fdd3-5b49-86af-c7d028e2eb7b
+		sourceColumn: min_order_qty
+
+	column is_hazardous
+		dataType: boolean
+		lineageTag: 39d646c0-5dd2-58cb-8494-7fd9343f2ef8
+		sourceColumn: is_hazardous
+
+	column physical_properties
+		dataType: string
+		lineageTag: fbf9c46f-d1a0-554a-8c75-eef05eb1b655
+		sourceColumn: physical_properties
+
+	partition spare_part = entity
+		mode: directLake
+		source
+			entityName: spare_parts
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

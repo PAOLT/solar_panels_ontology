@@ -1,0 +1,105 @@
+table supply_chain_shipment
+	lineageTag: 6798463e-d1e9-5922-b0f2-43de7ba3a8cd
+
+	column shipment_id
+		dataType: string
+		lineageTag: 385faead-2d7a-51c4-b815-7cc4b06e6205
+		sourceColumn: shipment_id
+
+	column manufacturer_ref
+		dataType: string
+		lineageTag: 48ffafe3-003d-5cba-9171-f87db48db62a
+		sourceColumn: manufacturer_ref
+
+	column destination_plant_ref
+		dataType: string
+		lineageTag: c6478558-8c7a-5cfc-8417-47ef01d025e2
+		sourceColumn: destination_plant_ref
+
+	column carrier_name
+		dataType: string
+		lineageTag: 27dee009-b72e-59b5-8f51-89a405e84113
+		sourceColumn: carrier_name
+
+	column tracking_number
+		dataType: string
+		lineageTag: b2f16a58-0d2b-53aa-ad1c-15429566c102
+		sourceColumn: tracking_number
+
+	column shipment_status
+		dataType: string
+		lineageTag: eb6d2613-2f6c-5f7f-92c9-edb333a35569
+		sourceColumn: shipment_status
+
+	column cargo_type
+		dataType: string
+		lineageTag: 0e1134f7-bf44-5947-b74b-d09956dd52c4
+		sourceColumn: cargo_type
+
+	column total_weight_kg
+		dataType: double
+		lineageTag: 046f175b-42d7-531a-857f-cd8dcd12ac43
+		sourceColumn: total_weight_kg
+
+	column pallet_count
+		dataType: int64
+		lineageTag: 3106fde9-8502-58d7-9244-a350a0a45739
+		sourceColumn: pallet_count
+
+	column declared_value_usd
+		dataType: double
+		lineageTag: 5ee5a502-1681-5de2-a111-02aee3a48f12
+		sourceColumn: declared_value_usd
+
+	column customs_clearance_status
+		dataType: string
+		lineageTag: 8ccacd24-08bf-5c02-819b-1755015ce713
+		sourceColumn: customs_clearance_status
+
+	column damaged_on_arrival
+		dataType: boolean
+		lineageTag: e8f6ea7c-1a91-57a5-910a-4d196a850874
+		sourceColumn: damaged_on_arrival
+
+	column insurance_policy_id
+		dataType: string
+		lineageTag: 1055ea55-2d56-553b-805c-401c3de4bce4
+		sourceColumn: insurance_policy_id
+
+	column container_number
+		dataType: string
+		lineageTag: 868f93fb-f209-5d2f-af53-35e5f151eb62
+		sourceColumn: container_number
+
+	column incoterms
+		dataType: string
+		lineageTag: aef347c5-9fc1-54fb-bdaf-1cd58bc219f9
+		sourceColumn: incoterms
+
+	column shipping_cost_usd
+		dataType: double
+		lineageTag: cb55a35e-fa75-5c47-81a7-c120c28e8ea1
+		sourceColumn: shipping_cost_usd
+
+	column receiving_clerk_signature
+		dataType: string
+		lineageTag: 568af592-489b-5715-994e-d7fd696e3b95
+		sourceColumn: receiving_clerk_signature
+
+	partition supply_chain_shipment = entity
+		mode: directLake
+		source
+			entityName: supplychainshipments
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

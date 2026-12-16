@@ -1,0 +1,134 @@
+/// A document supporting a warranty-claim appeal, including file identity, storage location, confidentiality, version, acknowledgment, extracted text, and integrity metadata.
+entity claim_appeal_document
+	lineageTag: 27b5f435-1b8c-5caf-b7ea-832fbb6c7a4b
+	backingTable: claim_appeal_document
+	keyProperty: document_id
+
+	/// TEXT. Unique ID for the document.
+	property document_id
+		dataType: string
+		lineageTag: 8f00a60c-0b23-5ff4-bd28-99097930d520
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.doc_id
+
+	/// TEXT. FK to WarrantyClaimFilings.
+	property warranty_claim_id
+		dataType: string
+		lineageTag: 317f122f-dda0-5f06-850b-6ebe7d5c475c
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.claim_ref
+
+	/// TEXT. File name.
+	property document_name
+		dataType: string
+		lineageTag: 0256cd73-0298-5ff0-a522-aa1390f3f806
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.document_name
+
+	/// TEXT. Category (Invoice, Log, Letter). Unique values: Legal Letter, Technical Report, Invoice, Photo Evidence.
+	property document_type
+		dataType: string
+		lineageTag: 6582a471-1d9b-586f-adbe-3e2b94df8e33
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.document_type
+
+	/// TEXT. User who uploaded.
+	property uploaded_by
+		dataType: string
+		lineageTag: 72a4f4fb-635e-5a1a-8481-0d1ec426259f
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.uploaded_by
+
+	/// REAL. Size in MB. Example: 2.5.
+	property file_size_mb
+		dataType: double
+		lineageTag: 99c52d08-40dd-518f-a12b-eac3cc587713
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.file_size_mb
+
+	/// TEXT. S3/Blob path.
+	property storage_url
+		dataType: string
+		lineageTag: d4074bfa-6d6a-5c3f-a44d-eb40eff00985
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.storage_path_url
+
+	/// BOOLEAN. True if restricted access. Possible values: True, False.
+	property is_confidential
+		dataType: boolean
+		lineageTag: 1ee3171a-89cd-55d6-b375-e7984c0f4109
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.is_confidential
+
+	/// INTEGER. Document version. Example: 50.
+	property version_number
+		dataType: int64
+		lineageTag: 3c0dfb8a-2986-5dd2-975d-369eba61bd08
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.version_number
+
+	/// BOOLEAN. True if they confirmed receipt. Possible values: True, False.
+	property manufacturer_acknowledged
+		dataType: boolean
+		lineageTag: 1ec051cb-a9d9-5700-b8ee-2f23e97165c1
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.manufacturer_acknowledged
+
+	/// TEXT. Extracted text content. **NULL means data unavailable.**
+	property extracted_text
+		dataType: string
+		lineageTag: 6024b495-819f-55ab-bf26-26d88c3be009
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.ocr_text_extract
+
+	/// TEXT. Link to email thread.
+	property related_email_id
+		dataType: string
+		lineageTag: 84df143a-5df6-56fe-a36a-fed50286946e
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.related_email_id
+
+	/// TEXT. SHA-256 hash for integrity.
+	property checksum_sha256
+		dataType: string
+		lineageTag: 1bf9c2bc-199a-5a97-9909-fe0a4698a212
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.checksum_hash
+
+	/// TEXT. Language of doc.
+	property language_code
+		dataType: string
+		lineageTag: 709f78b9-2fad-5b2a-adca-958df6b6cffa
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.language_code
+
+	/// INTEGER. Number of pages. Example: 5.
+	property page_count
+		dataType: int64
+		lineageTag: 07ec8746-914d-567d-85d1-6dbe5aeba9b3
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.page_count
+
+	/// TEXT. Draft, Final, Archived. Unique values: Final, Draft, Archived.
+	property document_status
+		dataType: string
+		lineageTag: 5136fbff-1209-5040-a961-c9b75bb44019
+
+		backingConfiguration
+			valueColumn: claim_appeal_document.status
+

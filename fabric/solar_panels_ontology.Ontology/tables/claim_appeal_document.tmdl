@@ -1,0 +1,100 @@
+table claim_appeal_document
+	lineageTag: 154fcac1-d99a-50cd-8be1-95c71344220f
+
+	column doc_id
+		dataType: string
+		lineageTag: 6c001d6b-943f-5d7c-a3fb-ccc3dfb39eb7
+		sourceColumn: doc_id
+
+	column claim_ref
+		dataType: string
+		lineageTag: 87a3243b-1590-5827-9c9f-d630a45cc9ee
+		sourceColumn: claim_ref
+
+	column document_name
+		dataType: string
+		lineageTag: 250617ee-4aea-5188-9698-841880a82941
+		sourceColumn: document_name
+
+	column document_type
+		dataType: string
+		lineageTag: 804a0f88-e1fb-592e-b2d0-92b8238d6654
+		sourceColumn: document_type
+
+	column uploaded_by
+		dataType: string
+		lineageTag: e117b520-a4f6-5cd5-9d99-738e14e335f4
+		sourceColumn: uploaded_by
+
+	column file_size_mb
+		dataType: double
+		lineageTag: da4d7583-32db-5155-847f-0995504baeca
+		sourceColumn: file_size_mb
+
+	column storage_path_url
+		dataType: string
+		lineageTag: a0786571-cc72-5f97-9eba-d76647f9e3bc
+		sourceColumn: storage_path_url
+
+	column is_confidential
+		dataType: boolean
+		lineageTag: 18224fba-1068-5616-a54e-ca5f9679f01a
+		sourceColumn: is_confidential
+
+	column version_number
+		dataType: int64
+		lineageTag: 77aa542b-f5f2-541b-ad1c-9cc77c24017a
+		sourceColumn: version_number
+
+	column manufacturer_acknowledged
+		dataType: boolean
+		lineageTag: f81e0ddb-4e8e-5b82-9410-be3b0ddd46d0
+		sourceColumn: manufacturer_acknowledged
+
+	column ocr_text_extract
+		dataType: string
+		lineageTag: 62238f39-50d0-5e31-8e49-5f04b2ee45f0
+		sourceColumn: ocr_text_extract
+
+	column related_email_id
+		dataType: string
+		lineageTag: 605b5bbb-6245-5bff-93f4-f629e6bfa872
+		sourceColumn: related_email_id
+
+	column checksum_hash
+		dataType: string
+		lineageTag: 81fd3dcc-af8e-5894-98fa-bfe85ab32280
+		sourceColumn: checksum_hash
+
+	column language_code
+		dataType: string
+		lineageTag: e6cfa223-dd60-59fc-a4ec-256505ccd7b1
+		sourceColumn: language_code
+
+	column page_count
+		dataType: int64
+		lineageTag: 4757171c-6cad-55ae-b0fe-f7d792bd40bb
+		sourceColumn: page_count
+
+	column status
+		dataType: string
+		lineageTag: 4b015381-4625-5897-a2bf-d7057ec6493e
+		sourceColumn: status
+
+	partition claim_appeal_document = entity
+		mode: directLake
+		source
+			entityName: claimappealdocuments
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

@@ -1,0 +1,150 @@
+/// A manufacturer warranty claim arising from a maintenance work order, including the defect, claim status and type, requested and approved amounts, replacement or return details, evidence, appeal, and settlement.
+entity warranty_claim_filing
+	lineageTag: 05ea79b8-c497-5168-9546-3b90e10183da
+	backingTable: warranty_claim_filing
+	keyProperty: warranty_claim_id
+
+	/// TEXT. Unique identifier for the warranty claim.
+	property warranty_claim_id
+		dataType: string
+		lineageTag: 5aa2b456-5e8d-50e8-ad6c-9127998b27c4
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.claim_id
+
+	/// TEXT. The maintenance work order that identified the defect.
+	property work_order_id
+		dataType: string
+		lineageTag: e4d2fa2c-32e2-5384-8e04-def977727aee
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.work_order_ref
+
+	/// TEXT. FK to asset_manufacturers.MfrCode. Unique values: MFR-01, MFR-02.
+	property manufacturer_id
+		dataType: string
+		lineageTag: 8ae95609-92ee-59eb-8587-efa98255a3fc
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.manufacturer_ref
+
+	/// TEXT. Serial number of the failed component.
+	property defective_part_serial
+		dataType: string
+		lineageTag: b86be32a-aabc-5061-952a-09303135d2d3
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.defective_part_serial
+
+	/// TEXT. Current processing state. Unique values: Submitted, Under Review, Approved, Denied, Appealed, Paid.
+	property claim_status
+		dataType: string
+		lineageTag: 8348f089-b451-5824-9f9e-c114541619be
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.claim_status
+
+	/// TEXT. Nature of claim. Unique values: Material Defect, Performance Guarantee, Labor Reimbursement.
+	property claim_type
+		dataType: string
+		lineageTag: 97c96fb4-479b-5a0d-ad66-1b1d01f448cb
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.claim_type
+
+	/// TEXT. Technical description of the failure.
+	property defect_description
+		dataType: string
+		lineageTag: aec1f729-e7b2-5dea-a6b8-7047507b629f
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.defect_description
+
+	/// REAL. Total value claimed. Example: 2000.
+	property requested_amount_usd
+		dataType: double
+		lineageTag: b9ca8f83-2579-5cef-bd71-6e5e8a7f78b3
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.requested_amount_usd
+
+	/// REAL. Amount manufacturer agreed to pay. **NULL means Pending or Denied.** Example: 1800.
+	property approved_amount_usd
+		dataType: double
+		lineageTag: 3496b72f-6929-5793-b8f9-f258df82f787
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.approved_amount_usd
+
+	/// TEXT. Return Merchandise Authorization code. **NULL means Field scrap authorized.**
+	property rma_tracking_number
+		dataType: string
+		lineageTag: 965b45e4-599c-5f5f-8640-edf18d317881
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.rma_tracking_number
+
+	/// TEXT. SKU of part sent as replacement. **NULL means Cash settlement.**
+	property replacement_part_sku
+		dataType: string
+		lineageTag: 1bcf31b1-ce91-59e0-899a-6b647c6547c0
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.replacement_part_sku
+
+	/// INTEGER. Time taken for Mfr to respond. **NULL means No response yet.** Example: 15.
+	property manufacturer_response_days
+		dataType: int64
+		lineageTag: a1a1bc06-59fe-558b-a53e-d5e444267915
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.manufacturer_response_days
+
+	/// TEXT. Link to photos of damage.
+	property evidence_photo_url
+		dataType: string
+		lineageTag: 3b249662-aed1-50bf-ab4a-ba28ee45a0c0
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.evidence_photo_url
+
+	/// TEXT. Link to downloaded device logs.
+	property evidence_log_url
+		dataType: string
+		lineageTag: 79ef92e0-b494-517c-b98c-dba6d638d086
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.evidence_log_url
+
+	/// TEXT. Staff member handling the claim.
+	property internal_negotiator
+		dataType: string
+		lineageTag: 51ee1ee1-58ad-5739-9340-388f127108db
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.internal_negotiator
+
+	/// TEXT. Reason given if claim rejected. **NULL means Approved or Pending.** Unique values: Expired Warranty, Improper Installation, Act of God.
+	property denial_reason
+		dataType: string
+		lineageTag: 493e1f58-5592-5c62-a075-0c7776d619ee
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.denial_reason
+
+	/// BOOLEAN. True if we contested the denial. Possible values: True, False.
+	property appeal_filed
+		dataType: boolean
+		lineageTag: 8fcb5b96-c498-5118-9f69-cb1b99209a71
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.appeal_filed
+
+	/// TEXT. Transaction ID of the wire transfer. **NULL means Part replacement or pending.**
+	property banking_reference_id
+		dataType: string
+		lineageTag: c543f8e6-892d-5c1e-b2e6-3cd2679a48ef
+
+		backingConfiguration
+			valueColumn: warranty_claim_filing.banking_ref_id
+

@@ -1,0 +1,54 @@
+/// A certification held by a technician, including its issue date, expiry date, and verification document reference.
+entity technician_certification
+	lineageTag: 0291ad43-60c0-5459-ae26-9a815fda0373
+	backingTable: technician_certification
+	keyProperty: technician_certification_key
+
+	/// TEXT. PK & FK -> technicians.TechNum. Reference to the technician. Example: T-101.
+	property technician_id
+		dataType: string
+		lineageTag: 03bf9019-68d5-52a3-ac48-5450544f9747
+
+		backingConfiguration
+			valueColumn: technician_certification.TechnicianRef
+
+	/// TEXT. PK & FK -> certifications.CertCode. Reference to the certification. Example: CERT-01.
+	property certification_id
+		dataType: string
+		lineageTag: 86608f5a-f8cf-5670-b17c-edf1a0cd2bab
+
+		backingConfiguration
+			valueColumn: technician_certification.CertificationRef
+
+	/// DATE. The date the certification was issued to the technician. Example: 2019-04-15.
+	property issue_date
+		dataType: dateTime
+		lineageTag: 276213f1-dd34-5f64-83be-684ed532014d
+
+		backingConfiguration
+			valueColumn: technician_certification.issue_date
+
+	/// DATE. The date the certification expires. Example: 2021-04-15.
+	property expiry_date
+		dataType: dateTime
+		lineageTag: 99af717c-1dfb-5d7f-80dd-8f76818f005d
+
+		backingConfiguration
+			valueColumn: technician_certification.EXPIRY
+
+	/// TEXT. A URL or path to a document for verifying the certification. Example: /verify?cert=PVIP-1-T101.
+	property verification_document_url
+		dataType: string
+		lineageTag: 21cf67f2-db04-52b0-bcea-5b8a2907f47d
+
+		backingConfiguration
+			valueColumn: technician_certification.verification_path
+
+	/// Deterministic, unique entity key encoding the original composite primary key as a JSON array of strings in this order: TechnicianRef, CertificationRef. Maintain this key when inserting or updating source records.
+	property technician_certification_key
+		dataType: string
+		lineageTag: 745e4c82-5c14-5d3d-ac87-e05e3de8b83c
+
+		backingConfiguration
+			valueColumn: technician_certification.ontology_entity_key
+

@@ -1,0 +1,95 @@
+table maintenance_procedure
+	lineageTag: b5fe65b5-50e4-5a56-a2d0-6b400a303283
+
+	column ProcedureCode
+		dataType: string
+		lineageTag: 98cdd22d-0024-5036-a849-1630ed99c16f
+		sourceColumn: ProcedureCode
+
+	column procedure_name
+		dataType: string
+		lineageTag: 51399c62-46f8-5ee4-a99d-c33b831835fd
+		sourceColumn: procedure_name
+
+	column proc_version
+		dataType: string
+		lineageTag: 2566bb0b-5401-5d7d-a441-6ab51ac497c2
+		sourceColumn: proc_version
+
+	column CATEGORY
+		dataType: string
+		lineageTag: 6c543196-fcae-5899-bb7a-d6b00d3eecc6
+		sourceColumn: CATEGORY
+
+	column description
+		dataType: string
+		lineageTag: fe678699-3edc-502b-9060-3e0169ed8fa6
+		sourceColumn: description
+
+	column SAFETY_WARNINGS
+		dataType: string
+		lineageTag: b4974488-1a98-53c8-84fb-32556721a1fd
+		sourceColumn: SAFETY_WARNINGS
+
+	column requiredTools
+		dataType: string
+		lineageTag: 0017ac83-28c4-5067-a938-2e2315a59d17
+		sourceColumn: requiredTools
+
+	column ESTIMATED_HOURS
+		dataType: string
+		lineageTag: 0728129b-0df4-567c-972a-3c9a91fe602a
+		sourceColumn: ESTIMATED_HOURS
+
+	column frequency_in_days
+		dataType: string
+		lineageTag: 42c83a43-85b6-5951-b7c7-dfd87df7a9db
+		sourceColumn: frequency_in_days
+
+	column Author_Ref
+		dataType: string
+		lineageTag: 26e6fe66-1642-5459-ab97-dc78d24b80b1
+		sourceColumn: Author_Ref
+
+	column Approver_Ref
+		dataType: string
+		lineageTag: ee0d96e0-cc3e-5af9-9036-3d6d84575ea9
+		sourceColumn: Approver_Ref
+
+	column IS_ACTIVE
+		dataType: boolean
+		lineageTag: edd90b50-88c9-5a4b-8796-ceb44538b6ef
+		sourceColumn: IS_ACTIVE
+
+	column creation_date
+		dataType: dateTime
+		lineageTag: ebc3ac64-3c40-5f00-a7a4-57b3bfdd5d2e
+		sourceColumn: creation_date
+
+	column LAST_REVISION
+		dataType: dateTime
+		lineageTag: 7a3bf004-8256-5866-9fb4-f0fa3effaa6b
+		sourceColumn: LAST_REVISION
+
+	column doc_url
+		dataType: string
+		lineageTag: 0e2c2d0e-e361-53d7-8d8f-29e31efc8a0d
+		sourceColumn: doc_url
+
+	partition maintenance_procedure = entity
+		mode: directLake
+		source
+			entityName: maintenance_procedures
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

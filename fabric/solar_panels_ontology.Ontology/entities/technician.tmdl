@@ -1,0 +1,116 @@
+/// A technician or employee with employee identity, job title, operational team, supervisor reference, employment dates and status, technical specialty, work contact details, and emergency contact information.
+entity technician
+	lineageTag: b7f3a4fc-ac21-559d-9a12-c3b60b808691
+	backingTable: technician
+	keyProperty: technician_id
+
+	/// TEXT. Unique identifier for a technician or employee. Example: T-101.
+	property technician_id
+		dataType: string
+		lineageTag: 0fb98886-3ab4-516b-b93c-a5110568dea3
+
+		backingConfiguration
+			valueColumn: technician.TechNum
+
+	/// TEXT. The official, unique employee number. Example: E10234.
+	property employee_number
+		dataType: string
+		lineageTag: ee38ae50-317c-53ce-a784-83f43b0cf468
+
+		backingConfiguration
+			valueColumn: technician.employee_number
+
+	/// TEXT. The full name of the technician. Example: Alice Williams.
+	property full_name
+		dataType: string
+		lineageTag: cb67ec97-7f83-532e-909d-e79144a75b55
+
+		backingConfiguration
+			valueColumn: technician.FullName
+
+	/// TEXT. The official job title of the employee. Possible values: Junior Engineer, Senior Technician, Team Lead, Technician.
+	property job_title
+		dataType: string
+		lineageTag: 6abfb680-5e4a-5b21-a66f-8e4c7aeeffae
+
+		backingConfiguration
+			valueColumn: technician.JOB_TITLE
+
+	/// TEXT. The operational team the technician belongs to. Possible values: Alpha, Bravo, Charlie.
+	property team_name
+		dataType: string
+		lineageTag: 796849b0-e896-52ff-b1f2-264925d4a610
+
+		backingConfiguration
+			valueColumn: technician.team
+
+	/// TEXT. FK -> technicians.TechNum. The identifier of the technician's direct supervisor. Possible values: T-101, T-102, T-103, T-104, T-105, T-106, T-107, T-108, T-109, T-110.
+	property supervisor_technician_id
+		dataType: string
+		lineageTag: 71e624f2-a15b-57c9-b497-64d8da85dc77
+
+		backingConfiguration
+			valueColumn: technician.Reports_To_Tech
+
+	/// DATE. The date the technician was hired. Example: 2019-03-15.
+	property hire_date
+		dataType: dateTime
+		lineageTag: d6b81181-08ad-572f-84dd-d6cf6fe76932
+
+		backingConfiguration
+			valueColumn: technician.hire_date
+
+	/// DATE. The date the technician's employment was terminated. NULL if active. Possible values: 2021-12-01, 2022-02-28, 2022-05-20, 2023-01-31, 2023-10-15.
+	property termination_date
+		dataType: dateTime
+		lineageTag: 21a8e8d1-3cc6-56ec-9032-851fb4e0bae5
+
+		backingConfiguration
+			valueColumn: technician.TERMINATION_DATE
+
+	/// TEXT. The current employment status of the technician. Possible values: Active, On Leave, Terminated.
+	property employment_status
+		dataType: string
+		lineageTag: f496d2ed-3e84-55d0-865d-15a9e5cdc4ec
+
+		backingConfiguration
+			valueColumn: technician.employmentStatus
+
+	/// TEXT. The primary area of technical expertise for the technician. Possible values: Electrical, General, Inverter, Mechanical, Panel.
+	property technical_specialty
+		dataType: string
+		lineageTag: 74f0b052-4c82-5b63-aad1-1ae91d53de7e
+
+		backingConfiguration
+			valueColumn: technician.SPECIALTY
+
+	/// TEXT. The technician's contact phone number. Example: (555) 111-2222.
+	property contact_phone
+		dataType: string
+		lineageTag: c58aee9a-d7f0-5579-876f-b324ce2e4fbd
+
+		backingConfiguration
+			valueColumn: technician.contact_phone
+
+	/// TEXT. The technician's company email address. Example: awilliams@solar.co.
+	property email_address
+		dataType: string
+		lineageTag: 15cf10bd-e970-519e-9244-5cd2b5b091a7
+
+		backingConfiguration
+			valueColumn: technician.EMAIL
+
+	/// JSONB column. Contains the name and phone number of a technician's emergency contact.
+	/// 
+	/// Fields meaning (complete source content):
+	/// {
+	/// "emergencyContact": "TEXT. The name of the technician's emergency contact. Example: John Williams.",
+	/// "EMERGENCY_PHONE": "TEXT. The phone number for the technician's emergency contact. Example: (555) 111-3333."
+	/// }
+	property emergency_contact_info
+		dataType: string
+		lineageTag: 38eabc64-b700-5471-b92b-9905582fdc92
+
+		backingConfiguration
+			valueColumn: technician.emergency_contact_info
+

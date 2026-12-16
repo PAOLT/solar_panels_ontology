@@ -1,0 +1,55 @@
+table session_attendance
+	lineageTag: ff1d1961-2f40-5c37-bf45-ffaafbb3f295
+
+	column AttendeeNum
+		dataType: string
+		lineageTag: 51dbab27-d7c3-59eb-8c90-e946ce6c3d79
+		sourceColumn: AttendeeNum
+
+	column CourseRef
+		dataType: string
+		lineageTag: a552044e-08d8-5f55-8e3f-1f68b4cfcd8c
+		sourceColumn: CourseRef
+
+	column registration_dt
+		dataType: dateTime
+		lineageTag: 9d19fa79-b127-50b2-86f6-50b1c5a379e8
+		sourceColumn: registration_dt
+
+	column STATUS
+		dataType: string
+		lineageTag: 962ab5c4-35aa-52fa-817f-31baa15903db
+		sourceColumn: STATUS
+
+	column finalScore
+		dataType: double
+		lineageTag: bcf3c565-d44a-5ded-953e-262e362eb81d
+		sourceColumn: finalScore
+
+	column RATING
+		dataType: string
+		lineageTag: 7623cec5-6988-5ee6-a82b-bff6b36a9a49
+		sourceColumn: RATING
+
+	column ontology_entity_key
+		dataType: string
+		lineageTag: 2547e6b6-783f-5b94-bcf3-f6f68832db63
+		sourceColumn: ontology_entity_key
+
+	partition session_attendance = entity
+		mode: directLake
+		source
+			entityName: session_attendance
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

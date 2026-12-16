@@ -1,0 +1,142 @@
+/// A shipment from an asset manufacturer to a destination plant, including booking and arrival dates, carrier tracking, cargo, customs, damage, insurance, delivery terms, and transport cost.
+entity supply_chain_shipment
+	lineageTag: 91ed6daa-184a-58db-b1c2-a6a1ee8da170
+	backingTable: supply_chain_shipment
+	keyProperty: shipment_id
+
+	/// TEXT. Unique tracking ID for the shipment.
+	property shipment_id
+		dataType: string
+		lineageTag: e398e9b1-32d0-5e97-832f-2e06719f7cf9
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.shipment_id
+
+	/// TEXT. Sender/Manufacturer of the goods.
+	property manufacturer_id
+		dataType: string
+		lineageTag: e6c668ba-b4d0-5a59-a4f0-ee829537e254
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.manufacturer_ref
+
+	/// TEXT. FK to plants.sitekey, destination of goods. Unique values: SP9227, SP6740, SP7738.
+	property destination_plant_id
+		dataType: string
+		lineageTag: 9f8c996f-9a45-52b5-b6dc-33d5794ed33a
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.destination_plant_ref
+
+	/// TEXT. Logistics company handling transport. Unique values: DHL, Maersk, FedEx Freight, CH Robinson.
+	property carrier_name
+		dataType: string
+		lineageTag: d75773c8-8a83-5538-8a29-3095682808a5
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.carrier_name
+
+	/// TEXT. Carrier tracking code.
+	property tracking_number
+		dataType: string
+		lineageTag: 36545d5f-0c22-579c-b620-1cb8926e1982
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.tracking_number
+
+	/// TEXT. Current status of the cargo. Unique values: Manifested, In Transit, Customs Hold, Delivered.
+	property shipment_status
+		dataType: string
+		lineageTag: 5856020e-8523-5fa9-8ad7-1419dd9a33d3
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.shipment_status
+
+	/// TEXT. Type of goods being shipped. Unique values: PV Modules, Inverters, Racking System, Transformers, Spare Parts.
+	property cargo_type
+		dataType: string
+		lineageTag: 9a98f3cb-c6ba-5ce2-ad29-0d0da606bb22
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.cargo_type
+
+	/// REAL. Gross weight of the shipment. Example: 5000.
+	property total_weight_kg
+		dataType: double
+		lineageTag: bb2b0550-44ed-5a0b-8098-d7181ca8d74a
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.total_weight_kg
+
+	/// INTEGER. Number of pallets/crates. Example: 10.
+	property pallet_count
+		dataType: int64
+		lineageTag: dc695531-3e8d-5865-ba2f-4ed3c0fca27d
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.pallet_count
+
+	/// REAL. Value of goods for insurance/customs. Example: 75000.
+	property declared_value_usd
+		dataType: double
+		lineageTag: d50f6c87-4b94-5c72-8d84-75473f101cdb
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.declared_value_usd
+
+	/// TEXT. State of import procedures. Unique values: Cleared, Pending, Inspection Required, N/A Domestic.
+	property customs_clearance_status
+		dataType: string
+		lineageTag: 16213932-fabd-5c3c-905d-0e456f5fbd7d
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.customs_clearance_status
+
+	/// BOOLEAN. True if goods arrived with visible damage. **NULL means Not yet arrived.** Possible values: True, False.
+	property damaged_on_arrival
+		dataType: boolean
+		lineageTag: ab66d679-cde6-543c-82da-06260481d160
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.damaged_on_arrival
+
+	/// TEXT. Cargo insurance policy reference.
+	property insurance_policy_id
+		dataType: string
+		lineageTag: 5646cd84-3cb6-5df7-ab81-ecf33ed2f3c6
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.insurance_policy_id
+
+	/// TEXT. ISO Container ID if sea freight. **NULL means Air/Road freight.**
+	property container_number
+		dataType: string
+		lineageTag: c3bc503b-1c01-529a-9dfe-48b1bec93a5d
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.container_number
+
+	/// TEXT. International Commercial Terms code. Unique values: DDP, FOB, EXW, CIF.
+	property incoterms
+		dataType: string
+		lineageTag: 4b3ce5a4-e49d-53f4-86b8-21dacdc81206
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.incoterms
+
+	/// REAL. Cost of transport. Example: 3500.
+	property shipping_cost_usd
+		dataType: double
+		lineageTag: 7d30dbf1-f0da-591a-b76e-332f2f2d15b7
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.shipping_cost_usd
+
+	/// TEXT. Name of person who signed for delivery. **NULL means Not yet delivered.**
+	property receiving_clerk_signature
+		dataType: string
+		lineageTag: c82bf933-460d-5a45-b6e7-93559cdfa577
+
+		backingConfiguration
+			valueColumn: supply_chain_shipment.receiving_clerk_signature
+

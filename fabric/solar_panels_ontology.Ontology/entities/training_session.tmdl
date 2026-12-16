@@ -1,0 +1,110 @@
+/// A scheduled training course session with its course identity, format, date, duration, location, instructor, provider, capacity, per-attendee cost, and associated certification.
+entity training_session
+	lineageTag: 7faa185d-5950-553c-89aa-84c270cb45e9
+	backingTable: training_session
+	keyProperty: training_session_id
+
+	/// TEXT. Unique identifier for a specific training session. Example: SESS-01.
+	property training_session_id
+		dataType: string
+		lineageTag: efbc891c-3a12-5e24-a218-bed46b0bbcd9
+
+		backingConfiguration
+			valueColumn: training_session.SessionTag
+
+	/// TEXT. The title of the training course. Example: Intro to PV Installation.
+	property course_name
+		dataType: string
+		lineageTag: 2f8c6c20-a35e-539c-afd4-f188a4d3cc20
+
+		backingConfiguration
+			valueColumn: training_session.courseName
+
+	/// TEXT. The unique internal or external code for the course. Example: PV101.
+	property course_code
+		dataType: string
+		lineageTag: 6043d3a6-d9e3-517d-9e55-08011a52d258
+
+		backingConfiguration
+			valueColumn: training_session.COURSE_CODE
+
+	/// TEXT. The format of the training session. Possible values: On-site, Online, Workshop.
+	property training_format
+		dataType: string
+		lineageTag: 24b89aab-c1e3-5ea3-9432-0b025b910032
+
+		backingConfiguration
+			valueColumn: training_session.trainingType
+
+	/// DATE. The date the training session is held. Example: 06/12/2023.
+	property session_date
+		dataType: dateTime
+		lineageTag: f2df83e3-c752-5968-9ded-6d0ec7e8d0b6
+
+		backingConfiguration
+			valueColumn: training_session.SESSION_DATE
+
+	/// REAL. The duration of the training session in hours. Example: 8.0 hours.
+	property duration_hours
+		dataType: string
+		lineageTag: c496b9e4-ddc3-5f6d-a9c2-b62d2ee0e4c2
+
+		backingConfiguration
+			valueColumn: training_session.duration_hours
+
+	/// TEXT. The physical or virtual location of the training. Example: Main Office Training Room.
+	property training_location
+		dataType: string
+		lineageTag: f7b05597-2ba2-529d-b5a4-a8551e672095
+
+		backingConfiguration
+			valueColumn: training_session.LOCATION
+
+	/// TEXT. The name of the primary instructor. Example: Frank Miller.
+	property instructor_name
+		dataType: string
+		lineageTag: e15d6147-2c90-5c83-8be7-ca437a060bb1
+
+		backingConfiguration
+			valueColumn: training_session.instructor
+
+	/// TEXT. A brief biography of the instructor. Example: 20+ years Master Electrician, NABCEP certified..
+	property instructor_biography
+		dataType: string
+		lineageTag: d78f1fb0-5534-5764-94d0-d6f273968c74
+
+		backingConfiguration
+			valueColumn: training_session.INSTRUCTOR_BIO
+
+	/// TEXT. The company or organization providing the training. Example: SolarTrain Inc..
+	property training_provider
+		dataType: string
+		lineageTag: f3b8a4e1-4944-568b-99c9-ea2bfb69958c
+
+		backingConfiguration
+			valueColumn: training_session.provider
+
+	/// BIGINT. The maximum number of attendees allowed in the session. Possible values: 10, 100, 12, 15, 20, 25, 30, 40, 50, 8.
+	property maximum_attendees
+		dataType: int64
+		lineageTag: 09ba0b39-eb9a-56f3-ba90-26ac323a4701
+
+		backingConfiguration
+			valueColumn: training_session.MAX_ATTENDEES
+
+	/// REAL. The cost per person to attend the training. Example: $500.00.
+	property cost_per_attendee
+		dataType: string
+		lineageTag: 952571bf-175a-5ff7-bde9-093ae5163042
+
+		backingConfiguration
+			valueColumn: training_session.cost_per_head
+
+	/// TEXT. FK -> certifications.CertCode. The certification this training is associated with. Example: CERT-01.
+	property certification_id
+		dataType: string
+		lineageTag: 3f173fc8-a946-5c61-9b15-f1406b7a100e
+
+		backingConfiguration
+			valueColumn: training_session.Ties_To_Cert
+

@@ -1,0 +1,62 @@
+/// A technician's registration and attendance at a training session, including attendance status, final assessment score, and the technician's session rating.
+entity session_attendance
+	lineageTag: 6d6143a2-4de7-5b0e-b28f-1864161b7313
+	backingTable: session_attendance
+	keyProperty: session_attendance_key
+
+	/// TEXT. PK & FK -> technicians.TechNum. The technician attending the session. Example: T-101.
+	property technician_id
+		dataType: string
+		lineageTag: d1d6bb20-7248-5efb-a9f5-dbde9c458156
+
+		backingConfiguration
+			valueColumn: session_attendance.AttendeeNum
+
+	/// TEXT. PK & FK -> training_sessions.SessionTag. The training session being attended. Example: SESS-03.
+	property training_session_id
+		dataType: string
+		lineageTag: 414bfe57-8a2c-571c-b045-753d2e327155
+
+		backingConfiguration
+			valueColumn: session_attendance.CourseRef
+
+	/// DATE. The date the technician registered for the session. Example: 2023-07-20.
+	property registration_date
+		dataType: dateTime
+		lineageTag: a97a5aff-2fbf-5fb5-8cdf-a7dc687378cb
+
+		backingConfiguration
+			valueColumn: session_attendance.registration_dt
+
+	/// TEXT. The technician's attendance status for the session. Possible values: Completed, In Progress, Registered.
+	property attendance_status
+		dataType: string
+		lineageTag: 2d8f3b40-3958-52a8-ad79-b48b5bf405f9
+
+		backingConfiguration
+			valueColumn: session_attendance.STATUS
+
+	/// REAL. The final score or grade received by the technician, if applicable. Example: 95.5.
+	property final_score
+		dataType: double
+		lineageTag: c72175ed-63bd-59a0-97c3-76a144f235c6
+
+		backingConfiguration
+			valueColumn: session_attendance.finalScore
+
+	/// BIGINT. The technician's rating of the session, on a scale (e.g., 1-5). Possible values: 3.0, 4.0, 5.0.
+	property session_rating
+		dataType: string
+		lineageTag: 5dfa9e30-356b-5125-be85-0e39422d9613
+
+		backingConfiguration
+			valueColumn: session_attendance.RATING
+
+	/// Deterministic, unique entity key encoding the original composite primary key as a JSON array of strings in this order: AttendeeNum, CourseRef. Maintain this key when inserting or updating source records.
+	property session_attendance_key
+		dataType: string
+		lineageTag: 2146e600-9186-530f-995f-31f77b59eb97
+
+		backingConfiguration
+			valueColumn: session_attendance.ontology_entity_key
+

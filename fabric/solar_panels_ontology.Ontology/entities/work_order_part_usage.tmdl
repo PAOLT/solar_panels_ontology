@@ -1,0 +1,46 @@
+/// The consumption of a spare part on a work order, with quantity used and the per-unit cost at the time of use.
+entity work_order_part_usage
+	lineageTag: bc7a92c5-97bd-5bee-8297-4239329c140d
+	backingTable: work_order_part_usage
+	keyProperty: work_order_part_usage_key
+
+	/// TEXT. PK & FK -> work_orders.OrderNum. The work order that used the parts. Example: WO-1001.
+	property work_order_id
+		dataType: string
+		lineageTag: 5ed7ca45-7bd4-5d50-ac28-92e23503bb55
+
+		backingConfiguration
+			valueColumn: work_order_part_usage.WorkOrderRef
+
+	/// TEXT. PK & FK -> spare_parts.PartSKU. The part that was used. Example: SP-FN-001.
+	property part_sku
+		dataType: string
+		lineageTag: 329112a0-4f95-5272-83c0-a179fa929bfb
+
+		backingConfiguration
+			valueColumn: work_order_part_usage.PartRef
+
+	/// BIGINT. The number of units of the part that were used. Example: 1.
+	property quantity_used
+		dataType: string
+		lineageTag: 7d037ca8-25a0-517d-8e75-df16c9bc2108
+
+		backingConfiguration
+			valueColumn: work_order_part_usage.quantity_used
+
+	/// REAL. The cost of a single unit of the part at the time it was used. Example: $125.50.
+	property unit_cost_at_usage
+		dataType: string
+		lineageTag: 3a4ec6e3-8cea-543f-b8a5-0cb169366031
+
+		backingConfiguration
+			valueColumn: work_order_part_usage.COST_AT_TIME
+
+	/// Deterministic, unique entity key encoding the original composite primary key as a JSON array of strings in this order: WorkOrderRef, PartRef. Maintain this key when inserting or updating source records.
+	property work_order_part_usage_key
+		dataType: string
+		lineageTag: fe44fded-cdc0-59e1-bfa6-0caa76648afd
+
+		backingConfiguration
+			valueColumn: work_order_part_usage.ontology_entity_key
+

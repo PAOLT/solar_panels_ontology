@@ -1,0 +1,110 @@
+/// A technical, safety, or manufacturer-specific certification with issuing authority, level, scope, validity, renewal requirements and cost, training requirements, and prerequisite-certification reference.
+entity certification
+	lineageTag: e97b74e7-62e9-5393-8eee-6afd1bf85894
+	backingTable: certification
+	keyProperty: certification_id
+
+	/// TEXT. Unique identifier for a specific certification. Example: CERT-01.
+	property certification_id
+		dataType: string
+		lineageTag: 66fee09c-8219-5c90-9b7a-fbb254c21230
+
+		backingConfiguration
+			valueColumn: certification.CertCode
+
+	/// TEXT. The official name of the certification. Example: Certified Solar PV Installer.
+	property certification_name
+		dataType: string
+		lineageTag: 37586bbf-60b5-58b7-ad3a-ea989cfbae52
+
+		backingConfiguration
+			valueColumn: certification.certification_name
+
+	/// TEXT. The official code or identifier used by the issuing body. Example: PVIP-1.
+	property issuer_certification_code
+		dataType: string
+		lineageTag: ac50b989-cec7-5a1f-a2cc-140441c92be5
+
+		backingConfiguration
+			valueColumn: certification.CERT_IDENTIFIER
+
+	/// TEXT. The organization or authority that issues the certification. Example: NABCEP.
+	property issuing_body
+		dataType: string
+		lineageTag: 890b4dcf-0f4a-5f0b-beb1-6c652c6a64eb
+
+		backingConfiguration
+			valueColumn: certification.IssuingBody
+
+	/// TEXT. The website of the issuing body. Example: https://nabcep.org.
+	property issuer_website
+		dataType: string
+		lineageTag: 0488b49d-64d1-50b0-9608-d8c4fe996304
+
+		backingConfiguration
+			valueColumn: certification.issuer_website
+
+	/// TEXT. The level of the certification, if applicable (e.g., Associate, Professional). Possible values: Advanced, Associate, Awareness, Competent Person, Expert, Level 1, Master, Professional.
+	property certification_level
+		dataType: string
+		lineageTag: d8010088-0e09-5465-bb59-af11ee82d917
+
+		backingConfiguration
+			valueColumn: certification.CERT_LEVEL
+
+	/// TEXT. The category of the certification (e.g., Technical, Safety). Possible values: Manufacturer Specific, Safety, Technical.
+	property certification_category
+		dataType: string
+		lineageTag: b01d099d-4304-5c56-b2b4-d86a342349da
+
+		backingConfiguration
+			valueColumn: certification.category
+
+	/// TEXT. A brief description of the certification's scope and purpose. Example: Entry-level certification for solar PV installers..
+	property certification_description
+		dataType: string
+		lineageTag: 0b487bc9-c1f9-5fd9-9b11-296e25875e1b
+
+		backingConfiguration
+			valueColumn: certification.DESCRIPTION
+
+	/// BIGINT. The number of months the certification is valid before expiration. Possible values: 12, 2 years, 24, 24 Months, 3 years, 36, 36 Months, 4 years.
+	property validity_months
+		dataType: string
+		lineageTag: 077b397d-22ba-58b8-9cdd-fbf67b2f1b17
+
+		backingConfiguration
+			valueColumn: certification.validity_months
+
+	/// BOOLEAN. A flag indicating if the certification can be renewed. Possible values: False, True.
+	property is_renewable
+		dataType: boolean
+		lineageTag: 41c820d8-6969-5b26-8e49-99213003cf54
+
+		backingConfiguration
+			valueColumn: certification.isRenewable
+
+	/// REAL. The cost to renew the certification. Example: $250.00.
+	property renewal_cost
+		dataType: string
+		lineageTag: 059488bb-fac6-5a35-80ef-4f3700ce8054
+
+		backingConfiguration
+			valueColumn: certification.RENEWAL_COST
+
+	/// BIGINT. The number of training hours required for the certification. Possible values: 16, 20, 24, 32, 4, 40, 58, 6, 60, 8.
+	property required_training_hours
+		dataType: string
+		lineageTag: 34f2b11a-57ca-586f-9a84-2fb82cb56b4d
+
+		backingConfiguration
+			valueColumn: certification.required_training_hours
+
+	/// TEXT. FK -> certifications.CertCode. The prerequisite certification required for this one. Possible values: CERT-01, CERT-02, CERT-03, CERT-04, CERT-08, CERT-09, CERT-17, CERT-18.
+	property prerequisite_certification_id
+		dataType: string
+		lineageTag: f63e0617-a425-5fbc-b3f0-90efbbf45099
+
+		backingConfiguration
+			valueColumn: certification.Requires_Cert_Code
+

@@ -1,0 +1,110 @@
+table warranty_claim_filing
+	lineageTag: 03d16e6a-3e47-5530-b0de-18997a0bcf28
+
+	column claim_id
+		dataType: string
+		lineageTag: 7c47d559-c149-5b85-88dd-f34b1b13afdf
+		sourceColumn: claim_id
+
+	column work_order_ref
+		dataType: string
+		lineageTag: 3620ac54-826a-5d58-8c22-201fd25bf31f
+		sourceColumn: work_order_ref
+
+	column manufacturer_ref
+		dataType: string
+		lineageTag: 49fae34b-b6ce-5d9d-a794-460f003d2ef2
+		sourceColumn: manufacturer_ref
+
+	column defective_part_serial
+		dataType: string
+		lineageTag: 7e917062-29ff-5c0e-87de-0af0c4614e15
+		sourceColumn: defective_part_serial
+
+	column claim_status
+		dataType: string
+		lineageTag: 64c43200-7cfe-56f6-a15b-aa32d7b56f79
+		sourceColumn: claim_status
+
+	column claim_type
+		dataType: string
+		lineageTag: faccd240-61ee-5d9b-9090-4a570435c55b
+		sourceColumn: claim_type
+
+	column defect_description
+		dataType: string
+		lineageTag: bd98b304-3651-5451-8b4a-b600894814fb
+		sourceColumn: defect_description
+
+	column requested_amount_usd
+		dataType: double
+		lineageTag: 5549ddb9-b23e-55a2-bbc0-ac3beea4df11
+		sourceColumn: requested_amount_usd
+
+	column approved_amount_usd
+		dataType: double
+		lineageTag: 9936013b-625a-53b0-a103-6a416c1c533e
+		sourceColumn: approved_amount_usd
+
+	column rma_tracking_number
+		dataType: string
+		lineageTag: 702ab903-88e9-5e2a-adb6-1370f18fc9ef
+		sourceColumn: rma_tracking_number
+
+	column replacement_part_sku
+		dataType: string
+		lineageTag: 2ad5b62b-1b9d-570e-8fed-1d8ce67b40c6
+		sourceColumn: replacement_part_sku
+
+	column manufacturer_response_days
+		dataType: int64
+		lineageTag: 875c947e-eca9-5602-bd3f-97b4dd338a66
+		sourceColumn: manufacturer_response_days
+
+	column evidence_photo_url
+		dataType: string
+		lineageTag: 8fedcea0-c80d-5448-990f-ba92e50af50b
+		sourceColumn: evidence_photo_url
+
+	column evidence_log_url
+		dataType: string
+		lineageTag: edd43cbf-bcac-5881-9368-a2da824447f5
+		sourceColumn: evidence_log_url
+
+	column internal_negotiator
+		dataType: string
+		lineageTag: 0d1260d0-6a30-554b-aa59-0123d18c163d
+		sourceColumn: internal_negotiator
+
+	column denial_reason
+		dataType: string
+		lineageTag: c5803885-1ad6-590d-a70e-1214e3025af8
+		sourceColumn: denial_reason
+
+	column appeal_filed
+		dataType: boolean
+		lineageTag: 8841f2d7-5353-554c-b7c2-cb5accac5cf3
+		sourceColumn: appeal_filed
+
+	column banking_ref_id
+		dataType: string
+		lineageTag: 0d59f09c-2657-5a84-9987-df997e3db64c
+		sourceColumn: banking_ref_id
+
+	partition warranty_claim_filing = entity
+		mode: directLake
+		source
+			entityName: warrantyclaimfilings
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

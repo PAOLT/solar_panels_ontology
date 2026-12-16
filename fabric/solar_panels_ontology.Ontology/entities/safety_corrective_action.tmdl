@@ -1,0 +1,126 @@
+/// A corrective or preventive action for a safety incident, including action details, responsible person, schedule, status, budget, priority, verification, approval, effectiveness, and recurring-review requirements.
+entity safety_corrective_action
+	lineageTag: 4861a945-62e4-5880-89e4-b815d3005a8c
+	backingTable: safety_corrective_action
+	keyProperty: corrective_action_id
+
+	/// TEXT. Unique ID for the Corrective/Preventive Action.
+	property corrective_action_id
+		dataType: string
+		lineageTag: 8f07be72-6168-54ee-b856-aeaca3d83d22
+
+		backingConfiguration
+			valueColumn: safety_corrective_action.capa_id
+
+	/// TEXT. FK to SafetyIncidentReports.
+	property safety_incident_id
+		dataType: string
+		lineageTag: 59ea09cb-2315-5c7c-a58d-4df73347ce35
+
+		backingConfiguration
+			valueColumn: safety_corrective_action.incident_ref
+
+	/// TEXT. Details of the action to be taken.
+	property action_description
+		dataType: string
+		lineageTag: 1e29dbc2-8521-5dc9-be65-07fadaf7b05a
+
+		backingConfiguration
+			valueColumn: safety_corrective_action.action_description
+
+	/// TEXT. Category (Training, Engineering Control, Procedure Change). Unique values: Training, Engineering Control, PPE Update, Policy Revision.
+	property action_type
+		dataType: string
+		lineageTag: 012e33d7-f522-541b-a3a2-3bbbfdc7ee20
+
+		backingConfiguration
+			valueColumn: safety_corrective_action.action_type
+
+	/// TEXT. Person responsible for implementation.
+	property responsible_person
+		dataType: string
+		lineageTag: 6567bd8c-9af6-50f9-a04e-ef5665169bcd
+
+		backingConfiguration
+			valueColumn: safety_corrective_action.assigned_to_person
+
+	/// TEXT. Current status. Unique values: Open, In Progress, Verified, Closed.
+	property action_status
+		dataType: string
+		lineageTag: 6afbe54d-3405-5479-86d5-f888e19195ea
+
+		backingConfiguration
+			valueColumn: safety_corrective_action.status
+
+	/// REAL. Budget for the correction. Example: 1000.
+	property estimated_cost_usd
+		dataType: double
+		lineageTag: a7663b11-6033-51a7-9d5d-b461f67ee211
+
+		backingConfiguration
+			valueColumn: safety_corrective_action.estimated_cost_usd
+
+	/// TEXT. Urgency. Unique values: High, Medium, Low.
+	property priority_level
+		dataType: string
+		lineageTag: 364e8ce6-21e4-5f2e-8fe5-7a245d9d4551
+
+		backingConfiguration
+			valueColumn: safety_corrective_action.priority_level
+
+	/// TEXT. How effectiveness will be checked. Unique values: Audit, Observation, Quiz, Inspection.
+	property verification_method
+		dataType: string
+		lineageTag: 1bbe259e-07d0-5741-af41-5df6916d5907
+
+		backingConfiguration
+			valueColumn: safety_corrective_action.verification_method
+
+	/// TEXT. Name of person verifying. **NULL means data unavailable.**
+	property verifier_name
+		dataType: string
+		lineageTag: 85ce19f2-da38-5383-a101-c44ebf0f4d5e
+
+		backingConfiguration
+			valueColumn: safety_corrective_action.verifier_name
+
+	/// TEXT. Tools/people needed. **NULL means data unavailable.**
+	property resources_required
+		dataType: string
+		lineageTag: 6e4f2d3f-28b8-5cd4-8e8e-9da33b92f968
+
+		backingConfiguration
+			valueColumn: safety_corrective_action.resources_required
+
+	/// TEXT. Progress notes. **NULL means data unavailable.**
+	property progress_comments
+		dataType: string
+		lineageTag: 01873409-8d50-5c82-9fb1-648dbcc07048
+
+		backingConfiguration
+			valueColumn: safety_corrective_action.comments
+
+	/// TEXT. Manager who approved the plan. Unique values: T-101, T-103.
+	property approver_technician_id
+		dataType: string
+		lineageTag: 422b5df0-4750-5c82-a6d9-e9e31f7b1e99
+
+		backingConfiguration
+			valueColumn: safety_corrective_action.approver_ref
+
+	/// INTEGER. Score (1-5) of how well it worked. **NULL means Too early to tell.** Example: 50.
+	property effectiveness_rating
+		dataType: int64
+		lineageTag: 3fc1918f-7bfe-58bc-8043-ca2947fb883a
+
+		backingConfiguration
+			valueColumn: safety_corrective_action.effectiveness_rating
+
+	/// BOOLEAN. True if this needs annual review. Possible values: True, False.
+	property recurring_check_required
+		dataType: boolean
+		lineageTag: 9e2210ef-3974-582f-b1b6-0f22c36e2d9e
+
+		backingConfiguration
+			valueColumn: safety_corrective_action.recurring_check_required
+

@@ -1,0 +1,54 @@
+/// A timestamped work-order update recording its author, comment, and previous and new work-order statuses.
+entity work_order_update
+	lineageTag: 47d21504-3693-528b-890f-12a57b6e2f3b
+	backingTable: work_order_update
+	keyProperty: update_id
+
+	/// BIGINT. Unique identifier for a single update to a work order. Example: 1.
+	property update_id
+		dataType: int64
+		lineageTag: 0c0bc540-2c58-5395-823b-af85b65fe328
+
+		backingConfiguration
+			valueColumn: work_order_update.UpdateIndex
+
+	/// TEXT. FK -> work_orders.OrderNum. The work order this update pertains to. Example: WO-1001.
+	property work_order_id
+		dataType: string
+		lineageTag: 41469bf7-85fc-59f6-bc28-440672ae7597
+
+		backingConfiguration
+			valueColumn: work_order_update.ReferenceOrder
+
+	/// TEXT. FK -> technicians.TechNum. The technician who made the update. Example: T-101.
+	property author_technician_id
+		dataType: string
+		lineageTag: bb234b59-6a4a-5278-8f87-ba4ddfe567a8
+
+		backingConfiguration
+			valueColumn: work_order_update.AuthorRef
+
+	/// TEXT. A text comment describing the update. Example: New order created from alert PV937101..
+	property update_comment
+		dataType: string
+		lineageTag: ecce1e9e-f6a1-5937-90bc-d4bdf9acd9c7
+
+		backingConfiguration
+			valueColumn: work_order_update.COMMENT
+
+	/// TEXT. The status of the work order before this update. Possible values: In Progress, Open.
+	property previous_status
+		dataType: string
+		lineageTag: 78bedf09-d3f6-5775-b7a6-31bb69018389
+
+		backingConfiguration
+			valueColumn: work_order_update.previousStatus
+
+	/// TEXT. The status of the work order after this update. Possible values: Cancelled, Closed, In Progress, Open.
+	property new_status
+		dataType: string
+		lineageTag: 9da85118-3ba0-51cf-9f73-395f5f60bb2c
+
+		backingConfiguration
+			valueColumn: work_order_update.NEW_STATUS
+

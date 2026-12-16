@@ -1,0 +1,93 @@
+/// An asset manufacturer or vendor with brand and legal identity, website, headquarters, founding year, stock symbol, and sales, technical-support, and warranty contacts.
+entity asset_manufacturer
+	lineageTag: 2b904662-853b-597f-bcbb-91ecc5c1b73f
+	backingTable: asset_manufacturer
+	keyProperty: manufacturer_id
+
+	/// TEXT. Unique identifier for an asset manufacturer or vendor. Example: MFR-01.
+	property manufacturer_id
+		dataType: string
+		lineageTag: 552671eb-c37c-5134-9755-e75cb0c0ff21
+
+		backingConfiguration
+			valueColumn: asset_manufacturer.MfrCode
+
+	/// TEXT. The common brand name of the manufacturer. Example: SolarEdge.
+	property manufacturer_name
+		dataType: string
+		lineageTag: c468c0d3-1d99-5962-9837-bcabf48e3cc3
+
+		backingConfiguration
+			valueColumn: asset_manufacturer.mfr_name
+
+	/// TEXT. The full legal name of the manufacturing company. Example: SolarEdge Technologies Inc..
+	property legal_name
+		dataType: string
+		lineageTag: f95a1e73-d0c1-573c-b18b-54fd3bba0177
+
+		backingConfiguration
+			valueColumn: asset_manufacturer.LEGAL_NAME
+
+	/// TEXT. The official website URL of the manufacturer. Example: https://solaredge.com.
+	property website_url
+		dataType: string
+		lineageTag: d5b36268-c301-549c-b3c3-1fca2fb3df10
+
+		backingConfiguration
+			valueColumn: asset_manufacturer.website_url
+
+	/// TEXT. The country where the manufacturer is headquartered. Example: Israel.
+	property headquarters_country
+		dataType: string
+		lineageTag: bfb29cd4-5006-547a-9259-579b95155a08
+
+		backingConfiguration
+			valueColumn: asset_manufacturer.COUNTRY
+
+	/// TEXT. The full headquarters address of the manufacturer. Example: 1 HaMada Street Herzliya.
+	property headquarters_address
+		dataType: string
+		lineageTag: d1e13e81-9e9b-5fe2-a598-bfeae4b54b62
+
+		backingConfiguration
+			valueColumn: asset_manufacturer.HQ_Address
+
+	/// BIGINT. The year the manufacturing company was founded. Example: 2006.
+	property year_founded
+		dataType: int64
+		lineageTag: c4f8e61e-a600-5bd8-abd3-645c2cab93f1
+
+		backingConfiguration
+			valueColumn: asset_manufacturer.yearFounded
+
+	/// TEXT. The stock market ticker symbol if the company is publicly traded. Example: SEDG.
+	property stock_symbol
+		dataType: string
+		lineageTag: 5235a949-5c9e-51df-8e26-25ff61163240
+
+		backingConfiguration
+			valueColumn: asset_manufacturer.StockSymbol
+
+	/// JSONB column. Stores the various points of contact for a manufacturer, including sales, support, and warranty.
+	/// 
+	/// Fields meaning (complete source content):
+	/// {
+	/// "support": {
+	/// "SUPPORT_PHONE": "TEXT. The technical support phone number for the manufacturer. Example: (877) 360-5292.",
+	/// "support_email": "TEXT. The technical support email address for the manufacturer. Example: support@solaredge.com."
+	/// },
+	/// "warranty": {
+	/// "WarrantyContact": "TEXT. The department or contact name for warranty claims. Example: Warranty Dept.."
+	/// },
+	/// "sales": {
+	/// "SALES_REP": "TEXT. The name of the sales representative for the account. Example: John Doe.",
+	/// "sales_rep_email": "TEXT. The email address of the sales representative. Example: j.doe@solaredge.com."
+	/// }
+	/// }
+	property contact_points
+		dataType: string
+		lineageTag: 08e6dd55-a9f0-5eeb-b108-c167adacdea4
+
+		backingConfiguration
+			valueColumn: asset_manufacturer.contact_points
+

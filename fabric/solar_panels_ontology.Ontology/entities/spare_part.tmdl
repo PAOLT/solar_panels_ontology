@@ -1,0 +1,108 @@
+/// A spare part identified by stock-keeping unit, including its manufacturer, specifications, cost, shelf life, storage location, procurement requirements, hazardous-material flag, and physical properties.
+entity spare_part
+	lineageTag: 14321b09-7bfe-521e-bc0a-51059fdf4c5d
+	backingTable: spare_part
+	keyProperty: part_sku
+
+	/// TEXT. Unique Stock Keeping Unit (SKU) for a spare part. Example: SP-DI-001.
+	property part_sku
+		dataType: string
+		lineageTag: 4d2a04d2-e5d8-5ced-8ee3-599759935e29
+
+		backingConfiguration
+			valueColumn: spare_part.PartSKU
+
+	/// TEXT. FK -> asset_manufacturers.MfrCode. The code of the part's manufacturer. Example: MFR-01.
+	property manufacturer_id
+		dataType: string
+		lineageTag: e7da8c85-5ec6-59ca-9d7b-4c1b7f64abdd
+
+		backingConfiguration
+			valueColumn: spare_part.Manufacturer_Code
+
+	/// TEXT. The common name of the spare part. Example: Bypass Diode S3.
+	property part_name
+		dataType: string
+		lineageTag: 029d67be-94e5-5bd0-9b02-3e7a78ad8876
+
+		backingConfiguration
+			valueColumn: spare_part.part_name
+
+	/// TEXT. A detailed description of the spare part and its specifications. Example: Entry-level certification for solar PV installers..
+	property part_description
+		dataType: string
+		lineageTag: 646a738b-e869-5302-8505-dcbcf25d0099
+
+		backingConfiguration
+			valueColumn: spare_part.DESCRIPTION
+
+	/// TEXT. The category the spare part belongs to. Possible values: Manufacturer Specific, Safety, Technical.
+	property part_category
+		dataType: string
+		lineageTag: 3ff0e1a8-0078-5c26-8af5-87d243800560
+
+		backingConfiguration
+			valueColumn: spare_part.category
+
+	/// REAL. The cost of a single unit of the spare part. Example: $15.50.
+	property unit_cost
+		dataType: string
+		lineageTag: 8ff36182-ae30-58af-ac4a-e30faf46cab7
+
+		backingConfiguration
+			valueColumn: spare_part.UNIT_COST
+
+	/// BIGINT. The recommended shelf life of the part in months. NULL if indefinite. Possible values: 120.0, 24.0, 36.0, 48.0, 6.0, 60.0.
+	property shelf_life_months
+		dataType: string
+		lineageTag: 669d8580-80a8-5f97-91c9-70f306660f32
+
+		backingConfiguration
+			valueColumn: spare_part.shelf_life_months
+
+	/// TEXT. The physical location (bin number) where the part is stored in the warehouse. Example: A12-3.
+	property storage_bin
+		dataType: string
+		lineageTag: 55850998-de23-572b-ad52-477d76fd8584
+
+		backingConfiguration
+			valueColumn: spare_part.storage_bin
+
+	/// BIGINT. The typical number of days it takes to receive the part after ordering. Example: 14.
+	property lead_time_days
+		dataType: string
+		lineageTag: d27eff59-d89f-5cf3-b3ee-64604923ef34
+
+		backingConfiguration
+			valueColumn: spare_part.LEAD_TIME_DAYS
+
+	/// BIGINT. The minimum quantity required when ordering this part. Example: 50.
+	property minimum_order_quantity
+		dataType: string
+		lineageTag: cdbedbbc-d3b0-51d4-9ee8-5a205cbdbbee
+
+		backingConfiguration
+			valueColumn: spare_part.min_order_qty
+
+	/// BOOLEAN. A flag indicating if the part is considered a hazardous material. Possible values: False, True.
+	property is_hazardous
+		dataType: boolean
+		lineageTag: befa566d-5436-5ae6-bf1c-d2dbfe0e9493
+
+		backingConfiguration
+			valueColumn: spare_part.is_hazardous
+
+	/// JSONB column. Describes the physical characteristics of a spare part, such as its weight and dimensions.
+	/// 
+	/// Fields meaning (complete source content):
+	/// {
+	/// "weight_kg": "REAL. The weight of a single unit of the part in kilograms. Example: 78.0.",
+	/// "DIMENSIONS_CM": "TEXT. The physical dimensions of the part in centimeters (LxWxH). Example: 5x1x1."
+	/// }
+	property physical_properties
+		dataType: string
+		lineageTag: 5420e837-a82e-5848-8d94-e9fd6603ce3f
+
+		backingConfiguration
+			valueColumn: spare_part.physical_properties
+

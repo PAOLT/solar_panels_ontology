@@ -1,0 +1,95 @@
+table safety_corrective_action
+	lineageTag: fcacd652-d8de-58ef-92cc-0cc792d91ea6
+
+	column capa_id
+		dataType: string
+		lineageTag: c1380008-b153-527e-ac5c-1681c7cc38f6
+		sourceColumn: capa_id
+
+	column incident_ref
+		dataType: string
+		lineageTag: a3e5ff7a-3efa-588b-94fc-9e439650247c
+		sourceColumn: incident_ref
+
+	column action_description
+		dataType: string
+		lineageTag: 3808d5f3-1d1d-512c-bb7e-74a9c7b7871f
+		sourceColumn: action_description
+
+	column action_type
+		dataType: string
+		lineageTag: 8ca69419-86f5-55d0-bba4-75824ef77da5
+		sourceColumn: action_type
+
+	column assigned_to_person
+		dataType: string
+		lineageTag: 85a29267-2dc0-55d7-ae34-783795caef3a
+		sourceColumn: assigned_to_person
+
+	column status
+		dataType: string
+		lineageTag: 2021e128-c1c4-5546-b5eb-35682a96c4e3
+		sourceColumn: status
+
+	column estimated_cost_usd
+		dataType: double
+		lineageTag: d66c854b-ac84-5306-87c2-cad12553c12e
+		sourceColumn: estimated_cost_usd
+
+	column priority_level
+		dataType: string
+		lineageTag: 7ffc21fe-65e1-5d80-a09c-cb443465c765
+		sourceColumn: priority_level
+
+	column verification_method
+		dataType: string
+		lineageTag: 9134060a-e29b-5a6f-9976-ad0b7954db35
+		sourceColumn: verification_method
+
+	column verifier_name
+		dataType: string
+		lineageTag: c4fb0484-d433-5125-96b0-32f5c0fb94c5
+		sourceColumn: verifier_name
+
+	column resources_required
+		dataType: string
+		lineageTag: 6185a2c0-63a4-5f26-85dc-15fb27ddcf23
+		sourceColumn: resources_required
+
+	column comments
+		dataType: string
+		lineageTag: a8c60584-bfb7-5c0d-8ba6-d1a739474d56
+		sourceColumn: comments
+
+	column approver_ref
+		dataType: string
+		lineageTag: f4316594-729b-53d0-8bf7-d472cf753656
+		sourceColumn: approver_ref
+
+	column effectiveness_rating
+		dataType: int64
+		lineageTag: f6cb416a-91d9-5dd0-a3a6-7204a436d3f2
+		sourceColumn: effectiveness_rating
+
+	column recurring_check_required
+		dataType: boolean
+		lineageTag: d8a48e06-1ea9-5834-8ab8-9ee94919302a
+		sourceColumn: recurring_check_required
+
+	partition safety_corrective_action = entity
+		mode: directLake
+		source
+			entityName: safetycorrectiveactions
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

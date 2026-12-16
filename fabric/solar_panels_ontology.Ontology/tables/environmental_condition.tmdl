@@ -40,7 +40,7 @@ table environmental_condition
 		mode: directQuery
 		source =
 				let
-				    Source = AzureDataExplorer.Contents("https://trd-cp6hz5fmrqv0c9d3da.z7.kusto.fabric.microsoft.com", "solar_panels_events", "silver_environmental_conditions", [])
+				    Source = AzureDataExplorer.Contents("ONT_ALM_KUSTO_ENDPOINT", "ONT_ALM_KUSTO_DATABASE-KQLDatabase:00000000-0000-0000-0000-000000000000:ce7ffd7c-e3ac-ae7a-4e3e-d87ed6df7d95", "silver_environmental_conditions", [])
 				in
 				    Source
 

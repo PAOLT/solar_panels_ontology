@@ -222,3 +222,336 @@ entityRelationship plant_has_alert
 
 	synonym 'alert snapshot'
 
+/// Links work_order_update to technician using work_order_updates.AuthorRef. Declared foreign key in solar_panel_large_schema.txt. TEXT. FK -> technicians.TechNum. The technician who made the update. Example: T-101.
+entityRelationship work_order_update_has_author
+	label: work_order_update_has_author
+	lineageTag: 2711eb74-5c76-58f3-a1e7-6b3ee089829b
+	fromEntity: work_order_update
+	toEntity: technician
+
+	backingConfiguration
+		relationship: work_order_update_has_author_join
+
+/// Links work_order_update to work_order using work_order_updates.ReferenceOrder. Declared foreign key in solar_panel_large_schema.txt. TEXT. FK -> work_orders.OrderNum. The work order this update pertains to. Example: WO-1001.
+entityRelationship work_order_update_for_order
+	label: work_order_update_for_order
+	lineageTag: 15848e05-82d7-530f-89a4-33fc376f9a92
+	fromEntity: work_order_update
+	toEntity: work_order
+
+	backingConfiguration
+		relationship: work_order_update_for_order_join
+
+/// Links work_order_procedure to maintenance_procedure using work_order_procedures.ProcedureLink. Declared foreign key in solar_panel_large_schema.txt. TEXT. PK & FK -> maintenance_procedures.ProcedureCode. The procedure used. Example: PROC-02.
+entityRelationship work_order_procedure_uses_procedure
+	label: work_order_procedure_uses_procedure
+	lineageTag: 9c58535c-1500-5f93-bd39-f8eb7fdddff2
+	fromEntity: work_order_procedure
+	toEntity: maintenance_procedure
+
+	backingConfiguration
+		relationship: work_order_procedure_uses_procedure_join
+
+/// Links work_order_procedure to work_order using work_order_procedures.WorkOrderLink. Declared foreign key in solar_panel_large_schema.txt. TEXT. PK & FK -> work_orders.OrderNum. The work order. Example: WO-1002.
+entityRelationship work_order_procedure_for_order
+	label: work_order_procedure_for_order
+	lineageTag: 28a4ba6b-6f54-5bb5-82db-7930b7ca6c8a
+	fromEntity: work_order_procedure
+	toEntity: work_order
+
+	backingConfiguration
+		relationship: work_order_procedure_for_order_join
+
+/// Links maintenance_procedure to technician using maintenance_procedures.Approver_Ref. Declared foreign key in solar_panel_large_schema.txt. TEXT. FK -> technicians.TechNum. The senior technician or manager who approved the procedure. Possible values: T-101, T-102, T-103, T-104, T-105, T-106, T-107, T-109.
+entityRelationship maintenance_procedure_has_approver
+	label: maintenance_procedure_has_approver
+	lineageTag: bccd7ceb-ed57-54b3-8fa1-c3734a3170b7
+	fromEntity: maintenance_procedure
+	toEntity: technician
+
+	backingConfiguration
+		relationship: maintenance_procedure_has_approver_join
+
+/// Links maintenance_procedure to technician using maintenance_procedures.Author_Ref. Declared foreign key in solar_panel_large_schema.txt. TEXT. FK -> technicians.TechNum. The technician who authored the procedure. Example: T-141.
+entityRelationship maintenance_procedure_has_author
+	label: maintenance_procedure_has_author
+	lineageTag: 07566383-abfd-56f9-bae0-749d4c74943f
+	fromEntity: maintenance_procedure
+	toEntity: technician
+
+	backingConfiguration
+		relationship: maintenance_procedure_has_author_join
+
+/// Links claim_appeal_document to warranty_claim_filing using ClaimAppealDocuments.claim_ref. Declared foreign key in solar_panel_large_schema.txt. TEXT. FK to WarrantyClaimFilings.
+entityRelationship claim_appeal_document_for_claim
+	label: claim_appeal_document_for_claim
+	lineageTag: c0bb9e06-8c5b-59f7-a452-847b82d290a9
+	fromEntity: claim_appeal_document
+	toEntity: warranty_claim_filing
+
+	backingConfiguration
+		relationship: claim_appeal_document_for_claim_join
+
+/// Links warranty_claim_filing to work_order using WarrantyClaimFilings.work_order_ref. Declared foreign key in solar_panel_large_schema.txt. TEXT. The maintenance work order that identified the defect.
+entityRelationship warranty_claim_for_work_order
+	label: warranty_claim_for_work_order
+	lineageTag: 1b5652f1-fbea-5021-8aa9-34bd201c830f
+	fromEntity: warranty_claim_filing
+	toEntity: work_order
+
+	backingConfiguration
+		relationship: warranty_claim_for_work_order_join
+
+/// Links work_order_part_usage to spare_part using work_order_parts_usage.PartRef. Declared foreign key in solar_panel_large_schema.txt. TEXT. PK & FK -> spare_parts.PartSKU. The part that was used. Example: SP-FN-001.
+entityRelationship work_order_part_usage_uses_part
+	label: work_order_part_usage_uses_part
+	lineageTag: 8a05e397-722a-5bd4-929c-07419e5b1794
+	fromEntity: work_order_part_usage
+	toEntity: spare_part
+
+	backingConfiguration
+		relationship: work_order_part_usage_uses_part_join
+
+/// Links work_order_part_usage to work_order using work_order_parts_usage.WorkOrderRef. Declared foreign key in solar_panel_large_schema.txt. TEXT. PK & FK -> work_orders.OrderNum. The work order that used the parts. Example: WO-1001.
+entityRelationship work_order_part_usage_for_order
+	label: work_order_part_usage_for_order
+	lineageTag: 7eba42f5-e2ad-5aff-bb1e-4089fd245294
+	fromEntity: work_order_part_usage
+	toEntity: work_order
+
+	backingConfiguration
+		relationship: work_order_part_usage_for_order_join
+
+/// Links spare_part to asset_manufacturer using spare_parts.Manufacturer_Code. Declared foreign key in solar_panel_large_schema.txt. TEXT. FK -> asset_manufacturers.MfrCode. The code of the part's manufacturer. Example: MFR-01.
+entityRelationship spare_part_has_manufacturer
+	label: spare_part_has_manufacturer
+	lineageTag: 238d4a2e-ae2e-5372-9939-486e1bc77735
+	fromEntity: spare_part
+	toEntity: asset_manufacturer
+
+	backingConfiguration
+		relationship: spare_part_has_manufacturer_join
+
+/// Links inverter_model to asset_manufacturer using inverter_models.VendorCode. Declared foreign key in solar_panel_large_schema.txt. TEXT. FK -> asset_manufacturers.MfrCode. The code of the inverter's manufacturer. Example: MFR-01.
+entityRelationship inverter_model_has_manufacturer
+	label: inverter_model_has_manufacturer
+	lineageTag: 5d7db0e5-31b7-5cdc-bc16-9708c1a9e27b
+	fromEntity: inverter_model
+	toEntity: asset_manufacturer
+
+	backingConfiguration
+		relationship: inverter_model_has_manufacturer_join
+
+/// Links supply_chain_shipment to asset_manufacturer using SupplyChainShipments.manufacturer_ref. Declared foreign key in solar_panel_large_schema.txt. TEXT. Sender/Manufacturer of the goods.
+entityRelationship shipment_from_manufacturer
+	label: shipment_from_manufacturer
+	lineageTag: ea642659-c61e-5831-9132-775ed66b2cd5
+	fromEntity: supply_chain_shipment
+	toEntity: asset_manufacturer
+
+	backingConfiguration
+		relationship: shipment_from_manufacturer_join
+
+/// Links shipment_tracking_update to supply_chain_shipment using ShipmentTrackingUpdates.shipment_ref. Declared foreign key in solar_panel_large_schema.txt. TEXT. FK to SupplyChainShipments.
+entityRelationship shipment_tracking_update_for_shipment
+	label: shipment_tracking_update_for_shipment
+	lineageTag: ffeccaf7-a0d9-5ff1-b992-c91d89f46f1c
+	fromEntity: shipment_tracking_update
+	toEntity: supply_chain_shipment
+
+	backingConfiguration
+		relationship: shipment_tracking_update_for_shipment_join
+
+/// Links site_inventory to plant using site_inventory.LocationTag. Declared foreign key in solar_panel_large_schema.txt. TEXT. PK & FK -> plants.sitekey. The site where the inventory is located. Example: SP9227.
+entityRelationship site_inventory_at_plant
+	label: site_inventory_at_plant
+	lineageTag: 30253136-f4ec-543f-9241-bdf3582ef6d8
+	fromEntity: site_inventory
+	toEntity: plant
+
+	backingConfiguration
+		relationship: site_inventory_at_plant_join
+
+/// Links site_inventory to spare_part using site_inventory.StockItemSKU. Declared foreign key in solar_panel_large_schema.txt. TEXT. PK & FK -> spare_parts.PartSKU. The SKU of the part in inventory. Example: SP-DI-001.
+entityRelationship site_inventory_stocks_part
+	label: site_inventory_stocks_part
+	lineageTag: c7c00978-831b-5f05-b9e8-c7e861ac5411
+	fromEntity: site_inventory
+	toEntity: spare_part
+
+	backingConfiguration
+		relationship: site_inventory_stocks_part_join
+
+/// Links technician_certification to technician using technician_certifications.TechnicianRef. Declared foreign key in solar_panel_large_schema.txt. TEXT. PK & FK -> technicians.TechNum. Reference to the technician. Example: T-101.
+entityRelationship technician_certification_for_technician
+	label: technician_certification_for_technician
+	lineageTag: 6b856af4-49f4-544c-a468-76f03406cfa8
+	fromEntity: technician_certification
+	toEntity: technician
+
+	backingConfiguration
+		relationship: technician_certification_for_technician_join
+
+/// Links technician_certification to certification using technician_certifications.CertificationRef. Declared foreign key in solar_panel_large_schema.txt. TEXT. PK & FK -> certifications.CertCode. Reference to the certification. Example: CERT-01.
+entityRelationship technician_certification_has_certificate
+	label: technician_certification_has_certificate
+	lineageTag: 7a9b6433-ff8c-5537-bc14-8a9ddbfeef5e
+	fromEntity: technician_certification
+	toEntity: certification
+
+	backingConfiguration
+		relationship: technician_certification_has_certificate_join
+
+/// Links training_session to certification using training_sessions.Ties_To_Cert. Declared foreign key in solar_panel_large_schema.txt. TEXT. FK -> certifications.CertCode. The certification this training is associated with. Example: CERT-01.
+entityRelationship training_session_for_certification
+	label: training_session_for_certification
+	lineageTag: 480599ab-798a-5f36-952b-a8ebc5d3f0fb
+	fromEntity: training_session
+	toEntity: certification
+
+	backingConfiguration
+		relationship: training_session_for_certification_join
+
+/// Links session_attendance to technician using session_attendance.AttendeeNum. Declared foreign key in solar_panel_large_schema.txt. TEXT. PK & FK -> technicians.TechNum. The technician attending the session. Example: T-101.
+entityRelationship session_attendance_for_technician
+	label: session_attendance_for_technician
+	lineageTag: e08d9b00-8906-556d-8c48-f1291bdc9b25
+	fromEntity: session_attendance
+	toEntity: technician
+
+	backingConfiguration
+		relationship: session_attendance_for_technician_join
+
+/// Links session_attendance to training_session using session_attendance.CourseRef. Declared foreign key in solar_panel_large_schema.txt. TEXT. PK & FK -> training_sessions.SessionTag. The training session being attended. Example: SESS-03.
+entityRelationship session_attendance_for_training
+	label: session_attendance_for_training
+	lineageTag: d9948c55-7b7f-54ee-aeef-994da44a3d60
+	fromEntity: session_attendance
+	toEntity: training_session
+
+	backingConfiguration
+		relationship: session_attendance_for_training_join
+
+/// Links safety_incident_report to technician using SafetyIncidentReports.reporter_ref. Declared foreign key in solar_panel_large_schema.txt. TEXT. Technician who reported the incident.
+entityRelationship safety_incident_has_reporter
+	label: safety_incident_has_reporter
+	lineageTag: 090c962d-48e8-5571-822f-6265ea89deee
+	fromEntity: safety_incident_report
+	toEntity: technician
+
+	backingConfiguration
+		relationship: safety_incident_has_reporter_join
+
+/// Links safety_corrective_action to safety_incident_report using SafetyCorrectiveActions.incident_ref. Declared foreign key in solar_panel_large_schema.txt. TEXT. FK to SafetyIncidentReports.
+entityRelationship safety_action_for_incident
+	label: safety_action_for_incident
+	lineageTag: 6639276d-9e28-5f0c-8fd1-c823e49cc77b
+	fromEntity: safety_corrective_action
+	toEntity: safety_incident_report
+
+	backingConfiguration
+		relationship: safety_action_for_incident_join
+
+/// Links work_order to technician using work_orders.AssignedTechnician. Declared foreign key in solar_panel_large_schema.txt. TEXT. FK -> technicians.TechNum. The technician assigned to the work order. Example: T-101.
+entityRelationship work_order_has_assigned_technician
+	label: work_order_has_assigned_technician
+	lineageTag: baff766c-3424-5837-bb27-9a8de71113c5
+	fromEntity: work_order
+	toEntity: technician
+
+	backingConfiguration
+		relationship: work_order_has_assigned_technician_join
+
+/// Links work_order to technician using work_orders.Creator. Declared foreign key in solar_panel_large_schema.txt. TEXT. FK -> technicians.TechNum. The person who created the work order. Example: T-101.
+entityRelationship work_order_has_creator
+	label: work_order_has_creator
+	lineageTag: cd726039-fd96-543a-8fb3-1217fa0ad215
+	fromEntity: work_order
+	toEntity: technician
+
+	backingConfiguration
+		relationship: work_order_has_creator_join
+
+/// Links work_order to alert using work_orders.TriggeringAlert. Declared foreign key in solar_panel_large_schema.txt. TEXT. FK -> alert.snapalrt. The alert that triggered this work order, if any. Example: PV937101.
+entityRelationship work_order_triggered_by_alert
+	label: work_order_triggered_by_alert
+	lineageTag: a4575d07-4bda-5f7a-9414-b162cc46c6c3
+	fromEntity: work_order
+	toEntity: alert
+
+	backingConfiguration
+		relationship: work_order_triggered_by_alert_join
+
+/// Links battery_storage_unit to asset_manufacturer using BatteryStorageUnits.manufacturer_ref. Relationship documented in the source column meaning. TEXT. Foreign key reference to asset_manufacturers. Unique values: MFR-01, MFR-03, MFR-05.
+entityRelationship battery_unit_has_manufacturer
+	label: battery_unit_has_manufacturer
+	lineageTag: 4df43615-ec3e-5ce7-9e02-b385402eed1d
+	fromEntity: battery_storage_unit
+	toEntity: asset_manufacturer
+
+	backingConfiguration
+		relationship: battery_unit_has_manufacturer_join
+
+/// Links drone_flight_log to technician using DroneFlightLogs.pilot_ref. Relationship documented in the source column meaning. TEXT. FK reference to technicians (TechNum) who piloted the drone. **NULL means Autonomous/Automated flight.** Unique values: T-101, T-102, T-103.
+entityRelationship drone_flight_has_pilot
+	label: drone_flight_has_pilot
+	lineageTag: 074d4273-dd0f-59e7-8d7b-5ff25baf5c05
+	fromEntity: drone_flight_log
+	toEntity: technician
+
+	backingConfiguration
+		relationship: drone_flight_has_pilot_join
+
+/// Links safety_incident_report to plant using SafetyIncidentReports.site_ref. Relationship documented in the source column meaning. TEXT. FK Reference to plants.sitekey. Unique values: SP9227, SP6740, SP7738.
+entityRelationship safety_incident_at_plant
+	label: safety_incident_at_plant
+	lineageTag: b5cb292d-70de-584f-a5fc-180837825ff7
+	fromEntity: safety_incident_report
+	toEntity: plant
+
+	backingConfiguration
+		relationship: safety_incident_at_plant_join
+
+/// Links supply_chain_shipment to plant using SupplyChainShipments.destination_plant_ref. Relationship documented in the source column meaning. TEXT. FK to plants.sitekey, destination of goods. Unique values: SP9227, SP6740, SP7738.
+entityRelationship shipment_to_destination_plant
+	label: shipment_to_destination_plant
+	lineageTag: 788e24bb-b632-5d1a-bcce-1f3fad946931
+	fromEntity: supply_chain_shipment
+	toEntity: plant
+
+	backingConfiguration
+		relationship: shipment_to_destination_plant_join
+
+/// Links warranty_claim_filing to asset_manufacturer using WarrantyClaimFilings.manufacturer_ref. Relationship documented in the source column meaning. TEXT. FK to asset_manufacturers.MfrCode. Unique values: MFR-01, MFR-02.
+entityRelationship warranty_claim_to_manufacturer
+	label: warranty_claim_to_manufacturer
+	lineageTag: 500d2705-c9a7-5016-bf2e-c076ea9d079c
+	fromEntity: warranty_claim_filing
+	toEntity: asset_manufacturer
+
+	backingConfiguration
+		relationship: warranty_claim_to_manufacturer_join
+
+/// Links safety_corrective_action to technician using SafetyCorrectiveActions.approver_ref. Relationship documented in the source column meaning. TEXT. Manager who approved the plan. Unique values: T-101, T-103.
+entityRelationship safety_action_has_approver
+	label: safety_action_has_approver
+	lineageTag: 50907113-0f37-55fb-9faa-eb7aedd079cf
+	fromEntity: safety_corrective_action
+	toEntity: technician
+
+	backingConfiguration
+		relationship: safety_action_has_approver_join
+
+/// Links a plant to every panel model assigned through plant_panel_model. Uses the declared foreign keys plant_panel_model.sitelink -> plants.sitekey and plant_panel_model.modlink -> panel_models.modkey. This junction membership is separate from the existing plant_has_panel_model relationship based on plants.modhook.
+entityRelationship plant_uses_panel_model
+	label: plant_uses_panel_model
+	lineageTag: 786b3c42-a445-51d3-9e18-853af5d68e0f
+	fromEntity: plant
+	toEntity: panel_model
+
+	backingConfiguration
+		type: table
+		table: plant_panel_model_link
+		fromRelationship: plant_panel_membership_site_join
+		toRelationship: plant_panel_membership_model_join
+

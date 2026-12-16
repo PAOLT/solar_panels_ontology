@@ -15,6 +15,25 @@ ref table operational_metric
 ref table mechanical_condition
 ref table environmental_condition
 ref table alert
+ref table work_order_update
+ref table work_order_procedure
+ref table maintenance_procedure
+ref table claim_appeal_document
+ref table warranty_claim_filing
+ref table work_order_part_usage
+ref table spare_part
+ref table asset_manufacturer
+ref table supply_chain_shipment
+ref table shipment_tracking_update
+ref table site_inventory
+ref table technician
+ref table technician_certification
+ref table certification
+ref table training_session
+ref table session_attendance
+ref table safety_incident_report
+ref table safety_corrective_action
+ref table plant_panel_model_link
 
 ref entity plant
 ref entity panel_model
@@ -31,6 +50,24 @@ ref entity operational_metric
 ref entity mechanical_condition
 ref entity environmental_condition
 ref entity alert
+ref entity work_order_update
+ref entity work_order_procedure
+ref entity maintenance_procedure
+ref entity claim_appeal_document
+ref entity warranty_claim_filing
+ref entity work_order_part_usage
+ref entity spare_part
+ref entity asset_manufacturer
+ref entity supply_chain_shipment
+ref entity shipment_tracking_update
+ref entity site_inventory
+ref entity technician
+ref entity technician_certification
+ref entity certification
+ref entity training_session
+ref entity session_attendance
+ref entity safety_incident_report
+ref entity safety_corrective_action
 
 ref namespace default
 

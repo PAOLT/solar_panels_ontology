@@ -1,0 +1,50 @@
+table technician_certification
+	lineageTag: 5ce49ddd-14d9-591e-a39d-267ab2a14daf
+
+	column TechnicianRef
+		dataType: string
+		lineageTag: 8d731558-3311-5a48-8a42-e28e23922f34
+		sourceColumn: TechnicianRef
+
+	column CertificationRef
+		dataType: string
+		lineageTag: e2103969-0c76-54a6-8d20-b1125d9f636a
+		sourceColumn: CertificationRef
+
+	column issue_date
+		dataType: dateTime
+		lineageTag: 4b43eebe-431c-5dd3-8440-22503c7e13fe
+		sourceColumn: issue_date
+
+	column EXPIRY
+		dataType: dateTime
+		lineageTag: e9d6e3c6-1c8b-5873-8e07-fdc869c31690
+		sourceColumn: EXPIRY
+
+	column verification_path
+		dataType: string
+		lineageTag: 27295a1f-e3f7-5b14-9a77-7d4dbb9207bb
+		sourceColumn: verification_path
+
+	column ontology_entity_key
+		dataType: string
+		lineageTag: a42bb727-9137-5505-9d7f-43aa5d7e4a06
+		sourceColumn: ontology_entity_key
+
+	partition technician_certification = entity
+		mode: directLake
+		source
+			entityName: technician_certifications
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

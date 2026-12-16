@@ -1,0 +1,134 @@
+/// A carrier tracking event for a shipment, with update time, scanned location, status and message, revised delivery estimate, transport leg, delay reason, and available cargo sensor readings.
+entity shipment_tracking_update
+	lineageTag: 92c34d4b-1ada-56b6-bd6c-d17fceb5d3ed
+	backingTable: shipment_tracking_update
+	keyProperty: tracking_update_id
+
+	/// TEXT. Unique ID for the tracking event.
+	property tracking_update_id
+		dataType: string
+		lineageTag: b3969090-9675-5fb8-a115-8119804195d0
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.tracking_update_id
+
+	/// TEXT. FK to SupplyChainShipments.
+	property shipment_id
+		dataType: string
+		lineageTag: e4fb85f3-888a-54ba-ae5f-882d8cf1d91c
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.shipment_ref
+
+	/// TEXT. City where shipment was scanned. Unique values: Shanghai, Los Angeles, Memphis, Rotterdam, Dallas.
+	property location_city
+		dataType: string
+		lineageTag: e2faa294-188b-5de8-9534-8aba29b9e594
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.location_city
+
+	/// TEXT. Country code. Unique values: CN, US, NL, DE.
+	property location_country_code
+		dataType: string
+		lineageTag: f85db483-9c60-5118-9ddd-4b45404a745a
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.location_country
+
+	/// TEXT. Carrier status code. Unique values: PU, AR, DP, DL, X.
+	property carrier_status_code
+		dataType: string
+		lineageTag: 26343af8-031d-5501-a946-8453d34c2d29
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.status_code
+
+	/// TEXT. Readable description (Picked Up, Arrived, Departed). Unique values: Picked Up, Arrived at Facility, Departed Facility, Delivered, Delay.
+	property status_description
+		dataType: string
+		lineageTag: 1602c33f-34f5-544d-8804-9d92609463ed
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.status_description
+
+	/// TEXT. Raw message from carrier API.
+	property carrier_message
+		dataType: string
+		lineageTag: 11af2304-e232-5faa-b507-b97c2d566a77
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.carrier_message
+
+	/// REAL. GPS Latitude (if live tracking). **NULL means Not available.** Example: 34.0.
+	property gps_latitude
+		dataType: double
+		lineageTag: 074137da-2d64-5f68-9f2f-2e257a73d0ee
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.gps_lat
+
+	/// REAL. GPS Longitude (if live tracking). **NULL means Not available.** Example: -118.0.
+	property gps_longitude
+		dataType: double
+		lineageTag: d92368f0-a1a8-5aa2-abe6-e52fe5b6dab0
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.gps_lon
+
+	/// TEXT. Name if signed for at this step. **NULL means Not a delivery step.**
+	property signed_by
+		dataType: string
+		lineageTag: 9f1cff49-a38b-5b16-97cb-3e36f87d7831
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.signed_by
+
+	/// REAL. Cargo temp if monitored. **NULL means No sensor.** Example: 20.
+	property cargo_temperature_c
+		dataType: double
+		lineageTag: 9011c9ed-f404-5b1e-bac2-d624ce7ebefa
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.temperature_c
+
+	/// REAL. Impact force recorded. **NULL means No sensor.** Example: 0.5.
+	property shock_g_force
+		dataType: double
+		lineageTag: 35a7022f-f6b5-556a-9df9-22dbe4c2029a
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.shock_g_force
+
+	/// TEXT. Mode at this leg (Air, Ocean, Truck). Unique values: Truck, Ocean, Air, Rail.
+	property transport_mode
+		dataType: string
+		lineageTag: e096b9dc-34ca-59c5-aec4-ce980943ee17
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.transport_mode
+
+	/// TEXT. Vehicle ID. **NULL means data unavailable.**
+	property vehicle_identifier
+		dataType: string
+		lineageTag: 92627c36-3aa1-566b-a04c-92c20a79f27b
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.vessel_flight_number
+
+	/// TEXT. Sorting facility ID.
+	property hub_facility_code
+		dataType: string
+		lineageTag: 91d4e786-9317-5ea4-8e61-7595d3f5f006
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.hub_facility_code
+
+	/// TEXT. Reason if status is Delay. **NULL means On time.** Unique values: Weather, Customs, Traffic.
+	property delay_reason
+		dataType: string
+		lineageTag: 886b04e1-ca3a-5f38-917d-cdeae2aff2e0
+
+		backingConfiguration
+			valueColumn: shipment_tracking_update.delay_reason
+

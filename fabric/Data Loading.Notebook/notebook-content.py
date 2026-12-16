@@ -47,6 +47,7 @@ spec.loader.exec_module(solar_panel_schemas)
 
 # CELL ********************
 
+# first round of tablesù
 table_names = [
     "plants",
     "plant_record",
@@ -65,6 +66,28 @@ table_names = [
     "mechanical_condition",
     "environmental_conditions",
     "alert"]
+
+# second round of tablesù
+table_names = [
+    "work_order_updates",
+    "work_order_procedures",
+    "maintenance_procedures",
+    "ClaimAppealDocuments",
+    "WarrantyClaimFilings",
+    "work_order_parts_usage",
+    "spare_parts",
+    "asset_manufacturers",
+    "SupplyChainShipments",
+    "ShipmentTrackingUpdates",
+    "site_inventory",
+    "technicians",
+    "technician_certifications",
+    "certifications",
+    "training_sessions",
+    "session_attendance",
+    "SafetyIncidentReports",
+    "SafetyCorrectiveActions"
+]
 
 csv_files_base = "Files/solar_panel_large"
 table_schemas = solar_panel_schemas.table_schemas

@@ -1,0 +1,62 @@
+/// The stock of a particular spare part at a solar plant, with on-hand quantity, reorder level, and restocking and inventory-check dates.
+entity site_inventory
+	lineageTag: ec8510cd-49a7-5d63-ab0b-5ddcef12ef2d
+	backingTable: site_inventory
+	keyProperty: site_inventory_key
+
+	/// TEXT. PK & FK -> plants.sitekey. The site where the inventory is located. Example: SP9227.
+	property plant_id
+		dataType: string
+		lineageTag: 8650e995-7bd2-5613-b2b9-d071659133ff
+
+		backingConfiguration
+			valueColumn: site_inventory.LocationTag
+
+	/// TEXT. PK & FK -> spare_parts.PartSKU. The SKU of the part in inventory. Example: SP-DI-001.
+	property part_sku
+		dataType: string
+		lineageTag: e2886ee4-8ae0-51ed-8505-59821419d0c9
+
+		backingConfiguration
+			valueColumn: site_inventory.StockItemSKU
+
+	/// BIGINT. The current quantity of the part on hand at the site. Example: 155.
+	property quantity_on_hand
+		dataType: int64
+		lineageTag: 854cb402-48a7-5a6d-9c45-85ba9d812d68
+
+		backingConfiguration
+			valueColumn: site_inventory.quantity
+
+	/// BIGINT. The inventory level at which a new order for the part should be placed. Example: 50.
+	property reorder_level
+		dataType: int64
+		lineageTag: 824b0d24-5261-5de0-9ccd-6b48235b101b
+
+		backingConfiguration
+			valueColumn: site_inventory.REORDER_LEVEL
+
+	/// DATE. The date the part was last restocked. Example: 2024-03-01.
+	property last_restock_date
+		dataType: dateTime
+		lineageTag: 79609640-374b-5682-8f96-914499a9ebd0
+
+		backingConfiguration
+			valueColumn: site_inventory.last_restock
+
+	/// DATE. The date the inventory level for this part was last physically checked. Example: 2024-05-01.
+	property last_checked_date
+		dataType: dateTime
+		lineageTag: cc104ed4-8e17-540f-b73b-83e7369164d3
+
+		backingConfiguration
+			valueColumn: site_inventory.LAST_CHECKED
+
+	/// Deterministic, unique entity key encoding the original composite primary key as a JSON array of strings in this order: LocationTag, StockItemSKU. Maintain this key when inserting or updating source records.
+	property site_inventory_key
+		dataType: string
+		lineageTag: f602b106-bfa7-529a-bfef-d9079eb9fdc9
+
+		backingConfiguration
+			valueColumn: site_inventory.ontology_entity_key
+

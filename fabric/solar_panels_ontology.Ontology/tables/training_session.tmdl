@@ -1,0 +1,85 @@
+table training_session
+	lineageTag: b1a83732-634b-52cb-ade8-fe83b457b8a6
+
+	column SessionTag
+		dataType: string
+		lineageTag: 5a2b588f-70ea-580b-b9a4-35c0f01f59a8
+		sourceColumn: SessionTag
+
+	column courseName
+		dataType: string
+		lineageTag: edc6961d-42ea-51d7-8623-0740f69caca0
+		sourceColumn: courseName
+
+	column COURSE_CODE
+		dataType: string
+		lineageTag: 00e7432d-459f-5b14-b4cd-8ed76bce63c7
+		sourceColumn: COURSE_CODE
+
+	column trainingType
+		dataType: string
+		lineageTag: 4ee2c997-00b7-5b3a-8282-9e034faa5509
+		sourceColumn: trainingType
+
+	column SESSION_DATE
+		dataType: dateTime
+		lineageTag: e6a589f6-5b64-5dc7-b99c-80cae7fc43aa
+		sourceColumn: SESSION_DATE
+
+	column duration_hours
+		dataType: string
+		lineageTag: 05c02160-fc3f-53cd-b042-abfd0873fdbb
+		sourceColumn: duration_hours
+
+	column LOCATION
+		dataType: string
+		lineageTag: 2aee0f33-1acd-5b78-90d6-205dc09cc444
+		sourceColumn: LOCATION
+
+	column instructor
+		dataType: string
+		lineageTag: 8bbf2fcd-eee9-509e-8915-f1ae208b9630
+		sourceColumn: instructor
+
+	column INSTRUCTOR_BIO
+		dataType: string
+		lineageTag: 56a2e6fb-0187-5f47-9370-8dde2e1ca4a8
+		sourceColumn: INSTRUCTOR_BIO
+
+	column provider
+		dataType: string
+		lineageTag: 9c48b551-e1b7-584d-8e10-29447e16b438
+		sourceColumn: provider
+
+	column MAX_ATTENDEES
+		dataType: int64
+		lineageTag: 20ddbadd-8f2d-59c4-8900-a7b420f7907f
+		sourceColumn: MAX_ATTENDEES
+
+	column cost_per_head
+		dataType: string
+		lineageTag: 125f1f7d-9e51-5f93-98ae-63dfb1fbea69
+		sourceColumn: cost_per_head
+
+	column Ties_To_Cert
+		dataType: string
+		lineageTag: cee13481-c3ae-5a11-a3ce-304b2b511647
+		sourceColumn: Ties_To_Cert
+
+	partition training_session = entity
+		mode: directLake
+		source
+			entityName: training_sessions
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

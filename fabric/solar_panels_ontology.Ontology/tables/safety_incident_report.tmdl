@@ -1,0 +1,105 @@
+table safety_incident_report
+	lineageTag: 96a199a4-ca00-5493-9601-7b501c6a1f0b
+
+	column incident_id
+		dataType: string
+		lineageTag: ff0ff2a8-bdbb-544c-bf54-76271cf7f635
+		sourceColumn: incident_id
+
+	column site_ref
+		dataType: string
+		lineageTag: a273f0e8-b8a5-5219-af5b-eec6ef8a101c
+		sourceColumn: site_ref
+
+	column reporter_ref
+		dataType: string
+		lineageTag: fe183c0a-7645-511a-9996-6dced77bc024
+		sourceColumn: reporter_ref
+
+	column severity_level
+		dataType: string
+		lineageTag: c8d7c0fc-cc7d-5a2e-8eac-43b65af0949b
+		sourceColumn: severity_level
+
+	column incident_type
+		dataType: string
+		lineageTag: c5648eb6-c685-5918-b677-8ce8f02a6bea
+		sourceColumn: incident_type
+
+	column involved_person_count
+		dataType: int64
+		lineageTag: cc7ef6c1-f228-581d-bf6a-af2314056a0a
+		sourceColumn: involved_person_count
+
+	column description_narrative
+		dataType: string
+		lineageTag: ea902430-08f6-5062-97c3-e3b96a097c2f
+		sourceColumn: description_narrative
+
+	column immediate_action_taken
+		dataType: string
+		lineageTag: 022d6990-c0d0-51ed-971e-9995ec3f0422
+		sourceColumn: immediate_action_taken
+
+	column medical_attention_required
+		dataType: boolean
+		lineageTag: 5491b392-a8a3-5e9a-bc0c-002f2fe5e661
+		sourceColumn: medical_attention_required
+
+	column osha_reportable
+		dataType: boolean
+		lineageTag: 37eba83f-3fbb-5bc8-8fd5-dd649fb61df1
+		sourceColumn: osha_reportable
+
+	column lost_time_hours
+		dataType: double
+		lineageTag: 94e95dd3-612f-5c6c-a400-8a5b33fd9f2d
+		sourceColumn: lost_time_hours
+
+	column equipment_damaged_id
+		dataType: string
+		lineageTag: d4cb7a68-5741-5a05-9695-a3f3f3f755c5
+		sourceColumn: equipment_damaged_id
+
+	column estimated_damage_cost_usd
+		dataType: double
+		lineageTag: 92baef62-0695-5d0f-b347-79b4b69f79bf
+		sourceColumn: estimated_damage_cost_usd
+
+	column weather_contribution_factor
+		dataType: string
+		lineageTag: 568ae9eb-5d3d-59b3-9961-2dfb24ca3da1
+		sourceColumn: weather_contribution_factor
+
+	column witness_statement_url
+		dataType: string
+		lineageTag: 16f9f130-c234-5efb-adf9-50823c1a83a3
+		sourceColumn: witness_statement_url
+
+	column investigation_status
+		dataType: string
+		lineageTag: 62473219-53b7-5499-87dd-9fc702d3ce77
+		sourceColumn: investigation_status
+
+	column root_cause_category
+		dataType: string
+		lineageTag: 57846598-3037-5465-b1b0-c3a91e468944
+		sourceColumn: root_cause_category
+
+	partition safety_incident_report = entity
+		mode: directLake
+		source
+			entityName: safetyincidentreports
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

@@ -1,0 +1,55 @@
+table site_inventory
+	lineageTag: acafb951-1082-5eb9-8ae6-45c95603ef22
+
+	column LocationTag
+		dataType: string
+		lineageTag: 77a2ab46-f550-5d05-926c-469a39defa81
+		sourceColumn: LocationTag
+
+	column StockItemSKU
+		dataType: string
+		lineageTag: cdc08af9-e791-5bf6-88b3-e0d6ecf0384c
+		sourceColumn: StockItemSKU
+
+	column quantity
+		dataType: int64
+		lineageTag: 5bf809c9-8b9a-5229-9ec2-1f0bae66b0e8
+		sourceColumn: quantity
+
+	column REORDER_LEVEL
+		dataType: int64
+		lineageTag: 2fff094d-13c5-522c-be73-1a83e7f20d9d
+		sourceColumn: REORDER_LEVEL
+
+	column last_restock
+		dataType: dateTime
+		lineageTag: 1ee399b9-3d9f-56fa-9bb2-f604d9f527d1
+		sourceColumn: last_restock
+
+	column LAST_CHECKED
+		dataType: dateTime
+		lineageTag: 5851ba2c-d545-53dc-a72a-2ad5209d6a04
+		sourceColumn: LAST_CHECKED
+
+	column ontology_entity_key
+		dataType: string
+		lineageTag: 6c38fc44-04fb-5a87-902a-ed9af5556da6
+		sourceColumn: ontology_entity_key
+
+	partition site_inventory = entity
+		mode: directLake
+		source
+			entityName: site_inventory
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

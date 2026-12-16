@@ -1,0 +1,100 @@
+table shipment_tracking_update
+	lineageTag: bd608b4c-9399-57c9-afd7-c56f10a27376
+
+	column tracking_update_id
+		dataType: string
+		lineageTag: ac7d6a29-aa04-5d22-9858-5600086823fb
+		sourceColumn: tracking_update_id
+
+	column shipment_ref
+		dataType: string
+		lineageTag: 65a51249-d63c-5aa3-8d8d-5171b9f44199
+		sourceColumn: shipment_ref
+
+	column location_city
+		dataType: string
+		lineageTag: 34059f0c-e703-50e7-ac0b-3170c0325d2d
+		sourceColumn: location_city
+
+	column location_country
+		dataType: string
+		lineageTag: 8da7d0bd-59d5-5054-bd3f-0b20ba8ebf91
+		sourceColumn: location_country
+
+	column status_code
+		dataType: string
+		lineageTag: 1266265c-01c4-5fad-b272-1245a0961754
+		sourceColumn: status_code
+
+	column status_description
+		dataType: string
+		lineageTag: 39108a5c-8c1e-540a-986d-f7549ab9bc93
+		sourceColumn: status_description
+
+	column carrier_message
+		dataType: string
+		lineageTag: f4aca6d3-3a86-5524-8445-6a1a1c161b19
+		sourceColumn: carrier_message
+
+	column gps_lat
+		dataType: double
+		lineageTag: f3a21a39-81ae-5f57-b424-03b797e86a0b
+		sourceColumn: gps_lat
+
+	column gps_lon
+		dataType: double
+		lineageTag: ef86a283-310b-56b7-aafe-c1decf16255e
+		sourceColumn: gps_lon
+
+	column signed_by
+		dataType: string
+		lineageTag: 83e8b2b4-0729-5378-864d-8768d42e009e
+		sourceColumn: signed_by
+
+	column temperature_c
+		dataType: double
+		lineageTag: 7a9cbdf1-0d24-5153-97aa-f0e8e0c1bcb1
+		sourceColumn: temperature_c
+
+	column shock_g_force
+		dataType: double
+		lineageTag: cdb7e774-d415-5583-a478-797a3b653b09
+		sourceColumn: shock_g_force
+
+	column transport_mode
+		dataType: string
+		lineageTag: 86642669-11f4-5a8f-b60c-de74e1228d17
+		sourceColumn: transport_mode
+
+	column vessel_flight_number
+		dataType: string
+		lineageTag: 297c3341-f91f-5799-9b92-36916b21e989
+		sourceColumn: vessel_flight_number
+
+	column hub_facility_code
+		dataType: string
+		lineageTag: acb4dae7-a2b9-55d0-843b-54fb144f8efc
+		sourceColumn: hub_facility_code
+
+	column delay_reason
+		dataType: string
+		lineageTag: a4acc213-45ca-508c-89b3-d47287f1e7b7
+		sourceColumn: delay_reason
+
+	partition shipment_tracking_update = entity
+		mode: directLake
+		source
+			entityName: shipmenttrackingupdates
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+

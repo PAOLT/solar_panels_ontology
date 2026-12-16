@@ -1,0 +1,126 @@
+/// A standardized maintenance procedure with its version, category, instructions, safety warnings, required tools, estimated effort, frequency, author, approver, and document reference.
+entity maintenance_procedure
+	lineageTag: f4c5a151-a12a-5ef2-a185-002ecd865ad4
+	backingTable: maintenance_procedure
+	keyProperty: procedure_id
+
+	/// TEXT. Unique identifier for a standardized maintenance procedure. Example: PROC-01.
+	property procedure_id
+		dataType: string
+		lineageTag: 9cf07ae3-0705-5a0c-b208-9a2a1782b940
+
+		backingConfiguration
+			valueColumn: maintenance_procedure.ProcedureCode
+
+	/// TEXT. The common name of the maintenance procedure. Example: Quarterly Inverter Check.
+	property procedure_name
+		dataType: string
+		lineageTag: 819b6f06-d884-53ee-81ed-49a1006a4475
+
+		backingConfiguration
+			valueColumn: maintenance_procedure.procedure_name
+
+	/// TEXT. The version number of the procedure document. Possible values: v1.0, v1.1, v1.2, v1.3, v1.5, v2.0, v2.1, v2.2, v3.0.
+	property procedure_version
+		dataType: string
+		lineageTag: d476cc91-8088-566e-bc05-9e59f6c7d76c
+
+		backingConfiguration
+			valueColumn: maintenance_procedure.proc_version
+
+	/// TEXT. The category of the maintenance activity. Possible values: Cleaning, Electrical, Mechanical, Safety Check.
+	property maintenance_category
+		dataType: string
+		lineageTag: 62753439-c60f-5f45-a5aa-646bfa4b6ade
+
+		backingConfiguration
+			valueColumn: maintenance_procedure.CATEGORY
+
+	/// TEXT. A brief description of what the procedure entails. Example: Visual and functional check of all central inverters.
+	property procedure_description
+		dataType: string
+		lineageTag: 6712e154-3e74-54cf-b6d0-66a0098cf4e9
+
+		backingConfiguration
+			valueColumn: maintenance_procedure.description
+
+	/// TEXT. A list of key safety warnings associated with the procedure. Example: including air filters and fan operation..
+	property safety_warnings
+		dataType: string
+		lineageTag: 9743ac5b-6c69-5278-93cf-e409f698ab59
+
+		backingConfiguration
+			valueColumn: maintenance_procedure.SAFETY_WARNINGS
+
+	/// TEXT. A list of tools and equipment required to perform the procedure. Example: High Voltage! Disconnect AC and DC sides before opening panels..
+	property required_tools
+		dataType: string
+		lineageTag: 8861b98e-883f-567d-be8c-215d53e97d83
+
+		backingConfiguration
+			valueColumn: maintenance_procedure.requiredTools
+
+	/// REAL. The estimated number of hours required to complete the procedure. Example: Multimeter; Infrared Thermometer; Torque Wrench.
+	property estimated_hours
+		dataType: string
+		lineageTag: 8b8018df-a81b-5002-9dca-dc44d07d7313
+
+		backingConfiguration
+			valueColumn: maintenance_procedure.ESTIMATED_HOURS
+
+	/// BIGINT. The recommended interval in days between performances of this procedure. Possible values: 1095.0, 180.0, 1825.0, 30.0, 365.0, 730.0, 8.0, 90.0.
+	property frequency_days
+		dataType: string
+		lineageTag: 53def981-0b90-50d9-b15f-e2f54e50e0af
+
+		backingConfiguration
+			valueColumn: maintenance_procedure.frequency_in_days
+
+	/// TEXT. FK -> technicians.TechNum. The technician who authored the procedure. Example: T-141.
+	property author_technician_id
+		dataType: string
+		lineageTag: 79899a3c-1a20-50ba-a128-8123840e0cee
+
+		backingConfiguration
+			valueColumn: maintenance_procedure.Author_Ref
+
+	/// TEXT. FK -> technicians.TechNum. The senior technician or manager who approved the procedure. Possible values: T-101, T-102, T-103, T-104, T-105, T-106, T-107, T-109.
+	property approver_technician_id
+		dataType: string
+		lineageTag: e0d3d97f-7f3f-5bb2-87ea-5cbddc906140
+
+		backingConfiguration
+			valueColumn: maintenance_procedure.Approver_Ref
+
+	/// BOOLEAN. A flag indicating if the procedure is currently in use. Possible values: False, True.
+	property is_active
+		dataType: boolean
+		lineageTag: 1d602365-3274-5d74-858d-c6f2501981a7
+
+		backingConfiguration
+			valueColumn: maintenance_procedure.IS_ACTIVE
+
+	/// DATE. The date the procedure was first created. Example: 2021-01-10.
+	property creation_date
+		dataType: dateTime
+		lineageTag: bf0d69af-64b8-58f9-ac3e-94c02accd5d0
+
+		backingConfiguration
+			valueColumn: maintenance_procedure.creation_date
+
+	/// DATE. The date the procedure was last revised. Example: 2024-03-05.
+	property last_revision_date
+		dataType: dateTime
+		lineageTag: e8ffcc90-fc40-58cc-af8a-7e889e8d606f
+
+		backingConfiguration
+			valueColumn: maintenance_procedure.LAST_REVISION
+
+	/// TEXT. A URL or file path to the full procedure document. Example: /docs/proc01.pdf.
+	property document_url
+		dataType: string
+		lineageTag: d8c216ff-2ae4-5802-ba51-fc3ac5a0d04e
+
+		backingConfiguration
+			valueColumn: maintenance_procedure.doc_url
+

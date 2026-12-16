@@ -1,0 +1,45 @@
+table work_order_procedure
+	lineageTag: 3bda8216-afa5-5284-8924-bd6a59a063c7
+
+	column WorkOrderLink
+		dataType: string
+		lineageTag: 7baf0e02-19d5-525c-b444-c54e5f79ec75
+		sourceColumn: WorkOrderLink
+
+	column ProcedureLink
+		dataType: string
+		lineageTag: 126701d8-f0b2-5c6c-9e79-c6c7f4edfbd9
+		sourceColumn: ProcedureLink
+
+	column executionStatus
+		dataType: string
+		lineageTag: 2cbb87e4-629a-5f96-bfea-25f7428459cf
+		sourceColumn: executionStatus
+
+	column NOTES
+		dataType: string
+		lineageTag: 62007337-cbc8-5b16-85bb-69df266d5045
+		sourceColumn: NOTES
+
+	column ontology_entity_key
+		dataType: string
+		lineageTag: d4581867-eb6e-5c54-8026-e2c97474dfeb
+		sourceColumn: ontology_entity_key
+
+	partition work_order_procedure = entity
+		mode: directLake
+		source
+			entityName: work_order_procedures
+			schemaName: dbo
+			expressionSource: DatabaseQuery
+
+		annotation ONT_WorkspaceId = 00000000-0000-0000-0000-000000000000
+
+		annotation ONT_ItemId = 3ac563a6-cbca-ad5f-44fe-8d53ba57e7db
+
+		annotation ONT_ItemKind = Lakehouse
+
+		annotation ONT_WorkspaceName = WORKSPACE_NAME_PLACEHOLDER
+
+		annotation ONT_ItemName = ONT_ALM_ITEM_NAME
+
