@@ -1,0 +1,56 @@
+table work_order_parts_usage
+	lineageTag: a4604dd0-8c7c-4d82-8785-f96e5f12dc7d
+	sourceLineageTag: [dbo].[work_order_parts_usage]
+
+	column WorkOrderRef
+		dataType: string
+		lineageTag: 54fd46ae-23cf-4e5e-a7eb-7a2f408a6966
+		sourceLineageTag: WorkOrderRef
+		summarizeBy: none
+		sourceColumn: WorkOrderRef
+
+		annotation SummarizationSetBy = Automatic
+
+	column PartRef
+		dataType: string
+		lineageTag: 92c87d19-6e12-4363-b67c-571069c5b40e
+		sourceLineageTag: PartRef
+		summarizeBy: none
+		sourceColumn: PartRef
+
+		annotation SummarizationSetBy = Automatic
+
+	column quantity_used
+		dataType: string
+		lineageTag: a87320f1-be15-4188-9385-796bbaf83e4d
+		sourceLineageTag: quantity_used
+		summarizeBy: none
+		sourceColumn: quantity_used
+
+		annotation SummarizationSetBy = Automatic
+
+	column COST_AT_TIME
+		dataType: string
+		lineageTag: fc0948a6-9d3a-4275-aa81-87fbf93b48db
+		sourceLineageTag: COST_AT_TIME
+		summarizeBy: none
+		sourceColumn: COST_AT_TIME
+
+		annotation SummarizationSetBy = Automatic
+
+	column ontology_entity_key
+		dataType: string
+		lineageTag: 10c2b60d-9939-4881-9390-62033d717f24
+		sourceLineageTag: ontology_entity_key
+		summarizeBy: none
+		sourceColumn: ontology_entity_key
+
+		annotation SummarizationSetBy = Automatic
+
+	partition work_order_parts_usage = entity
+		mode: directLake
+		source
+			entityName: work_order_parts_usage
+			schemaName: dbo
+			expressionSource: 'DirectLake - solar_panels_data'
+

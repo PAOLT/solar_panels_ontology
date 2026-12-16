@@ -1,0 +1,140 @@
+table spare_parts
+	lineageTag: 1135c52a-b120-4f06-8a69-5ca589b90870
+	sourceLineageTag: [dbo].[spare_parts]
+
+	column PartSKU
+		dataType: string
+		lineageTag: a11e2be8-8d8a-44de-9fa4-18f36ccf4024
+		sourceLineageTag: PartSKU
+		summarizeBy: none
+		sourceColumn: PartSKU
+
+		annotation SummarizationSetBy = Automatic
+
+	column Manufacturer_Code
+		dataType: string
+		lineageTag: 53f372bf-9c04-45d7-9330-4dca3e202174
+		sourceLineageTag: Manufacturer_Code
+		summarizeBy: none
+		sourceColumn: Manufacturer_Code
+
+		annotation SummarizationSetBy = Automatic
+
+	column part_name
+		dataType: string
+		lineageTag: 22374c83-5c8d-40e7-aa25-af716ca94c89
+		sourceLineageTag: part_name
+		summarizeBy: none
+		sourceColumn: part_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column DESCRIPTION
+		dataType: string
+		lineageTag: 7bcf73c3-6e8a-4892-a16b-8497898ad8c7
+		sourceLineageTag: DESCRIPTION
+		summarizeBy: none
+		sourceColumn: DESCRIPTION
+
+		annotation SummarizationSetBy = Automatic
+
+	column category
+		dataType: string
+		lineageTag: 97e22caf-b35d-4001-8516-d962282548d2
+		sourceLineageTag: category
+		summarizeBy: none
+		sourceColumn: category
+
+		annotation SummarizationSetBy = Automatic
+
+	column UNIT_COST
+		dataType: string
+		lineageTag: 843db571-e316-4846-be51-acede5474721
+		sourceLineageTag: UNIT_COST
+		summarizeBy: none
+		sourceColumn: UNIT_COST
+
+		annotation SummarizationSetBy = Automatic
+
+	column shelf_life_months
+		dataType: string
+		lineageTag: c25ba5d0-7342-40fd-b51a-a705d004dd45
+		sourceLineageTag: shelf_life_months
+		summarizeBy: none
+		sourceColumn: shelf_life_months
+
+		annotation SummarizationSetBy = Automatic
+
+	column storage_bin
+		dataType: string
+		lineageTag: 1f7c110a-06f2-43d1-827d-c68139d4ad58
+		sourceLineageTag: storage_bin
+		summarizeBy: none
+		sourceColumn: storage_bin
+
+		annotation SummarizationSetBy = Automatic
+
+	column LEAD_TIME_DAYS
+		dataType: string
+		lineageTag: d7e6693a-221f-4c54-956e-4f0789f2fece
+		sourceLineageTag: LEAD_TIME_DAYS
+		summarizeBy: none
+		sourceColumn: LEAD_TIME_DAYS
+
+		annotation SummarizationSetBy = Automatic
+
+	column min_order_qty
+		dataType: string
+		lineageTag: 0c148118-03fe-4201-b6b0-554b2aec0823
+		sourceLineageTag: min_order_qty
+		summarizeBy: none
+		sourceColumn: min_order_qty
+
+		annotation SummarizationSetBy = Automatic
+
+	column is_hazardous
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: e3363c59-dab2-43d6-adc1-fac21b928102
+		sourceLineageTag: is_hazardous
+		summarizeBy: none
+		sourceColumn: is_hazardous
+
+		annotation SummarizationSetBy = Automatic
+
+	column created_ts
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 5b9fa9e9-f1c0-45e1-951c-ec98127dbae0
+		sourceLineageTag: created_ts
+		summarizeBy: none
+		sourceColumn: created_ts
+
+		annotation SummarizationSetBy = Automatic
+
+	column last_modified_ts
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: ee8c30fe-745c-4427-bbd4-9b328bb88a7b
+		sourceLineageTag: last_modified_ts
+		summarizeBy: none
+		sourceColumn: last_modified_ts
+
+		annotation SummarizationSetBy = Automatic
+
+	column physical_properties
+		dataType: string
+		lineageTag: e9864fc2-d125-4b47-b8c0-78f514bf738a
+		sourceLineageTag: physical_properties
+		summarizeBy: none
+		sourceColumn: physical_properties
+
+		annotation SummarizationSetBy = Automatic
+
+	partition spare_parts = entity
+		mode: directLake
+		source
+			entityName: spare_parts
+			schemaName: dbo
+			expressionSource: 'DirectLake - solar_panels_data'
+

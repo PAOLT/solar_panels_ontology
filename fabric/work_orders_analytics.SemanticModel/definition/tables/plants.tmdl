@@ -1,0 +1,145 @@
+table plants
+	lineageTag: 3ae19741-3652-4b49-a3f8-52652cd08c2b
+	sourceLineageTag: [dbo].[plants]
+
+	column sitekey
+		dataType: string
+		lineageTag: 9875bcfd-dc98-43e9-95f4-a2fdd9c8eb75
+		sourceLineageTag: sitekey
+		summarizeBy: none
+		sourceColumn: sitekey
+
+		annotation SummarizationSetBy = Automatic
+
+	column sitelabel
+		dataType: string
+		lineageTag: d751a041-0dd3-499e-8543-25952b5a9cdf
+		sourceLineageTag: sitelabel
+		summarizeBy: none
+		sourceColumn: sitelabel
+
+		annotation SummarizationSetBy = Automatic
+
+	column cap_mw
+		dataType: double
+		lineageTag: 6e1ca2a6-a20e-4cc2-9c3a-7a19fafce66f
+		sourceLineageTag: cap_mw
+		summarizeBy: sum
+		sourceColumn: cap_mw
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column goliveon
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 3d5fc468-fa4b-49fc-ab08-42e433807aae
+		sourceLineageTag: goliveon
+		summarizeBy: none
+		sourceColumn: goliveon
+
+		annotation SummarizationSetBy = Automatic
+
+	column modhook
+		dataType: string
+		lineageTag: 24c584ff-f09c-4b5c-b37d-ccf7595ab5fe
+		sourceLineageTag: modhook
+		summarizeBy: none
+		sourceColumn: modhook
+
+		annotation SummarizationSetBy = Automatic
+
+	column tiltdeg
+		dataType: double
+		lineageTag: 0d9229f6-324a-452e-bbb8-4f7f25912192
+		sourceLineageTag: tiltdeg
+		summarizeBy: sum
+		sourceColumn: tiltdeg
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column azmdeg
+		dataType: double
+		lineageTag: 4818bfab-d997-476c-9a92-27f879454c8a
+		sourceLineageTag: azmdeg
+		summarizeBy: sum
+		sourceColumn: azmdeg
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column recyclenote
+		dataType: string
+		lineageTag: 61fbc55e-f98e-4103-a0c6-5557024fe46d
+		sourceLineageTag: recyclenote
+		summarizeBy: none
+		sourceColumn: recyclenote
+
+		annotation SummarizationSetBy = Automatic
+
+	column docstate
+		dataType: string
+		lineageTag: 7d22832c-9cc2-4518-be69-c9acb7624d2b
+		sourceLineageTag: docstate
+		summarizeBy: none
+		sourceColumn: docstate
+
+		annotation SummarizationSetBy = Automatic
+
+	column warrstate
+		dataType: string
+		lineageTag: b147acfc-d85f-452d-b5d4-0fecc8bd301f
+		sourceLineageTag: warrstate
+		summarizeBy: none
+		sourceColumn: warrstate
+
+		annotation SummarizationSetBy = Automatic
+
+	column warrclaims
+		dataType: int64
+		formatString: 0
+		lineageTag: b00e9544-549d-4476-9786-ecac297720b3
+		sourceLineageTag: warrclaims
+		summarizeBy: sum
+		sourceColumn: warrclaims
+
+		annotation SummarizationSetBy = Automatic
+
+	column insurstate
+		dataType: string
+		lineageTag: 43f51e19-048d-4c35-bc22-05cc9cc3a105
+		sourceLineageTag: insurstate
+		summarizeBy: none
+		sourceColumn: insurstate
+
+		annotation SummarizationSetBy = Automatic
+
+	column complyflag
+		dataType: string
+		lineageTag: ce2ebba3-975a-4243-8e67-27487eab26dc
+		sourceLineageTag: complyflag
+		summarizeBy: none
+		sourceColumn: complyflag
+
+		annotation SummarizationSetBy = Automatic
+
+	column envtag
+		dataType: string
+		lineageTag: 80b47d64-ca2f-4253-86c8-4f158faa775b
+		sourceLineageTag: envtag
+		summarizeBy: none
+		sourceColumn: envtag
+
+		annotation SummarizationSetBy = Automatic
+
+	partition plants = entity
+		mode: directLake
+		source
+			entityName: plants
+			schemaName: dbo
+			expressionSource: 'DirectLake - solar_panels_data'
+

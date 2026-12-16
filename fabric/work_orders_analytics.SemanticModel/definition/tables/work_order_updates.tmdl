@@ -1,0 +1,76 @@
+table work_order_updates
+	lineageTag: 7d307823-88b2-4381-8062-19a33f158a12
+	sourceLineageTag: [dbo].[work_order_updates]
+
+	column UpdateIndex
+		dataType: int64
+		formatString: 0
+		lineageTag: 7de88e56-5a13-42ae-852b-67f7ac35cbcb
+		sourceLineageTag: UpdateIndex
+		summarizeBy: sum
+		sourceColumn: UpdateIndex
+
+		annotation SummarizationSetBy = Automatic
+
+	column ReferenceOrder
+		dataType: string
+		lineageTag: bd2b7640-f2a6-4aea-a0e6-f3d264e532df
+		sourceLineageTag: ReferenceOrder
+		summarizeBy: none
+		sourceColumn: ReferenceOrder
+
+		annotation SummarizationSetBy = Automatic
+
+	column update_ts
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 97538eb1-ea82-40e5-a78b-d979dcd0f5a1
+		sourceLineageTag: update_ts
+		summarizeBy: none
+		sourceColumn: update_ts
+
+		annotation SummarizationSetBy = Automatic
+
+	column AuthorRef
+		dataType: string
+		lineageTag: ae47b078-8430-420b-98c1-bbf6b551f660
+		sourceLineageTag: AuthorRef
+		summarizeBy: none
+		sourceColumn: AuthorRef
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMMENT
+		dataType: string
+		lineageTag: 0141443b-c1ec-446f-b027-4b9a98a4ac4f
+		sourceLineageTag: COMMENT
+		summarizeBy: none
+		sourceColumn: COMMENT
+
+		annotation SummarizationSetBy = Automatic
+
+	column previousStatus
+		dataType: string
+		lineageTag: 8023b001-b424-4959-8e3e-642ddf527386
+		sourceLineageTag: previousStatus
+		summarizeBy: none
+		sourceColumn: previousStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column NEW_STATUS
+		dataType: string
+		lineageTag: 8b5157b9-d64d-4dcb-bb6e-a70bed6e3a15
+		sourceLineageTag: NEW_STATUS
+		summarizeBy: none
+		sourceColumn: NEW_STATUS
+
+		annotation SummarizationSetBy = Automatic
+
+	partition work_order_updates = entity
+		mode: directLake
+		source
+			entityName: work_order_updates
+			schemaName: dbo
+			expressionSource: 'DirectLake - solar_panels_data'
+

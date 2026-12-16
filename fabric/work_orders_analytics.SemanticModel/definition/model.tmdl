@@ -1,0 +1,24 @@
+model Model
+	culture: en-US
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: en-US
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["DirectLake - solar_panels_data"]
+
+annotation PBI_ProTooling = ["DirectLakeOnOneLakeInWeb","WebModelingEdit"]
+
+ref table alert
+ref table plants
+ref table spare_parts
+ref table technicians
+ref table work_order_parts_usage
+ref table work_order_procedures
+ref table work_order_updates
+ref table work_orders
+ref table maintenance_procedures
+

@@ -1,0 +1,178 @@
+table work_orders
+	lineageTag: c1f5dd1c-60d6-419d-b36e-728e91fa720a
+	sourceLineageTag: [dbo].[work_orders]
+
+	column OrderNum
+		dataType: string
+		lineageTag: f549944d-70fa-4b64-afe2-39691a7b6cc1
+		sourceLineageTag: OrderNum
+		summarizeBy: none
+		sourceColumn: OrderNum
+
+		annotation SummarizationSetBy = Automatic
+
+	column PlantRef
+		dataType: string
+		lineageTag: 266115f3-f4a8-4272-860f-e6c32918a92b
+		sourceLineageTag: PlantRef
+		summarizeBy: none
+		sourceColumn: PlantRef
+
+		annotation SummarizationSetBy = Automatic
+
+	column TriggeringAlert
+		dataType: string
+		lineageTag: 96cc91fc-373b-4075-8eca-e454992c5b1a
+		sourceLineageTag: TriggeringAlert
+		summarizeBy: none
+		sourceColumn: TriggeringAlert
+
+		annotation SummarizationSetBy = Automatic
+
+	column AssignedTechnician
+		dataType: string
+		lineageTag: 5ae7495e-3b9d-41ce-b5d5-cf87467fa5f0
+		sourceLineageTag: AssignedTechnician
+		summarizeBy: none
+		sourceColumn: AssignedTechnician
+
+		annotation SummarizationSetBy = Automatic
+
+	column Creator
+		dataType: string
+		lineageTag: 6ae8026f-46c3-4dcc-b014-dd50d2a49e8f
+		sourceLineageTag: Creator
+		summarizeBy: none
+		sourceColumn: Creator
+
+		annotation SummarizationSetBy = Automatic
+
+	column TITLE
+		dataType: string
+		lineageTag: 2eca9e26-686c-4b5d-89ba-b47830cc7acc
+		sourceLineageTag: TITLE
+		summarizeBy: none
+		sourceColumn: TITLE
+
+		annotation SummarizationSetBy = Automatic
+
+	column description
+		dataType: string
+		lineageTag: 953e2165-8d41-4dbd-9605-4887c7d6fabd
+		sourceLineageTag: description
+		summarizeBy: none
+		sourceColumn: description
+
+		annotation SummarizationSetBy = Automatic
+
+	column work_type
+		dataType: string
+		lineageTag: 96e656a0-1636-45e4-a345-915ce6fe7e15
+		sourceLineageTag: work_type
+		summarizeBy: none
+		sourceColumn: work_type
+
+		annotation SummarizationSetBy = Automatic
+
+	column STATUS
+		dataType: string
+		lineageTag: 59d23325-58c2-4611-b5f8-acd92320f683
+		sourceLineageTag: STATUS
+		summarizeBy: none
+		sourceColumn: STATUS
+
+		annotation SummarizationSetBy = Automatic
+
+	column priority
+		dataType: string
+		lineageTag: b643b84d-da6e-4bde-b13a-f73490810833
+		sourceLineageTag: priority
+		summarizeBy: none
+		sourceColumn: priority
+
+		annotation SummarizationSetBy = Automatic
+
+	column ROOT_CAUSE
+		dataType: string
+		lineageTag: e43b73b6-586b-43c5-afba-0de0858f9e0b
+		sourceLineageTag: ROOT_CAUSE
+		summarizeBy: none
+		sourceColumn: ROOT_CAUSE
+
+		annotation SummarizationSetBy = Automatic
+
+	column resolution
+		dataType: string
+		lineageTag: fc37c228-0b46-4b21-93a7-e7c1b7ffdc81
+		sourceLineageTag: resolution
+		summarizeBy: none
+		sourceColumn: resolution
+
+		annotation SummarizationSetBy = Automatic
+
+	column CREATED_TS
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 750261d6-3573-42fe-abf7-3c1cf55ea394
+		sourceLineageTag: CREATED_TS
+		summarizeBy: none
+		sourceColumn: CREATED_TS
+
+		annotation SummarizationSetBy = Automatic
+
+	column scheduled_start
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 71769951-8189-40ef-94fa-a97f12931fba
+		sourceLineageTag: scheduled_start
+		summarizeBy: none
+		sourceColumn: scheduled_start
+
+		annotation SummarizationSetBy = Automatic
+
+	column SCHEDULED_END
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 4944378e-4ca8-4d18-8bad-2b9cf5396c72
+		sourceLineageTag: SCHEDULED_END
+		summarizeBy: none
+		sourceColumn: SCHEDULED_END
+
+		annotation SummarizationSetBy = Automatic
+
+	column actual_start_ts
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: a0a52726-28b3-45ce-8080-8e94d2d804be
+		sourceLineageTag: actual_start_ts
+		summarizeBy: none
+		sourceColumn: actual_start_ts
+
+		annotation SummarizationSetBy = Automatic
+
+	column COMPLETED_TIMESTAMP
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 90168dc2-0e2e-48ad-9ff1-c68bae0e2b73
+		sourceLineageTag: COMPLETED_TIMESTAMP
+		summarizeBy: none
+		sourceColumn: COMPLETED_TIMESTAMP
+
+		annotation SummarizationSetBy = Automatic
+
+	column costing
+		dataType: string
+		lineageTag: e8c6c11d-c073-41f8-958d-3a2cd2dddfa9
+		sourceLineageTag: costing
+		summarizeBy: none
+		sourceColumn: costing
+
+		annotation SummarizationSetBy = Automatic
+
+	partition work_orders = entity
+		mode: directLake
+		source
+			entityName: work_orders
+			schemaName: dbo
+			expressionSource: 'DirectLake - solar_panels_data'
+

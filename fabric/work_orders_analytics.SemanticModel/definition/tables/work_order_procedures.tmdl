@@ -1,0 +1,56 @@
+table work_order_procedures
+	lineageTag: 9a314b69-d934-46b5-bcc1-77dbee89e6c2
+	sourceLineageTag: [dbo].[work_order_procedures]
+
+	column WorkOrderLink
+		dataType: string
+		lineageTag: 8da21b12-48ca-4f1d-b33a-02c0e6d6d684
+		sourceLineageTag: WorkOrderLink
+		summarizeBy: none
+		sourceColumn: WorkOrderLink
+
+		annotation SummarizationSetBy = Automatic
+
+	column ProcedureLink
+		dataType: string
+		lineageTag: 4b468cb9-12ad-4b84-8243-9a2bd01e1b81
+		sourceLineageTag: ProcedureLink
+		summarizeBy: none
+		sourceColumn: ProcedureLink
+
+		annotation SummarizationSetBy = Automatic
+
+	column executionStatus
+		dataType: string
+		lineageTag: 4ace689c-9846-4d29-b8db-542ee0e324e7
+		sourceLineageTag: executionStatus
+		summarizeBy: none
+		sourceColumn: executionStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column NOTES
+		dataType: string
+		lineageTag: 3df2b882-db31-4624-a115-ed197945067b
+		sourceLineageTag: NOTES
+		summarizeBy: none
+		sourceColumn: NOTES
+
+		annotation SummarizationSetBy = Automatic
+
+	column ontology_entity_key
+		dataType: string
+		lineageTag: b159f790-8d64-4c13-9d68-12a7d1e0443a
+		sourceLineageTag: ontology_entity_key
+		summarizeBy: none
+		sourceColumn: ontology_entity_key
+
+		annotation SummarizationSetBy = Automatic
+
+	partition work_order_procedures = entity
+		mode: directLake
+		source
+			entityName: work_order_procedures
+			schemaName: dbo
+			expressionSource: 'DirectLake - solar_panels_data'
+

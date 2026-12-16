@@ -1,0 +1,56 @@
+table alert
+	lineageTag: 18e4cc78-87c9-465b-a6c5-5a65de962f56
+	sourceLineageTag: [dbo].[alert]
+
+	column snapalrt
+		dataType: string
+		lineageTag: 2a203b2c-f6e8-4107-8c94-3e1e031ee850
+		sourceLineageTag: snapalrt
+		summarizeBy: none
+		sourceColumn: snapalrt
+
+		annotation SummarizationSetBy = Automatic
+
+	column alrtstate
+		dataType: string
+		lineageTag: b390bfd8-35d4-406e-8d74-f7506aa4c3aa
+		sourceLineageTag: alrtstate
+		summarizeBy: none
+		sourceColumn: alrtstate
+
+		annotation SummarizationSetBy = Automatic
+
+	column alrtcnt
+		dataType: string
+		lineageTag: fafc6fff-3d1a-4988-8884-4fc3dfcd6e9e
+		sourceLineageTag: alrtcnt
+		summarizeBy: none
+		sourceColumn: alrtcnt
+
+		annotation SummarizationSetBy = Automatic
+
+	column maintprio
+		dataType: string
+		lineageTag: 79b9ed73-0a07-4da7-9cdf-1819950973b5
+		sourceLineageTag: maintprio
+		summarizeBy: none
+		sourceColumn: maintprio
+
+		annotation SummarizationSetBy = Automatic
+
+	column replprio
+		dataType: string
+		lineageTag: bf06c18a-5cfe-427c-8dd5-4562a917998c
+		sourceLineageTag: replprio
+		summarizeBy: none
+		sourceColumn: replprio
+
+		annotation SummarizationSetBy = Automatic
+
+	partition alert = entity
+		mode: directLake
+		source
+			entityName: alert
+			schemaName: dbo
+			expressionSource: 'DirectLake - solar_panels_data'
+

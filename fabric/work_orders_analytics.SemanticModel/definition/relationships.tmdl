@@ -1,0 +1,51 @@
+relationship be6bc47f-a9e6-23fa-f2b2-f503c3968157
+	fromColumn: work_orders.Creator
+	toColumn: technicians.TechNum
+
+relationship 86420f9e-cf1a-b667-cac9-f683d4aebdc0
+	fromColumn: plants.sitekey
+	toColumn: work_orders.PlantRef
+
+relationship d15021bd-de9c-8a46-c4ea-3d2da043a37b
+	fromColumn: alert.snapalrt
+	toColumn: work_orders.TriggeringAlert
+
+relationship c933a86a-5fdc-af03-92f0-d2a0b8a8c671
+	fromColumn: technicians.TechNum
+	toColumn: work_orders.AssignedTechnician
+
+relationship a8d76da3-10fe-e954-918a-268e8c1f6e39
+	fromColumn: work_order_procedures.WorkOrderLink
+	toColumn: work_orders.OrderNum
+
+relationship c0afed2d-fa16-9cfb-6562-6f164b5c1df7
+	fromColumn: work_order_updates.ReferenceOrder
+	toColumn: work_orders.OrderNum
+
+relationship e611e8c3-0b45-a842-10d6-e7a9f7f1a150
+	fromColumn: work_order_parts_usage.WorkOrderRef
+	toColumn: work_orders.OrderNum
+
+relationship c5393fbc-0696-5351-dad9-44f7d2c2c88a
+	fromColumn: work_order_parts_usage.PartRef
+	toColumn: spare_parts.PartSKU
+
+relationship e2729673-49da-cef4-46c4-749d18742fd6
+	fromColumn: technicians.TechNum
+	toColumn: maintenance_procedures.Approver_Ref
+
+relationship 3fa67852-f765-f46d-646d-e5f5aeec96ff
+	isActive: false
+	fromColumn: technicians.TechNum
+	toColumn: maintenance_procedures.Author_Ref
+
+relationship 91f9189f-bf76-f508-798f-7ece913ccfa0
+	isActive: false
+	fromColumn: work_order_updates.AuthorRef
+	toColumn: technicians.TechNum
+
+relationship d00ce655-1938-5f51-50c4-d2def507794c
+	isActive: false
+	fromColumn: work_order_procedures.ProcedureLink
+	toColumn: maintenance_procedures.ProcedureCode
+

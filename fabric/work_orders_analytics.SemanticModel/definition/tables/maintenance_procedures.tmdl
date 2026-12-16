@@ -1,0 +1,149 @@
+table maintenance_procedures
+	lineageTag: fd67a56b-2ea5-4e73-8324-a5198b395736
+	sourceLineageTag: [dbo].[maintenance_procedures]
+
+	column ProcedureCode
+		dataType: string
+		lineageTag: d5a07f26-b04e-4165-9be3-08a6f1aeac18
+		sourceLineageTag: ProcedureCode
+		summarizeBy: none
+		sourceColumn: ProcedureCode
+
+		annotation SummarizationSetBy = Automatic
+
+	column procedure_name
+		dataType: string
+		lineageTag: 6ba03799-f94f-4425-acd0-f7cc10b3a784
+		sourceLineageTag: procedure_name
+		summarizeBy: none
+		sourceColumn: procedure_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column proc_version
+		dataType: string
+		lineageTag: eb4810d8-3602-43d2-9cba-62515e8167a5
+		sourceLineageTag: proc_version
+		summarizeBy: none
+		sourceColumn: proc_version
+
+		annotation SummarizationSetBy = Automatic
+
+	column CATEGORY
+		dataType: string
+		lineageTag: 12cec2f5-ccbb-499d-85d0-58c65130518a
+		sourceLineageTag: CATEGORY
+		summarizeBy: none
+		sourceColumn: CATEGORY
+
+		annotation SummarizationSetBy = Automatic
+
+	column description
+		dataType: string
+		lineageTag: eaf9d2dd-faa4-4a7b-9122-57ab5f0fa1d0
+		sourceLineageTag: description
+		summarizeBy: none
+		sourceColumn: description
+
+		annotation SummarizationSetBy = Automatic
+
+	column SAFETY_WARNINGS
+		dataType: string
+		lineageTag: a3ebd29e-d733-4a2d-ac4c-1e6f892a82c7
+		sourceLineageTag: SAFETY_WARNINGS
+		summarizeBy: none
+		sourceColumn: SAFETY_WARNINGS
+
+		annotation SummarizationSetBy = Automatic
+
+	column requiredTools
+		dataType: string
+		lineageTag: 4add5af4-75f2-4e2d-b6e3-6ffbf69953d4
+		sourceLineageTag: requiredTools
+		summarizeBy: none
+		sourceColumn: requiredTools
+
+		annotation SummarizationSetBy = Automatic
+
+	column ESTIMATED_HOURS
+		dataType: string
+		lineageTag: 7e5aa4a1-b10b-4e66-9c4e-5ba6b90c3cb2
+		sourceLineageTag: ESTIMATED_HOURS
+		summarizeBy: none
+		sourceColumn: ESTIMATED_HOURS
+
+		annotation SummarizationSetBy = Automatic
+
+	column frequency_in_days
+		dataType: string
+		lineageTag: 4db8d610-d544-4385-b1f9-8f42750182e7
+		sourceLineageTag: frequency_in_days
+		summarizeBy: none
+		sourceColumn: frequency_in_days
+
+		annotation SummarizationSetBy = Automatic
+
+	column Author_Ref
+		dataType: string
+		lineageTag: 7f93c8e4-6294-4adf-a309-faee87ba667f
+		sourceLineageTag: Author_Ref
+		summarizeBy: none
+		sourceColumn: Author_Ref
+
+		annotation SummarizationSetBy = Automatic
+
+	column Approver_Ref
+		dataType: string
+		lineageTag: d4b615b2-321b-44cf-a767-3b05dcda2af6
+		sourceLineageTag: Approver_Ref
+		summarizeBy: none
+		sourceColumn: Approver_Ref
+
+		annotation SummarizationSetBy = Automatic
+
+	column IS_ACTIVE
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: 61da8272-815d-41a5-b968-d997891fe980
+		sourceLineageTag: IS_ACTIVE
+		summarizeBy: none
+		sourceColumn: IS_ACTIVE
+
+		annotation SummarizationSetBy = Automatic
+
+	column creation_date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 3a1b7c27-2168-416e-9d64-002fa06b2a2d
+		sourceLineageTag: creation_date
+		summarizeBy: none
+		sourceColumn: creation_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column LAST_REVISION
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 8c791103-0124-4210-8c3f-044a95272f40
+		sourceLineageTag: LAST_REVISION
+		summarizeBy: none
+		sourceColumn: LAST_REVISION
+
+		annotation SummarizationSetBy = Automatic
+
+	column doc_url
+		dataType: string
+		lineageTag: 286366c5-9f8c-4f54-9518-421445ab8bba
+		sourceLineageTag: doc_url
+		summarizeBy: none
+		sourceColumn: doc_url
+
+		annotation SummarizationSetBy = Automatic
+
+	partition maintenance_procedures = entity
+		mode: directLake
+		source
+			entityName: maintenance_procedures
+			schemaName: dbo
+			expressionSource: 'DirectLake - solar_panels_data'
+

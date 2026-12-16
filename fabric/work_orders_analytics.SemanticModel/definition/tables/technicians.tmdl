@@ -1,0 +1,150 @@
+table technicians
+	lineageTag: 58ef706d-c458-4472-8a70-4de713fd8425
+	sourceLineageTag: [dbo].[technicians]
+
+	column TechNum
+		dataType: string
+		lineageTag: 3e9f19d2-fe26-4220-8e90-c6cf3033212d
+		sourceLineageTag: TechNum
+		summarizeBy: none
+		sourceColumn: TechNum
+
+		annotation SummarizationSetBy = Automatic
+
+	column employee_number
+		dataType: string
+		lineageTag: 3e0ce2f2-85d3-4327-8047-894135911403
+		sourceLineageTag: employee_number
+		summarizeBy: none
+		sourceColumn: employee_number
+
+		annotation SummarizationSetBy = Automatic
+
+	column FullName
+		dataType: string
+		lineageTag: f6d2bed2-df23-4f38-839e-dc6d3635be96
+		sourceLineageTag: FullName
+		summarizeBy: none
+		sourceColumn: FullName
+
+		annotation SummarizationSetBy = Automatic
+
+	column JOB_TITLE
+		dataType: string
+		lineageTag: f45db6cc-0fd9-4e05-a141-47976a59eec3
+		sourceLineageTag: JOB_TITLE
+		summarizeBy: none
+		sourceColumn: JOB_TITLE
+
+		annotation SummarizationSetBy = Automatic
+
+	column team
+		dataType: string
+		lineageTag: 6abff5d3-a8fa-49da-910d-43e8e892f86b
+		sourceLineageTag: team
+		summarizeBy: none
+		sourceColumn: team
+
+		annotation SummarizationSetBy = Automatic
+
+	column Reports_To_Tech
+		dataType: string
+		lineageTag: edd7e4bb-cc25-4fbd-baee-b975cdea1228
+		sourceLineageTag: Reports_To_Tech
+		summarizeBy: none
+		sourceColumn: Reports_To_Tech
+
+		annotation SummarizationSetBy = Automatic
+
+	column hire_date
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 59aa5553-591f-43cc-a959-5825dbb0fd4b
+		sourceLineageTag: hire_date
+		summarizeBy: none
+		sourceColumn: hire_date
+
+		annotation SummarizationSetBy = Automatic
+
+	column TERMINATION_DATE
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 05054802-a298-4e88-8444-d875078fa709
+		sourceLineageTag: TERMINATION_DATE
+		summarizeBy: none
+		sourceColumn: TERMINATION_DATE
+
+		annotation SummarizationSetBy = Automatic
+
+	column employmentStatus
+		dataType: string
+		lineageTag: a252d943-695f-4a04-b854-4170642581da
+		sourceLineageTag: employmentStatus
+		summarizeBy: none
+		sourceColumn: employmentStatus
+
+		annotation SummarizationSetBy = Automatic
+
+	column SPECIALTY
+		dataType: string
+		lineageTag: 6eb55473-9516-43df-b78b-0ab88d536379
+		sourceLineageTag: SPECIALTY
+		summarizeBy: none
+		sourceColumn: SPECIALTY
+
+		annotation SummarizationSetBy = Automatic
+
+	column contact_phone
+		dataType: string
+		lineageTag: ac06df54-a355-49cb-afd3-9fe90ce86ef3
+		sourceLineageTag: contact_phone
+		summarizeBy: none
+		sourceColumn: contact_phone
+
+		annotation SummarizationSetBy = Automatic
+
+	column EMAIL
+		dataType: string
+		lineageTag: 1a20fec2-c67a-472e-a54a-7f1ad21eaa8b
+		sourceLineageTag: EMAIL
+		summarizeBy: none
+		sourceColumn: EMAIL
+
+		annotation SummarizationSetBy = Automatic
+
+	column created_ts
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: 660db121-0cca-4a32-8804-a9508d30e3b7
+		sourceLineageTag: created_ts
+		summarizeBy: none
+		sourceColumn: created_ts
+
+		annotation SummarizationSetBy = Automatic
+
+	column last_modified_ts
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: cae383b2-e99c-44dd-a4d9-d6b598a56cb5
+		sourceLineageTag: last_modified_ts
+		summarizeBy: none
+		sourceColumn: last_modified_ts
+
+		annotation SummarizationSetBy = Automatic
+
+	column emergency_contact_info
+		dataType: string
+		lineageTag: e21921fa-5408-49e6-b9ea-355e18785bac
+		sourceLineageTag: emergency_contact_info
+		summarizeBy: none
+		sourceColumn: emergency_contact_info
+
+		annotation SummarizationSetBy = Automatic
+
+	partition technicians = entity
+		mode: directLake
+		source
+			entityName: technicians
+			schemaName: dbo
+			expressionSource: 'DirectLake - solar_panels_data'
+
